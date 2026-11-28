@@ -39,6 +39,73 @@
       "slot_ict": "11:30",
       "sources": [],
       "angle": "quan-diem"
+    },
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "style": "navy-ticket",
+      "topic_key": "sakana-ais-ceo-says-its-homegrown-models-are-about",
+      "text_fb": "CEO David Ha của Sakana AI vừa xác nhận kế hoạch huấn luyện Sawara — mô hình nền tảng riêng dành cho ngành sản xuất và an ninh mạng Nhật Bản vào đầu năm 2027. Đây không phải chiêu trò PR thông thường. Đó là lời khẳng định: phụ thuộc vào mô hình AI từ Mỹ hay Trung Quốc là một rủi ro sinh tồn.\n\nNhiều doanh nghiệp hiện nay vẫn nghĩ chỉ cần cắm API của OpenAI hay dùng mô hình mã nguồn mở là xong bài toán. Thực tế phũ phàng hơn nhiều. Các mô hình ngoại quốc luôn mang định kiến của nhà sản xuất, dễ dàng từ chối trả lời hoặc đưa ra thông tin sai lệch về bối cảnh địa phương. Quan trọng hơn, với các mảng nhạy cảm như an ninh quốc gia hay dữ liệu sản xuất độc quyền, không một chính phủ nào mạo hiểm đẩy dữ liệu ra máy chủ bên ngoài.\n\nSakana AI từng gặt hái thành công với hệ thống điều phối Fugu và mô hình Namazu tinh chỉnh từ Meta hay DeepSeek. Nhưng họ nhanh chóng nhận ra: tinh chỉnh lại mô hình của người khác chỉ là giải pháp tạm thời. Muốn thực sự làm chủ công nghệ, bạn phải tự pre-train mô hình nền tảng trên hạ tầng của chính mình.\n\nCú dịch chuyển sang AI chủ quyền (Sovereign AI) đang diễn ra trên toàn cầu. Nếu bạn đang xây dựng sản phẩm dựa 100% vào hạ tầng ngoại, bạn đang đặt tương lai doanh nghiệp vào tay người khác. Bài học từ Sakana AI rất rõ ràng: tự chủ dữ liệu và năng lực triển khai tại chỗ mới là tấm lá chắn quyết định.\n\nBạn đã chuẩn bị phương án dự phòng khi hạ tầng AI nước ngoài gặp sự cố hoặc thay đổi chính sách chưa?\n\nNguồn: TechCrunch AI",
+      "text_ig": "Sakana AI tự phát triển mô hình Sawara để thoát khỏi sự phụ thuộc vào AI Mỹ và Trung Quốc. AI chủ quyền và triển khai tại chỗ mới là tương lai của an ninh dữ liệu. Bạn đã có phương án tự chủ công nghệ chưa?",
+      "hashtags": [
+        "#AI",
+        "#SakanaAI",
+        "#SovereignAI",
+        "#Sawara",
+        "#DavidHa",
+        "#CongNghe",
+        "#DeepTech",
+        "#AnNinhMang",
+        "#AHitOfficial"
+      ],
+      "images": [
+        "assets/posts/2026-11-28/evening/01.jpg",
+        "assets/posts/2026-11-28/evening/02.jpg",
+        "assets/posts/2026-11-28/evening/03.jpg",
+        "assets/posts/2026-11-28/evening/04.jpg",
+        "assets/posts/2026-11-28/evening/05.jpg",
+        "assets/posts/2026-11-28/evening/06.jpg",
+        "assets/posts/2026-11-28/evening/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-11-28/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-11-28/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-11-28/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-11-28/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-11-28/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-11-28/evening/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-11-28/evening/07.jpg"
+      ],
+      "risk": true,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdkRrN3NWNzFEeGh4eV9qTXBneUxzS0JCN2FJOEY3bnhfN0JIajJDWGszRGlxWEV3UGFTekFmajVLQlFPekZUYkhWWXhQNUVaUG8wNkZZY3lXdDZQTzEwN0wwUzVyWUdKaDBZUTlGWjAzM2hhT1BEV2hJeEtaa213VGpzZk5GQTl5eWtkdGNQZ3hJUHhNZ3NPZHlVQWp3YzNCdC1LX1psUXlNdnYyWFR1Ym9neUt6M2pySnZMcg?oc=5"
+        },
+        {
+          "name": "Mezha.net",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NdnNjVnl5UDVMdzFuVjVsX09udjBXdXRMQWdpa1N6a2p2ejJYWUlPNkZ0WTJtQy1YVjJ1U0RSQ28tNzFuRE5JdjFOS3dHTHNPRy00MUN5enlFMERGZTNoVkQxRk9GWXpvLUFLeVpIMDRfb1ZkZ04ybXRGR2M?oc=5"
+        },
+        {
+          "name": "NewsCord",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWDdSZnB4LU8zRmxaZVdoSFg0a1JxVFhyM0w5NXF6Sm5XdVhaenlxdmRTQmNTZVREclJVenEyd254OVlvUTRJZUNkQWRZaVktdGFxRS10cnRRMU90WHV3Vm9kdjhvendob1BGczR0SUxzUC1DWmk3ZElXOURNa0trOWoxV3BLc2IwaHFkY0ZOUUFNRTFCQWQ0RWJrY01tMU9vYXVZWmo3S29CSWY3NVdvdGptOHFaUDZ3NHc2SW9Rbk1ZaGtqbDdhNTVIbFlIWlotU1pNWEpJMktIRnllV0MtNUdhMFJXS29ZZFE?oc=5"
+        },
+        {
+          "name": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdkY2UEpPVm5CbXdIaVEyWEVudlQwcy13X3Y5MThaSXVwTE5LQTVwREs0Ui1pWWdRSWc2TzVVa2Z0TnU1UXM5VXVDOEY1VmdNRktmXy0yZmRTdHREeGRaaGlzMkpTQXZORmg1LVl3Uk1kWlUydjhrZlBEdC1jZmdnRjlCZGptSlF4T2VkUw?oc=5"
+        },
+        {
+          "name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlRhQ29URWtrdzlXbjVhNFpHS1dsYkNzbkJFNUg3bHhXNWxhWTVZUmhNN0Zwb29nR0JBV1JNaTltQldYeS01Z2JUd0RpTERHZGdXR0Y3N2Z5ZTZqZ0tnM0xCUWZyRTg5bEhST19XUG40R0Y4ZmNhaFhDbzh6MkhLU1lxb2FYVHBxSFMwTFdySkpkbnc?oc=5"
+        }
+      ],
+      "angle": "xu-huong"
     }
   }
 }
