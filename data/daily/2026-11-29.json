@@ -917,7 +917,7 @@
       }
     },
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "style": "mono-ticket",
