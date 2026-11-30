@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-30",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "AI làm được 80% việc — vì sao 20% còn lại mới là nghề của bạn",
+      "style": "white-centered",
+      "topic_key": "ai-lam-uoc-80-viec-vi-sao-20-con-lai-moi-la-nghe-c",
+      "text_fb": "80% công đoạn tạo nội dung hiện tại có thể hoàn thành trong 5 phút nhờ AI. Nhưng khi chiến lược sai và dự án sụp đổ, bạn không thể bắt một dòng code đứng ra xin lỗi khách hàng.\n\nBạn dùng AI để viết bài, vẽ ảnh, lập trình. Bạn cảm thấy bị đe dọa vì máy tính xử lý nhanh hơn bạn gấp mười lần. Bạn lo sợ nghề của mình đang biến mất. Bạn lầm rồi. AI chỉ đang xử lý phần việc thô sơ nhất: tạo ra các phương án thô. Phần còn lại—chọn giải pháp nào, chấp nhận rủi ro ra sao và đứng ra bảo vệ kết quả—AI hoàn toàn bất lực.\n\nSự khác biệt giữa một người thợ bị thay thế và một chuyên gia nằm ở đúng 20% cuối cùng đó. Người thợ chỉ biết copy-paste kết quả của AI rồi cầu nguyện cho nó đúng. Chuyên gia nhìn vào 10 phương án AI đưa ra, loại bỏ 9 cái tồi tệ và dám chịu trách nhiệm đến cùng cho 1 lựa chọn duy nhất. AI không có uy tín để đánh đổi. Nó không biết sợ thất bại, không biết thương lượng với đối tác, và càng không thể thế chấp danh dự của nó cho kết quả đầu ra.\n\nNếu công việc hàng ngày của bạn chỉ là nhập lệnh và copy kết quả, bạn bị đào thải là điều chắc chắn. Nhưng nếu bạn biến mình thành người đưa ra quyết định cuối cùng, AI sẽ trở thành đòn bẩy đưa bạn lên đỉnh cao mới. Ngừng hoảng sợ về tốc độ của công nghệ. Hãy tập trung xây dựng năng lực chịu trách nhiệm—vì đó mới là thứ duy nhất người ta trả tiền cho bạn. Bạn đã sẵn sàng đứng ra nhận trách nhiệm cho quyết định tiếp theo của mình chưa?",
+      "text_ig": "AI làm xong 80% việc trong 5 phút. Nhưng 20% còn lại—ra quyết định và chịu trách nhiệm—mới là thứ giữ chiếc ghế của bạn. Đừng làm thợ copy-paste, hãy làm người quyết định. Bạn có dám chịu trách nhiệm đến cùng?",
+      "hashtags": [
+        "#AI",
+        "#AHitOfficial",
+        "#TuDuySanhBiet",
+        "#TuDuyLanhDao",
+        "#KyNangCongViec",
+        "#CongNgheAI",
+        "#PhatTrienBanThan",
+        "#TriTueNhanTao"
+      ],
+      "images": [
+        "assets/posts/2026-11-30/morning/01.jpg",
+        "assets/posts/2026-11-30/morning/02.jpg",
+        "assets/posts/2026-11-30/morning/03.jpg",
+        "assets/posts/2026-11-30/morning/04.jpg",
+        "assets/posts/2026-11-30/morning/05.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-11-30/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-11-30/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-11-30/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-11-30/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-11-30/morning/05.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [],
+      "angle": "quan-diem"
+    }
+  }
+}
