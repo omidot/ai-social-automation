@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-02",
+  "posts": {
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "style": "mono-centered",
+      "topic_key": "nvidia-and-aws-bring-vera-rubin-to-general-availab",
+      "text_fb": "NVIDIA Vera Rubin vừa chính thức lên sóng Amazon EC2 với sức mạnh GPU tăng gấp 2,6 lần. Nhưng nếu bạn chỉ nhìn vào con số phần cứng thô, bạn đã bỏ qua cú dịch chuyển quan trọng nhất của giới AI.\n\nSố đông vẫn nghĩ chạy AI chỉ là chuyện gom càng nhiều GPU đắt tiền càng tốt. Đó là tư duy của thời đại chatbot trả lời câu hỏi đơn giản. Còn hiện tại, khi AI chuyển sang giai đoạn Agentic AI — nơi máy tính tự lập kế hoạch, viết code, và thực thi công cụ trong môi trường thật — GPU thôi là chưa đủ.\n\nAI Agent phụ thuộc rất lớn vào CPU để khởi tạo môi trường sandbox, chạy các dòng mã và truy xuất dữ liệu liên tục. Nền tảng Vera Rubin trên AWS giải quyết đúng điểm nghẽn này. Việc tối ưu từ chip CPU Vera đến kiến trúc GPU giúp mô hình như Amazon Ergo tăng tốc độ xử lý lên gấp 10 lần so với thế hệ GB300 cũ.\n\nKết quả là gì? Datadog và Salesforce đã nhảy vào tận dụng ngay để cắt giảm chi phí tính toán và tăng độ phản hồi cho các mô hình tự vận hành. Kẻ thắng trong cuộc chơi AI sắp tới không phải người sở hữu mô hình tự hào nhất, mà là người tối ưu được chi phí trên từng tác vụ tự động.\n\nNếu bạn đang phát triển sản phẩm AI, hãy ngừng lãng phí tài nguyên cho những điểm benchmark ảo. Tối ưu hạ tầng thực thi mới là thứ giữ cho dự án của bạn sống sót khi mở rộng quy mô.\n\nBạn đã thay đổi kiến trúc hệ thống để chuẩn bị cho kỷ nguyên AI Agent chưa?\n\nNguồn: NVIDIA Blog",
+      "text_ig": "NVIDIA Vera Rubin lên sóng AWS với sức mạnh gấp 2,6 lần. AI Agent không chỉ cần GPU khủng mà cần cả hạ tầng CPU tối ưu để hành động. Bạn đã sẵn sàng thay đổi hệ thống chưa?",
+      "hashtags": [
+        "#NVIDIA",
+        "#AWS",
+        "#VeraRubin",
+        "#AgenticAI",
+        "#AIInfrastructure",
+        "#TechTrends",
+        "#AHitOfficial",
+        "#ArtificialIntelligence"
+      ],
+      "images": [
+        "assets/posts/2026-12-02/evening/01.jpg",
+        "assets/posts/2026-12-02/evening/02.jpg",
+        "assets/posts/2026-12-02/evening/03.jpg",
+        "assets/posts/2026-12-02/evening/04.jpg",
+        "assets/posts/2026-12-02/evening/05.jpg",
+        "assets/posts/2026-12-02/evening/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-02/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-02/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-02/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-02/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-02/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-02/evening/06.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+        },
+        {
+          "name": "NewsCord",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOemQ4RnVhVXF5LVJzLS0tenFBbWVRSmFwM0pmMnV1V0pUTGdERXFiQ25nZHVrY2hvc0FWNnFFaF9TSmdMcXRsS2tFYU5LQzFtTHE4WUhQcVEtNWJLdlQ2b3AzelVzU1BlTUZHN3RXbm1pMGpuLWRBUlNpNjUyU2ZSdW5JMm9NRjVXM0xhOTNHLVZSSm95ZFkyNWtIRVltRVVRYjlCVTc2M2JqSzlnQ1lCRUFpNXo2bWxnWUVDbDQya2FyMmZMYklGMnlSd3YtY3A1aXI1dGE5SFVlU3FVbnhZNkxQTkhTRW5C?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQenlMblh5Z3NHT2dMM2lhNDdsLXBVSFo5OGtFYndQS2IyNlpES21DcTgxVmVDbWp6MFRJYmpORHhmUDFKSi1fX0RLbTQyVzVwXy10UlNmMk9yTzRMYmJBREFOc0kwN2JfX3ZzTXU4V2pVbFUtbm1nLTJPV3hSVjBYVWZZWEFwblJUSUhHZHV0VVJub3ZvZ08tMGlHaUN0dHBJOVpDaUZHOERWZGI3UjRIUll1NEJFVlZ2Ql9rQXdqdHdRbTdSbVgwMFRpNG1RV0ZhOGRtYWRCcnpLdURTenRTVHBPTkxhOW9nTElaa3pXRWN6R2lzZUk1a3VLRkdSaWRDZWdFc3BwSFFYSkRtTzhSMA?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONl9GamxoVDQxYlpYcDcwM2lEemFWRmFmZFRuVklHNEhsM2loZ08wSGo5WFBLZURtV2JPRnR1b1ptLUR2TEg5UFQ3X3FvdnFOcTd5dVBvcUZFOG43RFJaY1BKNERaSDFRSlhvcjlMNC1PaEdvUFhKOEttYUpJNklBVVVpSWVVQThYS2JXdkJjUnlnWUxaWkxfNVV2bTlqU1BnUG1YcWhFcWotbktKZ0dkZURKWUF2TWtuWXZLMXg5bEdjZUJlcW5XWTIzbkJiNEp3bDUxam11TQ?oc=5"
+        },
+        {
+          "name": "IT Pro",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTWQ0SWNMdGdMb2hWN1pwZGhYbFB4OXU1ZVV4TW1haXBHa1VnckhiQzhVREQ2VUNIUW9xMHhseXFXU01KeGpVeUlNbU8wY01QcG9tOXNNNnJLb0QzcDhiR0QydXFhci1aZ3BwejVsSFRkeTRyMW9pOTBJbkROTk9UUHR1VE1mNUtYTkhlemxTcUxOeHl6X2VraWowSklWRnV4VFkyQjlhY0lUcmlHdEdfNDRDeGhPaDY3QWprdnlOZHMwS3Z6VXF1bHVKdDFrdXhf?oc=5"
+        },
+        {
+          "name": "IT Pro",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNjd6a0VjQW5VdTRPOWpaTzk5XzNFc1JqWktjOGZJSFZhQlE5cFMza1kzUDdkczhQZXU3UTE1OWU5ZU00QXVFOTdLTzladkNONWVyREk3WUEzTmxIM0h3ZHNVdDRad1FBMnFES0c4SmItaWRCLVROd2F2VWo4VElkMDc1N3hZYjFpSnV6T05qSEdJSkhFUW42aGR0ZjlleXlkcnowRTMzOEllSEhfMk16VEdlNzdzdDZuWXNBOHdrdFI4aDlMZ21ydXZ1TGxKWkRqeTJPdkctVXc5RUVSYkt2dlYyUQ?oc=5"
+        }
+      ],
+      "angle": "xu-huong"
+    }
+  }
+}
