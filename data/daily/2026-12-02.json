@@ -64,6 +64,72 @@
         }
       ],
       "angle": "xu-huong"
+    },
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "style": "white-rail",
+      "topic_key": "amazon-releases-its-first-open-weight-model-ergo-t",
+      "text_fb": "2.200 token mỗi giây là con số tốc độ chấn động mà mô hình mở Ergo của Amazon vừa đạt được trên chip Trainium3. Nhưng lý do đằng sau việc Amazon tung ra mô hình 1,1 nghìn tỷ tham số này mới là điều khiến giới công nghệ phải giật mình.\n\nNhiều doanh nghiệp đang hồn nhiên gửi toàn bộ dữ liệu kinh doanh, mã nguồn và quy trình bảo mật qua API của các nhà cung cấp mô hình kín. Trong ngành, người ta gọi đó là 'Context Exhaust'. Bạn nghĩ họ chỉ xử lý dữ liệu rồi xóa đi? Không ai đảm bảo điều đó. Nguy cơ dữ liệu của bạn bị dùng để huấn luyện cho chính sản phẩm đối thủ là hoàn toàn có thật.\n\nTheo phó chủ tịch AWS Ron Diamant chia sẻ trên TechCrunch, Amazon đã ép hai nhóm làm chip và làm AI về ngồi chung một văn phòng. Kết quả là Ergo xuất hiện. Nó cho phép doanh nghiệp tự tải trọng số về chạy trên hạ tầng riêng qua vLLM hoặc SGLang, vừa bảo mật prompt tuyệt đối, vừa cắt giảm chi phí xử lý cho các tác vụ agent dài hạn.\n\nBài học rất rõ ràng. Nếu bạn đang xây dựng giải pháp AI cho doanh nghiệp, phụ thuộc hoàn toàn vào API bên thứ ba là một rủi ro chiến lược. Mô hình mở kết hợp hạ tầng tự chủ mới là nơi mang lại lợi thế cạnh tranh dài hạn.\n\nBạn sẵn sàng tự vận hành mô hình mở để bảo mật dữ liệu, hay vẫn tiếp tục đặt niềm tin vào các dịch vụ API đóng?\n\nNguồn: TechCrunch AI",
+      "text_ig": "Amazon vừa tung Ergo 1,1 nghìn tỷ tham số với tốc độ 2.200 token/giây để giải bài toán lộ dữ liệu 'Context Exhaust' từ mô hình kín. Bạn chọn tự triển khai mô hình mở hay tiếp tục nộp dữ liệu cho API bên thứ ba?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#AI",
+        "#AmazonErgo",
+        "#AWS",
+        "#OpenWeight",
+        "#AIAgents",
+        "#Trainium3",
+        "#ContextExhaust",
+        "#TechCrunch",
+        "#BaoMatDuLieu"
+      ],
+      "images": [
+        "assets/posts/2026-12-02/morning/01.jpg",
+        "assets/posts/2026-12-02/morning/02.jpg",
+        "assets/posts/2026-12-02/morning/03.jpg",
+        "assets/posts/2026-12-02/morning/04.jpg",
+        "assets/posts/2026-12-02/morning/05.jpg",
+        "assets/posts/2026-12-02/morning/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-02/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-02/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-02/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-02/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-02/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-02/morning/06.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc19UQ005RE9oeHBEbWMweEFMUzdqbXZKQ0sxV09YbEFWbmdsLWotR2Z2NFFVSGFnRVBKQzUzMFBodUN2ckdUS0RiYkVzLUI1VjJCUnZJVkNjM0VBLVZoUllqNXRKanBDcFotbDlOdjRWemJPTkN4WHNLbW9zR1d1WWViNlBHLWwtVEphaTM0MEVXVC00MnF2U2xFY0pBZ29ZZFh3WGJPQ0YxcS1QaUM1Q0tsRQ?oc=5"
+        },
+        {
+          "name": "dev.ua",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrWGd1NGFYb21aMFZzSzh6eHdFMXRQdjhTdldaT2ZOX3E2WWZ0QUl3amF3d3JSZXBZMkVDRGFVWDFCUTFfMkl5d0RPRzhESnQ0ZEo0ck9lUzY?oc=5"
+        },
+        {
+          "name": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONHdRUkRQUTdQbmQ2c3hFMFRvVGQ1OWRzR0JrRmZNWWVUVmMxVDdla3NrMUNaeFpSVTZoRS04M3JuaFI4c0hxZ2hjbWZ3cVIxTkpxdDJobkxxelRNRFF3bTJ5TTktNFJBSkRwTzZSdkh1anU1SUMzNS0yc0N4NE1MeWI0M3JCeDBHNzV2UDZfdzA3V2UzZi1VUnRhd094bmdUcmxWUV95QnhMUC1fZGYyLXhLMWtiamUydno0ZE4wMGNQU3l1TTQzcDhsUFFtYW9IaW03QkFDUDdVdFBRZDdB0gHmAUFVX3lxTE1sWkJEMHVZNWpwNmZQblN1ZWtRaENLTFhUaTR3c2VZSzc4UU5TU0pwb1N2cld1bzNtU1dad3c2cllmeS1zemp5aEpnY0phTTNEaWFXdGtsZWZCTGRhS0ItRkx6WWpWQ21uUnFZNVRmYnA2OVNGWVZsYW10eTg2Q040MHhDdkZzUzJvYnVvNnNlWGdiRGF3eWMzOU5McW5wTGVLWFJmTENISXRrRGlHQ2xTeUZldVdHYkdiYXoxSU1mRV9KRFVDY2lDMUZzdy1xSXpzcHZiUUpGdzMtd3E0ZDEtaDhtTnN3?oc=5"
+        },
+        {
+          "name": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMU0xaHIwY2xERWZjTXJtbm9FODhLQ0pndzM4UzlhblA1Vl9nVzgtWlRNbUN6cUdhN1puWFczMzB1cVItMmN3MExjWG01Vm9fMWFJVE1lRGhkSHBBSklGc0dIRXI2TEZIdWtIdXJEcWVDY3pDWTdmZ0xsVURKWXVpZWM3NFdzODN1U0hrYVlDUVRob3hC?oc=5"
+        },
+        {
+          "name": "Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT1FsMm1UaGJMNjRFaDRoellCSXUwWGFzT0Mya2Y0NXRHWmcxNm1nZmJhMExpQUZHYnljZnI2bEN6QlZ3NlFCTzMzZXkwbmE5R2pUejQyTUhMMW9mLVdiV2lHaF9Dc0RnaXNtQThWUzFXY0JoRG43Z0hXZi1XNnpMaUFfMmdpMWxlM0RqejhiQ200YkpabWJON2szem1OTWNjRTEzWEFGMTg?oc=5"
+        }
+      ],
+      "angle": "quan-diem"
     }
   }
 }
