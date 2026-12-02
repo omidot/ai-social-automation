@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "posts": {
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
       "style": "warm-centered",
