@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "posts": {
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
       "style": "mono-centered",
@@ -66,7 +66,7 @@
       "angle": "xu-huong"
     },
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
       "style": "white-rail",
