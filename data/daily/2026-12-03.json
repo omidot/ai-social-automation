@@ -732,6 +732,62 @@
           "tiktok": null
         }
       }
+    },
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "style": "warm-rail",
+      "topic_key": "introducing-medgemma-2-our-most-capable-open-model",
+      "text_fb": "MedGemma phiên bản đầu từng đạt 10 triệu lượt tải, nhưng Google vừa quyết định đập đi xây lại cuộc chơi với MedGemma 2.\n\nNếu bạn nghĩ AI y tế chỉ là một con chatbot biết trả lời câu hỏi chuyên môn, bạn đã nhầm. Kỷ nguyên của những mô hình chỉ biết gõ văn bản suông đã chính thức khép lại.\n\nMedGemma 2 ra đời không phải để nói chuyện hay hơn. Nó được thiết kế làm một Agentic AI thực thụ. Với khả năng tự động gọi công cụ chuyên dụng, mô hình này biết khi nào thông tin bị thiếu để chủ động truy vấn bệnh án điện tử EHR, tra cứu cơ sở dữ liệu tương tác thuốc và tự chuỗi suy luận trước khi đưa ra kết quả.\n\nĐiểm đáng sợ nhất nằm ở kích thước. Bản nén mixed precision của MedGemma 2 chỉ đòi hỏi từ 4 đến 5 GB RAM. Bạn không nghe lầm đâu. Một mô hình y tế chuyên sâu giờ đây có thể chạy mượt mà ngay trên chiếc điện thoại Android hay iPhone của bạn mà không cần kết nối Internet. Nó giải quyết triệt để bài toán nhạy cảm nhất trong y tế: bảo mật dữ liệu bệnh nhân.\n\nBài học cho dân làm sản phẩm AI rất rõ ràng: dừng ngay việc xây dựng những wrapper hỏi đáp bề nổi. Xu hướng bắt buộc của năm nay là Agentic AI chạy trực tiếp tại thiết bị biên và kết nối sâu vào dữ liệu nội bộ.\n\nBạn đã sẵn sàng đưa AI Agent chạy local vào ứng dụng của mình chưa?\n\nNguồn: Google Research",
+      "text_ig": "MedGemma 2 của Google vừa thay đổi cuộc chơi AI y tế. Không còn là chatbot hỏi đáp suông, mô hình hỗ trợ gọi tool chuyên dụng và chạy mượt trên smartphone chỉ với 4GB RAM. Kỷ nguyên Agentic AI local chính thức bắt đầu. Bạn đã thử chưa?",
+      "hashtags": [
+        "#AI",
+        "#MedGemma2",
+        "#GoogleResearch",
+        "#AgenticAI",
+        "#HealthTech",
+        "#MachineLearning",
+        "#OpenSourceAI",
+        "#TechNews"
+      ],
+      "images": [
+        "assets/posts/2026-12-03/morning/01.jpg",
+        "assets/posts/2026-12-03/morning/02.jpg",
+        "assets/posts/2026-12-03/morning/03.jpg",
+        "assets/posts/2026-12-03/morning/04.jpg",
+        "assets/posts/2026-12-03/morning/05.jpg",
+        "assets/posts/2026-12-03/morning/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-03/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-03/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-03/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-03/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-03/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-03/morning/06.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "Google Research",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+        },
+        {
+          "name": "Google Research",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjNqeVVSRWNYVTNkQ3JySXRtbmFuX3BGMGRyaHdaUE9aYldVVzlKYlFtTWFEQ3ljRWtWczk1TDBwbnFmcm5aaEt4MjZhSml4bWtUUU5semV5eFltQmlCOGhOQ241bGMyZFF2M0NNN0xYd0JQUDBYcC1iMlFCVGwxbnFsSE1zNkplVmpHdVVfNGhFQWUwMHJQRnE2eW5Tb2c2UU5hNE1mak4?oc=5"
+        },
+        {
+          "name": "Breakingthenews.net",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV0JJQWJhd1pDcndad2k0eVp6VjZONXlLVkhjRjQ2eDVYcDJZekN2RzRVcjl2RlhfQkNnazRQTXNHY3J0NGJDUlYwZll4VmNsNUVHcURvVVRzTUs0SmhCNC12bldlb3dvUThBNExiSGNOZGNuQ1hmNllaWGs3TnZPeVlBb2xzMGZ1OUxydmVQbC1jb28?oc=5"
+        },
+        {
+          "name": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEY0Z1lxdWkwaGdmcTdreUZ5U25JRVYzQ2FrOWpQSHpZRkxWMjc2YnM1bDY2dzlHcG9qWkdMVkVOcFlyMzdlb3o3VFR1ZzNETEw0cVUwcENDdFRySTZyZ2hQMlBKWF92eDFhaWd4M2t4SjF1UnoxdHVmYUZwNnIwNzE1MkZscURRdGJmRTFSVFM5YTdw?oc=5"
+        }
+      ],
+      "angle": "xu-huong"
     }
   }
 }
