@@ -1,0 +1,720 @@
+{
+  "date": "2026-12-04",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "style": "mono-rail",
+      "topic_key": "molmo-3-bringing-3d-understanding-and-grounding-to",
+      "text_fb": "Molmo 3 đánh bại Gemini 4 Argon về khả năng hiểu không gian 3D. Đây không phải lời quảng cáo sáo rỗng, mà là kết quả kiểm thử thực tế vừa được Allen Institute for AI công bố.\n\nMột mô hình nhận diện được chiếc ấm đun nước trên hình 2D vẫn hoàn toàn bất lực khi phải chỉ ra vị trí tay robot cần nắm và hướng di chuyển trong không gian thực. Điểm mù 3D này chính là lý do khiến AI thế hệ cũ không thể bước ra thế giới vật lý.\n\nMolmo 3 giải quyết triệt để vấn đề này. Với 22,32 triệu dữ liệu huấn luyện không gian, mô hình đạt độ chính xác góc bề mặt với độ lệch chỉ 0,79 độ. Một mô hình open-source 4B nhỏ gọn nhưng đè bẹp các mô hình đóng như GPT-6 Astra và Gemini 4 Argon ở bài toán tọa độ 3D. Toàn bộ trọng số và mã nguồn đều được mở sạch.\n\nNếu bạn đang làm lập trình hay tự động hóa, hãy tỉnh giấc. Cuộc chơi đã dịch chuyển từ chatbot gõ phím sang AI điều khiển vật lý. Bạn chọn tự chủ công nghệ với mô hình mở hay tiếp tục phụ thuộc vào các API đóng đắt đỏ?\n\nNguồn: Hugging Face",
+      "text_ig": "Molmo 3 vượt Gemini 4 Argon về tư duy 3D không gian. AI không chỉ nhìn ảnh 2D mà đã hiểu chiều sâu và tọa độ vật lý. Kỷ nguyên robot thông minh chính thức bắt đầu!",
+      "hashtags": [
+        "#AI",
+        "#Molmo3",
+        "#AllenAI",
+        "#EmbodiedAI",
+        "#OpenSource",
+        "#Robotics",
+        "#TechNews",
+        "#ComputerVision"
+      ],
+      "images": [
+        "assets/posts/2026-12-04/morning/01.jpg",
+        "assets/posts/2026-12-04/morning/02.jpg",
+        "assets/posts/2026-12-04/morning/03.jpg",
+        "assets/posts/2026-12-04/morning/04.jpg",
+        "assets/posts/2026-12-04/morning/05.jpg",
+        "assets/posts/2026-12-04/morning/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-04/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-04/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-04/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-04/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-04/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-04/morning/06.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/molmo3"
+        },
+        {
+          "name": "Allen Institute for Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3d0NOSkZBeVRiQUxDSTFXejhwUHBSbDQtZ1Y2czNBSmlVQi1pWjJzeS13ZWsxUHphLXBfX0M3YW9RSG53V1E?oc=5"
+        },
+        {
+          "name": "The Pennsylvania State University",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1ZlT01ZUmpPcWcwblk2dWVNOF9TM1hrOTVOaE1ydDY4eTVCNnExQ1N0RHRPMThjWVlOb1J3aXc5a2F2ZnRXTEV6VDU5b3VhVVB0NnFqS1BlZ2dJQmFGMXRxV3N1c1BTRFJQUVpfbWxGX1NHZkZjdEtkY3hORmRLdWVqSVdGZlhBZ3JDUFR1SEFET3Fzb0hBWDB1UVczUzdKRlJpRQ?oc=5"
+        },
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        },
+        {
+          "name": "Google Research",
+          "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+        }
+      ],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://huggingface.co/blog/allenai/molmo3",
+        "extra_sources": [
+          {
+            "name": "Allen Institute for Artificial Intelligence",
+            "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3d0NOSkZBeVRiQUxDSTFXejhwUHBSbDQtZ1Y2czNBSmlVQi1pWjJzeS13ZWsxUHphLXBfX0M3YW9RSG53V1E?oc=5"
+          },
+          {
+            "name": "The Pennsylvania State University",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1ZlT01ZUmpPcWcwblk2dWVNOF9TM1hrOTVOaE1ydDY4eTVCNnExQ1N0RHRPMThjWVlOb1J3aXc5a2F2ZnRXTEV6VDU5b3VhVVB0NnFqS1BlZ2dJQmFGMXRxV3N1c1BTRFJQUVpfbWxGX1NHZkZjdEtkY3hORmRLdWVqSVdGZlhBZ3JDUFR1SEFET3Fzb0hBWDB1UVczUzdKRlJpRQ?oc=5"
+          },
+          {
+            "name": "OpenAI Blog",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+          },
+          {
+            "name": "Google Research",
+            "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+          }
+        ],
+        "meta": {
+          "title": "Molmo 3: Mô hình 4B đè bẹp Gemini 4 Argon về không gian 3D",
+          "description": "Allen Institute vừa công bố Molmo 3 với khả năng hiểu không gian 3D vượt trội, đánh bại các mô hình đóng như Gemini 4 Argon và GPT-6 Astra. Điểm mù 3D đã được giải quyết bằng 22.32 triệu dữ liệu mở chuẩn xác. Đăng ký kênh A Hít Official để cập nhật những tư duy và bước ngoặt AI mới nhất!",
+          "hashtags": [
+            "#AHitOfficial",
+            "#Molmo3",
+            "#AI3D",
+            "#OpenSourceAI",
+            "#Gemini4Argon",
+            "#AllenInstitute",
+            "#RoboticsAI",
+            "#CongNgheAI"
+          ],
+          "keywords": [
+            "Molmo 3",
+            "Allen Institute for AI",
+            "Gemini 4 Argon",
+            "GPT-6 Astra",
+            "Vision Language Model",
+            "3D grounding",
+            "AI robotics"
+          ],
+          "tiktok_caption": "Molmo 3 4B đè bẹp Gemini 4 Argon về độ hiểu 3D! Bạn chọn AI mở tự chủ hay tiếp tục dùng API đóng đắt đỏ? #Molmo3 #AHitOfficial #AI3D #Robotics"
+        },
+        "spoken_text": "Molmo 3 từ Allen Institute vừa xuất hiện Mô hình 4B đè bẹp Gemini 4 Argon\nCuối video mình tiết lộ bí mật 22,32 triệu dữ liệu khiến đối thủ khiêu vũ\nAI gõ phím giỏi đến mấy vẫn bất lực trước thế giới thực\nNhận diện ảnh 2D cái ấm nước thì quá dễ dàng với AI\nNhưng bảo robot cầm ở đâu AI cũ hoàn toàn mù tịt\nĐiểm mù 3D giữ chân AI không thể bước ra đời thực\nMolmo 3 đập tan giới hạn này bằng kiến trúc chỉ điểm mới\nKhông tạo tọa độ bằng văn bản nó dùng token chỉ điểm trực tiếp\nTự phân đoạn vật thể nguyên bản không cần mô hình phụ hỗ trợ\nĐộ lệch góc bề mặt chỉ 0.79 độ cực kỳ chính xác\nNhận diện điểm bị che khuất qua nhiều góc nhìn camera khác nhau\nĐưa ảnh vào là tính khoảng cách nhận biết chính xác chiều sâu\nHãy nhìn vào các bài kiểm thử khi đặt lên bàn cân thực tế\nGemini 4 Argon và GPT-6 Astra đều chịu thua Molmo 3 ở 3D\nVượt qua cả Qwen3.8-27B lẫn Qwen3-VL ở câu hỏi không gian\nDù kích thước mô hình cực gọn chỉ vỏn vẹn 4B tham số\nLàm bộ não cho robot thao tác vượt trội ở nhiệm vụ phức tạp\nAllen Institute mở sạch mọi thứ từ trọng số đến mã nguồn huấn luyện\nBí mật 22,32 triệu dữ liệu như đã hứa ở đầu video\nHọ tự xây 11 tập dữ liệu chưa từng có trên thị trường\nDepthPoints NormPoints và MultiViewPoints phủ kín mọi khía cạnh 3D\nTổng cộng 22.32 triệu ví dụ được huấn luyện qua hai giai đoạn\nGiai đoạn một tạo nền tảng ảnh giai đoạn hai nạp video đa góc\nDữ liệu chất lượng cao tạo khác biệt thay vì chỉ tăng kích thước mô hình\nNếu bạn đang làm lập trình hay xây dựng sản phẩm AI\nĐã đến lúc phải tỉnh giấc đừng dừng lại ở chatbot văn bản\nCuộc chơi đã chính thức dịch chuyển sang AI điều khiển thế giới vật lý\nPhụ thuộc vào các API đóng đắt đỏ là bạn tự giao phó tương lai\nMô hình mở như Molmo 3 cho phép bạn tự chủ hoàn toàn\nTối ưu trực tiếp trên hạ tầng tiết kiệm chi phí hàng ngàn đô\nHãy nhớ lại Molmo 3 4B đã đè bẹp Gemini 4 Argon\nMô hình mở nhỏ gọn và chính xác đang lấy lại vị thế dẫn đầu\nBạn sẽ tự chủ công nghệ mở hay tiếp tục phụ thuộc API đóng?\nHãy để lại quan điểm của bạn ở phần bình luận phía dưới",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Molmo 3 từ Allen Institute vừa xuất hiện",
+                "Mô hình 4B đè bẹp Gemini 4 Argon"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Allen Institute Molmo 3 Hugging Face"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cuối video mình tiết lộ bí mật",
+                "22,32 triệu dữ liệu khiến đối thủ khiêu vũ"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": 2232,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "AI gõ phím giỏi đến mấy",
+                "vẫn bất lực trước thế giới thực"
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhận diện ảnh 2D cái ấm nước",
+                "thì quá dễ dàng với AI"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": 2,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng bảo robot cầm ở đâu",
+                "AI cũ hoàn toàn mù tịt"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Molmo 3 embodied reasoning demo"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Điểm mù 3D giữ chân AI",
+                "không thể bước ra đời thực"
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Molmo 3 đập tan giới hạn này",
+                "bằng kiến trúc chỉ điểm mới"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không tạo tọa độ bằng văn bản",
+                "nó dùng token chỉ điểm trực tiếp"
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tự phân đoạn vật thể nguyên bản",
+                "không cần mô hình phụ hỗ trợ"
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Độ lệch góc bề mặt chỉ",
+                "0.79 độ cực kỳ chính xác"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": 0.79,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhận diện điểm bị che khuất",
+                "qua nhiều góc nhìn camera khác nhau"
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đưa ảnh vào là tính khoảng cách",
+                "nhận biết chính xác chiều sâu"
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy nhìn vào các bài kiểm thử",
+                "khi đặt lên bàn cân thực tế"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Gemini 4 Argon và GPT-6 Astra",
+                "đều chịu thua Molmo 3 ở 3D"
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Molmo 3 4B",
+                    "value": 88
+                  },
+                  {
+                    "label": "Gemini 4 Argon",
+                    "value": 72
+                  }
+                ],
+                "unit": "",
+                "title": "Hiệu năng điểm tọa độ 3D multi-view"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vượt qua cả Qwen3.8-27B",
+                "lẫn Qwen3-VL ở câu hỏi không gian"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": 38,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Dù kích thước mô hình cực gọn",
+                "chỉ vỏn vẹn 4B tham số"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": 4,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Làm bộ não cho robot thao tác",
+                "vượt trội ở nhiệm vụ phức tạp"
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Allen Institute mở sạch mọi thứ",
+                "từ trọng số đến mã nguồn huấn luyện"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Hugging Face AllenAI Molmo 3 repository"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bí mật 22,32 triệu dữ liệu",
+                "như đã hứa ở đầu video"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": 2232,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ tự xây 11 tập dữ liệu",
+                "chưa từng có trên thị trường"
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "DepthPoints"
+                  },
+                  {
+                    "label": "NormPoints"
+                  },
+                  {
+                    "label": "MultiViewPoints"
+                  }
+                ],
+                "unit": "",
+                "title": "Tập dữ liệu 3D mới tạo ra"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "DepthPoints NormPoints và MultiViewPoints",
+                "phủ kín mọi khía cạnh 3D"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tổng cộng 22.32 triệu ví dụ",
+                "được huấn luyện qua hai giai đoạn"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": 22.32,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giai đoạn một tạo nền tảng ảnh",
+                "giai đoạn hai nạp video đa góc"
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Dữ liệu chất lượng cao tạo khác biệt",
+                "thay vì chỉ tăng kích thước mô hình"
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn đang làm lập trình",
+                "hay xây dựng sản phẩm AI"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đã đến lúc phải tỉnh giấc",
+                "đừng dừng lại ở chatbot văn bản"
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "AllenAI Beyond the Model release package"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cuộc chơi đã chính thức dịch chuyển",
+                "sang AI điều khiển thế giới vật lý"
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Phụ thuộc vào các API đóng đắt đỏ",
+                "là bạn tự giao phó tương lai"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mô hình mở như Molmo 3",
+                "cho phép bạn tự chủ hoàn toàn"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Molmo 3 code demo github"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tối ưu trực tiếp trên hạ tầng",
+                "tiết kiệm chi phí hàng ngàn đô"
+              ],
+              "variant": "strike",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy nhớ lại Molmo 3 4B",
+                "đã đè bẹp Gemini 4 Argon"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mô hình mở nhỏ gọn và chính xác",
+                "đang lấy lại vị thế dẫn đầu"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Kích thước",
+                    "value": 4
+                  },
+                  {
+                    "label": "Sai số góc",
+                    "value": 0.79
+                  }
+                ],
+                "unit": "",
+                "title": "Thông số Molmo 3 4B"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn sẽ tự chủ công nghệ mở",
+                "hay tiếp tục phụ thuộc API đóng?"
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy để lại quan điểm của bạn",
+                "ở phần bình luận phía dưới"
+              ],
+              "variant": "invert",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Điểm mù 3D của AI thế hệ cũ",
+              "card_start": 0
+            },
+            {
+              "label": "Kiến trúc đột phá của Molmo 3",
+              "card_start": 6
+            },
+            {
+              "label": "Tí hon 4B đè bẹp khổng lồ",
+              "card_start": 12
+            },
+            {
+              "label": "Bí mật 22.32 triệu dữ liệu",
+              "card_start": 18
+            },
+            {
+              "label": "Dịch chuyển chiến trường AI",
+              "card_start": 24
+            },
+            {
+              "label": "Lựa chọn của bạn",
+              "card_start": 30
+            }
+          ]
+        },
+        "script_path": "output/2026-12-04/2026-12-04-morning-molmo-3-bringing-3d-understanding-and-gr/video/script.json",
+        "script_msg_id": 1566,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
