@@ -2,7 +2,7 @@
   "date": "2026-12-04",
   "posts": {
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "style": "mono-rail",
