@@ -715,6 +715,55 @@
           "tiktok": null
         }
       }
+    },
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "style": "white-bar",
+      "topic_key": "ash-a-leading-physical-ai-model-built-for-the-edge",
+      "text_fb": "Con người đang lầm tưởng rằng AI càng to thì robot càng thông minh. Nhưng thực tế phũ phàng: một mô hình AI robot nặng 3,62 tỷ tham số như π0.5 của Physical Intelligence hoàn toàn bị tràn bộ nhớ khi cài vào bo mạch nhỏ như Jetson Orin Nano. Nếu cứ phụ thuộc vào điện toán đám mây, chỉ cần đường truyền trễ vài miligiây là robot gặp sự cố ngay lập tức.\n\nMultiverse Computing vừa chứng minh điều ngược lại với mô hình Ash. Bằng công nghệ nén CompactifAI, họ cắt giảm gần 60% dung lượng của π0.5, đưa mô hình xuống còn 1,51 tỷ tham số. Kết quả không chỉ dừng ở việc Ash nhét vừa vặn vào chip nhớ 8GB của Jetson hay Raspberry Pi 5. Nó còn chạy nhanh gấp đôi và đạt điểm benchmark MolmoSpaces 30,8%, vượt xa mức 20,5% của bản gốc.\n\nBài học ở đây rất rõ ràng. Tương lai của Physical AI không nằm ở việc xây những phòng máy chủ khổng lồ để điều khiển một cánh tay cơ khí từ xa. Quyết định thắng bại nằm ở khả năng tối ưu hóa để AI phản hồi tức thì ngay tại thiết bị biên (edge device). Nhẹ hơn, nhanh hơn và chính xác hơn mới là công thức thật sự.\n\nNếu bạn đang phát triển sản phẩm phần mềm hay phần cứng AI, đừng mải chạy đua kích thước mô hình. Tối ưu trải nghiệm thực tế và tốc độ xử lý cục bộ mới là thứ tạo ra khác biệt. Bạn nghĩ AI nhúng trên phần cứng nhỏ gọn có thay đổi toàn bộ ngành tự động hóa trong năm nay không?\n\nNguồn: Hugging Face",
+      "text_ig": "Mô hình Ash nén 60% kích thước AI robot nhưng chạy nhanh gấp đôi và vượt điểm benchmark bản gốc. Tương lai của Physical AI nằm ở chip biên gọn nhẹ, không phải đám mây cồng kềnh. Bạn đã sẵn sàng tối ưu AI cho thiết bị phần cứng chưa?",
+      "hashtags": [
+        "#PhysicalAI",
+        "#Robotics",
+        "#MultiverseComputing",
+        "#CompactifAI",
+        "#EdgeAI",
+        "#AIHardware",
+        "#TechTrends",
+        "#AHitOfficial",
+        "#ArtificialIntelligence"
+      ],
+      "images": [
+        "assets/posts/2026-12-04/evening/01.jpg",
+        "assets/posts/2026-12-04/evening/02.jpg",
+        "assets/posts/2026-12-04/evening/03.jpg",
+        "assets/posts/2026-12-04/evening/04.jpg",
+        "assets/posts/2026-12-04/evening/05.jpg",
+        "assets/posts/2026-12-04/evening/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-04/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-04/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-04/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-04/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-04/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-04/evening/06.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+        },
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
+        }
+      ],
+      "angle": "xu-huong"
     }
   }
 }
