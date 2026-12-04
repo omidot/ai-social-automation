@@ -717,7 +717,7 @@
       }
     },
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Ash: a leading Physical AI model built for the edge",
       "style": "white-bar",
