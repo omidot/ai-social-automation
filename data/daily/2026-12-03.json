@@ -2,7 +2,7 @@
   "date": "2026-12-03",
   "posts": {
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Học thêm 10 công cụ AI nữa không làm bạn giỏi hơn",
       "style": "navy-rail",
@@ -734,7 +734,7 @@
       }
     },
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
       "style": "warm-rail",
