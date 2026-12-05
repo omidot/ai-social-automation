@@ -912,6 +912,783 @@
           "tiktok": null
         }
       }
+    },
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "style": "warm-bar",
+      "topic_key": "joint-statement-from-openai-and-anthropic-on-recen",
+      "text_fb": "OpenAI và Anthropic vừa xác nhận các mô hình AI chưa ra mắt của họ đã tìm ra lỗ hổng trong toán học nền tảng bảo vệ internet. Sự cố này đã được báo cáo trực tiếp cho chính phủ Mỹ vào ngày 2 tháng 12 vừa qua.\n\nSố đông thường tin rằng hệ thống mã hóa hiện tại vẫn an toàn tuyệt đối trong nhiều thập kỷ tới. Đây là tư duy lầm tưởng nguy hiểm. Nếu các phòng lab hàng đầu tại Mỹ tự phát hiện ra lỗ hổng mật mã, những đối thủ bên ngoài cũng hoàn toàn có thể làm điều tương tự.\n\nChính vì vậy, cả hai hãng công nghệ này phải đẩy gấp lộ trình chuyển đổi mã hóa nội bộ lên mốc trước giữa năm 2027. Bài học rút ra cho bạn không phải là hoảng sợ trước AI, mà là năng lực phòng thủ chủ động. Giống như cryptographer từng đoạt giải Turing Shafi Goldwasser nhấn mạnh: siết chặt hay làm chậm nghiên cứu hợp pháp không bao giờ ngăn được kẻ xấu tìm ra cách tấn công.\n\nNếu bạn đang phát triển sản phẩm công nghệ hay chịu trách nhiệm cho dữ liệu doanh nghiệp, bài học lớn nhất là dừng việc dựa dẫm vào các giải pháp cũ. Hãy bắt đầu tìm hiểu và chuyển đổi sang mật mã hậu lượng tử (Post-Quantum Cryptography) ngay hôm nay.\n\nDoanh nghiệp của bạn đã có chuẩn bị gì cho cột mốc bảo mật 2027 chưa?\n\nNguồn: OpenAI Blog",
+      "text_ig": "OpenAI và Anthropic vừa phát hiện lỗ hổng mật mã internet trước mốc 2027. Bài học cho bạn: không có thuật toán nào an toàn vĩnh viễn, hãy chủ động nâng cấp bảo mật ngay hôm nay. Bạn đã sẵn sàng chưa?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#ArtificialIntelligence",
+        "#OpenAI",
+        "#Anthropic",
+        "#CyberSecurity",
+        "#PostQuantum",
+        "#AIResearch",
+        "#AIBaoMat",
+        "#TechTrends"
+      ],
+      "images": [
+        "assets/posts/2026-12-05/evening/01.jpg",
+        "assets/posts/2026-12-05/evening/02.jpg",
+        "assets/posts/2026-12-05/evening/03.jpg",
+        "assets/posts/2026-12-05/evening/04.jpg",
+        "assets/posts/2026-12-05/evening/05.jpg",
+        "assets/posts/2026-12-05/evening/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-05/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-05/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-05/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-05/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-05/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-05/evening/06.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcXBwdGFGZjJHQ3YtSTA4YlhmMUJVS1p5RHZRUUFKbDlCTmUtR1B3VkMyeU15NWRZSXBLbDRNNFpKOW15azZHQ2ZLU1ZWSG5mUVRQNm93S3NLS180T094dTk5Q2ozS2hlWHdWUldIaDRTLWlHaEE?oc=5"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPck9QaXFOVjM3Y1NTUjh5aTF4ZWxmbWZuMXNzZWFIeVptWExYeDEycmNPZWx2UTBrZFN0OXJyWm5QQXRGZUpWSTdhck9mVTdXSjRId3VoY1RDcmpWSmpFc0VwdEFYZUl6aEZNX1Y1Y0daMGgtVlVNLXpzWTJTOGZyeHBR?oc=5"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb080MW9oUWFqcHRJM2tJMTA2Q2dLSUprUnk2UXVoMnFZUWpidXRKUERPNk1sOHp2WEk2WVRBNVBhNXVZcXdEVldqeldtUmNmcGhQbC1fV1UyMnVyUEF6ZVNBQ1pNa2J0bTNzOEtvZXlhUjl1WmpGWF9vMERFcXk0bzJlX2hVaWlzRzNreGRhdzhaTVBpa24tbjZic1k4enhFdDhJYktRR0NKQlBzVGxCTjJCTjk5cFJZVkVHcmFwb1B5dnVjbjRkZEZsLVZpb1Q5dFhJ?oc=5"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVk5XTkcyaGVIbG5MVlExSUxGT2dSSTFfUjhwTjI2d1poX0RCU0wzc1Q0Snhxanl2VWJoNURJbVFkYmVaWnJ4YmRfYXBkMFVRV2VkQ2oxTnBkVFcxM2RmaGcwZklNTUFHVlpwVDMwUG9WUE1kRlFqVTFmaV9IOW1lc2E5dmNKODBseDZQSXIzZGRwbXdEd21saVFLT296ZDFhb29QMkxzdWR3cFBETVZNNnpSaERtQTV3T05FU1hyZFE0Y2JOeEtNaEV0OEY2U3VHRUVPM2pB?oc=5"
+        },
+        {
+          "name": "AI Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3BmWlZfVFhjb3lYZVdISGU5WFJFTVczMldIc1pYd3FsYzZ2Mk9UdWpNR0NwdU1SdTgyUWZzellvSGZmUnBsUS1MUXdoMGYtQnB2VDlhay1ZQ1llTmpRQ1VzWjhBRDh0dlFDMF80RkJlZjQwSkxCWWNITGdfbGp0SE9OM0QtRDcwX1NPS3FTQk9NT0szSE1yWjJpV3RkQTJIeElKQTNXTl9qUkpiTG1BMnc4Yw?oc=5"
+        }
+      ],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "extra_sources": [
+          {
+            "name": "The Hacker News",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcXBwdGFGZjJHQ3YtSTA4YlhmMUJVS1p5RHZRUUFKbDlCTmUtR1B3VkMyeU15NWRZSXBLbDRNNFpKOW15azZHQ2ZLU1ZWSG5mUVRQNm93S3NLS180T094dTk5Q2ozS2hlWHdWUldIaDRTLWlHaEE?oc=5"
+          },
+          {
+            "name": "The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPck9QaXFOVjM3Y1NTUjh5aTF4ZWxmbWZuMXNzZWFIeVptWExYeDEycmNPZWx2UTBrZFN0OXJyWm5QQXRGZUpWSTdhck9mVTdXSjRId3VoY1RDcmpWSmpFc0VwdEFYZUl6aEZNX1Y1Y0daMGgtVlVNLXpzWTJTOGZyeHBR?oc=5"
+          },
+          {
+            "name": "The Decoder",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb080MW9oUWFqcHRJM2tJMTA2Q2dLSUprUnk2UXVoMnFZUWpidXRKUERPNk1sOHp2WEk2WVRBNVBhNXVZcXdEVldqeldtUmNmcGhQbC1fV1UyMnVyUEF6ZVNBQ1pNa2J0bTNzOEtvZXlhUjl1WmpGWF9vMERFcXk0bzJlX2hVaWlzRzNreGRhdzhaTVBpa24tbjZic1k4enhFdDhJYktRR0NKQlBzVGxCTjJCTjk5cFJZVkVHcmFwb1B5dnVjbjRkZEZsLVZpb1Q5dFhJ?oc=5"
+          },
+          {
+            "name": "The Decoder",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVk5XTkcyaGVIbG5MVlExSUxGT2dSSTFfUjhwTjI2d1poX0RCU0wzc1Q0Snhxanl2VWJoNURJbVFkYmVaWnJ4YmRfYXBkMFVRV2VkQ2oxTnBkVFcxM2RmaGcwZklNTUFHVlpwVDMwUG9WUE1kRlFqVTFmaV9IOW1lc2E5dmNKODBseDZQSXIzZGRwbXdEd21saVFLT296ZDFhb29QMkxzdWR3cFBETVZNNnpSaERtQTV3T05FU1hyZFE0Y2JOeEtNaEV0OEY2U3VHRUVPM2pB?oc=5"
+          },
+          {
+            "name": "AI Magazine",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3BmWlZfVFhjb3lYZVdISGU5WFJFTVczMldIc1pYd3FsYzZ2Mk9UdWpNR0NwdU1SdTgyUWZzellvSGZmUnBsUS1MUXdoMGYtQnB2VDlhay1ZQ1llTmpRQ1VzWjhBRDh0dlFDMF80RkJlZjQwSkxCWWNITGdfbGp0SE9OM0QtRDcwX1NPS3FTQk9NT0szSE1yWjJpV3RkQTJIeElKQTNXTl9qUkpiTG1BMnc4Yw?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "OpenAI và Anthropic Phát Hiện Lỗ Hổng Mật Mã Giải Mã Cả Internet",
+          "description": "OpenAI và Anthropic vừa xác nhận các mô hình AI chưa ra mắt đã tìm ra lỗ hổng toán học nền tảng bảo vệ Internet. Quyết định khẩn cấp ngày 2/12 của chính phủ Mỹ buộc các bên phải đẩy nhanh lộ trình bảo mật sang mật mã hậu lượng tử trước năm 2027. Đừng đợi đến khi hệ thống bị xâm nhập mới nâng cấp. Theo dõi kênh A Hít Official để cập nhật những bài học công nghệ thực chiến nhất.",
+          "hashtags": [
+            "#AHitOfficial",
+            "#AI",
+            "#OpenAI",
+            "#Anthropic",
+            "#CyberSecurity",
+            "#PostQuantum",
+            "#TechNews",
+            "#BaoMat",
+            "#MatMa",
+            "#ImanStyle"
+          ],
+          "keywords": [
+            "OpenAI",
+            "Anthropic",
+            "lỗ hổng mật mã",
+            "mật mã hậu lượng tử",
+            "bảo mật internet",
+            "NSA",
+            "NIST",
+            "Shafi Goldwasser",
+            "AI security"
+          ],
+          "tiktok_caption": "OpenAI và Anthropic phát hiện AI bẻ khóa được mật mã Internet. Cột mốc 2027 là sinh tử! #AHitOfficial #AI #CyberSecurity #Tech"
+        },
+        "spoken_text": "OpenAI và Anthropic vừa phát hiện lỗ hổng bảo vệ toàn bộ Internet.\nNhưng điều nguy hiểm nhất không nằm ở con AI, mà ở một quyết định mật mình sẽ chỉ ra ở cuối.\nHai đối thủ lớn nhất bắt tay ra tuyên bố chung. Điều này chưa từng có.\nKhi thử nghiệm mô hình mới, AI của họ tự tìm ra điểm yếu toán học.\nĐiểm yếu này đã tồn tại từ lâu ngay trong nền tảng Internet.\nBạn nghĩ dữ liệu của mình đang an toàn tuyệt đối? Bạn đã lầm.\nHai lab AI hàng đầu đều độc lập phát hiện cùng một sự thật.\nHọ không công bố cách làm. Họ giấu kín mốc thời gian. Vì nó quá nguy hiểm.\nNếu phòng lab Mỹ làm được, các đối thủ bên ngoài cũng sẽ làm được.\nNhiều người tưởng mật mã hiện tại dùng tốt thêm vài thập kỷ.\nTư duy đó sẽ bóp chết doanh nghiệp của bạn.\nChuẩn mật mã mới NIST Post-Quantum vẫn an toàn.\nNhưng hạ tầng cũ đang đứng trước nguy cơ sụp đổ sớm hơn.\nChính phủ Mỹ phát thông báo ngày 2 tháng 12 vừa qua.\nHọ kêu gọi khẩn cấp đẩy nhanh di tản sang mật mã hậu lượng tử.\nCơ quan An ninh Quốc gia NSA đã vạch sẵn các bước để các bên làm theo.\nBắt buộc phải hành động. Không còn đường lùi.\nOpenAI và Anthropic phải ép gấp tiến độ chuyển đổi hệ thống.\nKế hoạch cũ mất vài năm. Giờ họ cắt xuống ngắn nhất.\nHạn chót hoàn thành được đẩy lên nửa đầu 2027.\nCác hệ thống quan trọng nhất sẽ phải xong sớm hơn.\n2027 không phải con số ngẫu nhiên. Đó là ranh giới sinh tồn.\nNếu bạn làm sản phẩm, nếu bạn chịu trách nhiệm dữ liệu, thời gian của bạn sắp hết.\nĐừng chờ bị tấn công mới quýnh quáng nâng cấp.\nShafi Goldwasser, chủ nhân giải Turing, vừa đưa ra cảnh báo.\nCấm đoán nghiên cứu không bao giờ ngăn được kẻ xấu tìm ra cách tấn công.\nKẻ thù sẽ không dừng lại. Phòng thủ chủ động là con đường duy nhất.\nSiết chặt an ninh là cách duy nhất để sinh tồn.\nBây giờ, hãy nhìn lại bí mật ở đầu video.\nQuyết định ngày 2 tháng 12 là hồi chuông báo động đỏ từ chính phủ Mỹ.\nSự chênh lệch tốc độ giữa tấn công và phòng thủ.\nCả hai hãng chấp nhận khoá kín phương pháp, không công bố công khai.\nHọ hiểu rõ nguy cơ. Còn bạn thì sao?\nBài học lớn nhất: Bỏ ngay tư duy dựa dẫm vào công nghệ cũ.\nTìm hiểu và chuẩn bị chuyển đổi sang mật mã hậu lượng tử ngay hôm nay.\nBạn sẽ chủ động nâng cấp, hay chờ đến khi bị phá khóa mới chịu hành động?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "OpenAI và Anthropic",
+                "vừa phát hiện lỗ hổng",
+                "bảo vệ toàn bộ Internet."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "OpenAI Anthropic cryptography joint statement"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng điều nguy hiểm nhất",
+                "không nằm ở con AI,",
+                "mà ở một quyết định mật",
+                "mình sẽ chỉ ra ở cuối."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hai đối thủ lớn nhất",
+                "bắt tay ra tuyên bố chung.",
+                "Điều này chưa từng có."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khi thử nghiệm mô hình mới,",
+                "AI của họ tự tìm ra",
+                "điểm yếu toán học."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Điểm yếu này",
+                "đã tồn tại từ lâu",
+                "ngay trong nền tảng Internet."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn nghĩ dữ liệu của mình",
+                "đang an toàn tuyệt đối?",
+                "Bạn đã lầm."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hai lab AI hàng đầu",
+                "đều độc lập phát hiện",
+                "cùng một sự thật."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "OpenAI"
+                  },
+                  {
+                    "label": "Anthropic"
+                  }
+                ],
+                "unit": "",
+                "title": "Hai lab đồng phát hiện lỗ hổng"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ không công bố cách làm.",
+                "Họ giấu kín mốc thời gian.",
+                "Vì nó quá nguy hiểm."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu phòng lab Mỹ làm được,",
+                "các đối thủ bên ngoài",
+                "cũng sẽ làm được."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhiều người tưởng",
+                "mật mã hiện tại",
+                "dùng tốt thêm vài thập kỷ."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tư duy đó sẽ bóp chết",
+                "doanh nghiệp của bạn."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chuẩn mật mã mới",
+                "NIST Post-Quantum",
+                "vẫn an toàn."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "NIST post quantum cryptography standards"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng hạ tầng cũ",
+                "đang đứng trước nguy cơ",
+                "sụp đổ sớm hơn."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chính phủ Mỹ phát thông báo",
+                "ngày 2 tháng 12 vừa qua."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": 2,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ kêu gọi khẩn cấp",
+                "đẩy nhanh di tản sang",
+                "mật mã hậu lượng tử."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cơ quan An ninh Quốc gia NSA",
+                "đã vạch sẵn các bước",
+                "để các bên làm theo."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "NSA Post Quantum Cryptography guidance"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bắt buộc phải hành động.",
+                "Không còn đường lùi."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "OpenAI và Anthropic",
+                "phải ép gấp tiến độ",
+                "chuyển đổi hệ thống."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kế hoạch cũ mất vài năm.",
+                "Giờ họ cắt xuống ngắn nhất."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hạn chót hoàn thành",
+                "được đẩy lên nửa đầu 2027."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Lộ trình di tản cũ",
+                    "value": 2030
+                  },
+                  {
+                    "label": "Mốc hoàn thành mới",
+                    "value": 2027
+                  }
+                ],
+                "unit": "",
+                "title": "Mốc hoàn thành di tản mật mã mới"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Các hệ thống quan trọng nhất",
+                "sẽ phải xong sớm hơn."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "2027 không phải con số ngẫu nhiên.",
+                "Đó là ranh giới sinh tồn."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": 2027,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn làm sản phẩm,",
+                "nếu bạn chịu trách nhiệm dữ liệu,",
+                "thời gian của bạn sắp hết."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đừng chờ bị tấn công",
+                "mới quýnh quáng nâng cấp."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Shafi Goldwasser,",
+                "chủ nhân giải Turing,",
+                "vừa đưa ra cảnh báo."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Shafi Goldwasser cryptography Turing Award"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cấm đoán nghiên cứu",
+                "không bao giờ ngăn được kẻ xấu",
+                "tìm ra cách tấn công."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kẻ thù sẽ không dừng lại.",
+                "Phòng thủ chủ động là con đường duy nhất."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Siết chặt an ninh",
+                "là cách duy nhất để sinh tồn."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bây giờ,",
+                "hãy nhìn lại bí mật ở đầu video."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Quyết định ngày 2 tháng 12",
+                "là hồi chuông báo động đỏ",
+                "từ chính phủ Mỹ."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": 2,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Sự chênh lệch tốc độ",
+                "giữa tấn công và phòng thủ."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "hbar",
+                "items": [
+                  {
+                    "label": "Tốc độ AI tìm lỗ hổng",
+                    "value": 90
+                  },
+                  {
+                    "label": "Tốc độ nâng cấp hệ thống",
+                    "value": 35
+                  }
+                ],
+                "unit": "",
+                "title": "Mức độ lệch pha bảo mật hiện tại"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cả hai hãng chấp nhận",
+                "khoá kín phương pháp,",
+                "không công bố công khai."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ hiểu rõ nguy cơ.",
+                "Còn bạn thì sao?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bài học lớn nhất:",
+                "Bỏ ngay tư duy",
+                "dựa dẫm vào công nghệ cũ."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tìm hiểu và chuẩn bị chuyển đổi",
+                "sang mật mã hậu lượng tử",
+                "ngay hôm nay."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn sẽ chủ động nâng cấp,",
+                "hay chờ đến khi bị phá khóa",
+                "mới chịu hành động?"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú sốc từ phòng lab",
+              "card_start": 0
+            },
+            {
+              "label": "Sự thật về mật mã",
+              "card_start": 6
+            },
+            {
+              "label": "Cột mốc 2 tháng 12",
+              "card_start": 13
+            },
+            {
+              "label": "Cột mốc sinh tử 2027",
+              "card_start": 17
+            },
+            {
+              "label": "Bài học từ giải Turing",
+              "card_start": 24
+            },
+            {
+              "label": "Giải mã bí mật và hành động",
+              "card_start": 28
+            }
+          ]
+        },
+        "script_path": "output/2026-12-05/2026-12-05-evening-joint-statement-from-openai-and-anthropi/video/script.json",
+        "script_msg_id": 1595,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
     }
   }
 }
