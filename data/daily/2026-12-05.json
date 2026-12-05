@@ -914,7 +914,7 @@
       }
     },
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "style": "warm-bar",
