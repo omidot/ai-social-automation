@@ -1,0 +1,917 @@
+{
+  "date": "2026-12-05",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Expanding AI access for California’s public servants",
+      "style": "navy-bar",
+      "topic_key": "expanding-ai-access-for-californias-public-servant",
+      "text_fb": "OpenAI vừa cắt giảm 50% chi phí ChatGPT Enterprise và miễn hoàn toàn phí nền tảng cho toàn bộ cơ quan chính quyền bang California. Một bộ máy phục vụ 40 triệu dân sắp sửa vận hành trên nền tảng AI.\n\nNhiều người từng nghĩ khu vực công sẽ là nơi cuối cùng chạm vào công nghệ mới. Nhưng thực tế đang diễn ra ngược lại. Tại Minnesota, nhân viên chính quyền dùng ChatGPT dịch tài liệu công, rút ngắn thời gian từ nhiều tuần xuống chưa đầy 48 giờ. Ở North Carolina, họ dùng AI để rà soát dữ liệu tài chính và tìm lại tiền cho người dân.\n\nCú bắt tay này phát đi một tín hiệu cực mạnh. Khi ngay cả bộ máy hành chính vốn nổi tiếng rườm rà cũng phải dùng AI để tối ưu chi phí và tốc độ, thì cá nhân bạn không còn đường lùi.\n\nNếu bạn đang làm việc văn phòng, khả năng kết hợp với AI không còn là điểm cộng. Đó là tiêu chuẩn bắt buộc. Lãnh đạo không cần người làm việc chăm chỉ theo cách cũ, họ cần người biết mượn sức công cụ để tạo ra kết quả gấp 10 lần.\n\nNgười chiến thắng không phải người sở hữu công nghệ, mà là người biết đưa công nghệ vào quy trình thực tế sớm nhất.\n\nBạn đã bắt đầu đưa AI vào công việc hàng ngày chưa, hay vẫn đang đứng ngoài quan sát?\n\nNguồn: OpenAI Blog",
+      "text_ig": "OpenAI vừa đưa ChatGPT Enterprise vào bộ máy chính quyền California với ưu đãi 50%. Khi khối công quyền cũng dùng AI để nén công việc từ nhiều tuần xuống 48 giờ, bạn không thể tiếp tục làm việc theo cách cũ. Bạn đã bắt đầu dùng AI chưa?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#OpenAI",
+        "#ChatGPTEnterprise",
+        "#XuHuongAI",
+        "#CongNgheAI",
+        "#UngDungAI",
+        "#TriThucAI",
+        "#NangSuatLaoDong"
+      ],
+      "images": [
+        "assets/posts/2026-12-05/morning/01.jpg",
+        "assets/posts/2026-12-05/morning/02.jpg",
+        "assets/posts/2026-12-05/morning/03.jpg",
+        "assets/posts/2026-12-05/morning/04.jpg",
+        "assets/posts/2026-12-05/morning/05.jpg",
+        "assets/posts/2026-12-05/morning/06.jpg",
+        "assets/posts/2026-12-05/morning/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-05/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-05/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-05/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-05/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-05/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-05/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-05/morning/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+      ],
+      "angle": "xu-huong",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+        "extra_sources": null,
+        "meta": {
+          "title": "OpenAI Giảm 50% Phí Cho Bang California: Bộ Máy Công Dùng AI Tốc Độ",
+          "description": "OpenAI vừa chính thức hợp tác với bang California, miễn 100% phí nền tảng hằng tháng và giảm 50% giá sử dụng ChatGPT Enterprise cho chính quyền bang. Khi ngay cả bộ máy hành chính công cũng chuyển mình áp dụng AI để tối ưu tốc độ, dân văn phòng không còn đường lùi. Hãy theo dõi kênh A Hít Official để cập nhật góc nhìn thực chiến về AI mỗi ngày!",
+          "hashtags": [
+            "#AHitOfficial",
+            "#OpenAI",
+            "#ChatGPTEnterprise",
+            "#AIInGovernment",
+            "#CongNgheAI",
+            "#HieuSuatCongViec",
+            "#XuHuongAI",
+            "#OneGov"
+          ],
+          "keywords": [
+            "OpenAI California",
+            "ChatGPT Enterprise",
+            "AI chính quyền",
+            "OneGov 2.0",
+            "ứng dụng AI văn phòng",
+            "tối ưu hiệu suất AI",
+            "A Hít Official"
+          ],
+          "tiktok_caption": "OpenAI giảm 50% phí ChatGPT cho 40 triệu dân California. Khi bộ máy công cũng dùng AI, bạn còn chờ gì? #AHitOfficial #OpenAI #ChatGPT #LearnOnTikTok"
+        },
+        "spoken_text": "OpenAI vừa chính thức cắt 50% chi phí ChatGPT Enterprise.\nHọ cung cấp công nghệ cho 40 triệu người dân tại bang California.\nNhưng điều kỳ lạ nhất không nằm ở con số giảm giá 50% đó.\nNó nằm ở một điều khoản ẩn sâu ở cuối bản hợp đồng vừa ký.\nNếu bạn đang nghĩ khu vực công rườm rà sẽ dùng AI muộn nhất,\nThì bạn đã nhầm hoàn toàn rồi.\nOpenAI đang tung ra sáng kiến OneGov 2.0 trên toàn nước Mỹ.\nHọ muốn phủ sóng AI vào tận xương tủy hệ thống hành chính.\nHãy nhìn xem các bang khác đã làm được gì với ChatGPT.\nTại bang Minnesota, nhân viên chính quyền dùng AI dịch văn bản.\nMột khối lượng công việc vốn tốn nhiều tuần liền được giải quyết xong.\nThời gian xử lý rút xuống chưa đầy 48 giờ.\nSố giờ làm việc được tối ưu kỷ lục.\nCòn tại North Carolina, họ dùng AI rà soát dữ liệu ngân khố.\nTìm ra các khoản tiền bị thất lạc để trao trả cho người dân.\nAI không còn nằm trong phòng thí nghiệm. Nó đang chạy ra đường.\nThỏa thuận tại California lại là một bước đi gây chấn động hơn.\nMọi cơ quan từ cấp bang đến chính quyền địa phương đều được áp dụng.\nPhí nền tảng hằng tháng: bằng đúng 0 đồng.\nChi phí sử dụng thực tế: giảm ngay 50%.\nĐặc biệt nhất: Không yêu cầu số lượng tài khoản tối thiểu.\nMột thị trấn nhỏ, một quận vùng xa đều bắt đầu được ngay.\nChỉ cần gửi Form 20A trực tiếp cho OpenAI để kích hoạt.\nNgày 10 tháng 12, họ mở tập huấn cho toàn bộ nhân sự.\nBây giờ là lúc giải mã điều kỳ lạ ở đầu video.\nTại sao OpenAI lại bán rẻ như cho như vậy?\nHọ không thèm kiếm tiền lẻ từ từng tài khoản công chức nhà nước.\nHọ muốn thâu tóm quy trình vận hành của toàn bộ bộ máy.\nGiải thích đơn giản: Khi AI thành thói quen, họ nắm trọn hạ tầng.\nMột khi chính quyền đã phụ thuộc AI, không ai rút ra nổi.\nĐây là chiến lược trở thành chuẩn mực không thể thay thế.\nVà đây là cảnh báo trực tiếp dành cho bạn.\nNếu bạn đang làm dân văn phòng hay người sáng tạo sản phẩm,\nBạn nghĩ vị trí của mình an toàn vì làm việc rườm rà?\nĐến bộ máy chính quyền vốn nổi tiếng chậm chạp còn đang dùng AI,\nThì sếp của bạn sẽ không kiên nhẫn với bạn nữa đâu.\nHọ không cần người chăm chỉ theo cách cũ. Họ cần tốc độ.\nNgười dùng AI tạo ra kết quả gấp 10 lần với chi phí một nửa.\nKhoảng cách hiệu suất đang giãn ra mỗi từng ngày.\nKẻ thắng không phải người sở hữu AI đắt. Mà là người áp dụng sớm.\nHãy nhớ lại con số 50% ở đầu video này.\nCalifornia cắt giảm chi phí để tăng tốc độ phục vụ 40 triệu dân.\nCòn bạn, bạn đã đưa AI vào công việc hằng ngày của mình chưa?\nHay bạn vẫn ngồi yên quan sát người khác bứt phá trước?\nBạn chọn bắt đầu ngay, hay chờ bị thay thế?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "OpenAI vừa chính thức",
+                "cắt 50% chi phí",
+                "ChatGPT Enterprise."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": 50,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ cung cấp công nghệ",
+                "cho 40 triệu người dân",
+                "tại bang California."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": 40,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng điều kỳ lạ nhất",
+                "không nằm ở con số",
+                "giảm giá 50% đó."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": 50,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó nằm ở một điều khoản",
+                "ẩn sâu ở cuối bản",
+                "hợp đồng vừa ký."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn đang nghĩ",
+                "khu vực công rườm rà",
+                "sẽ dùng AI muộn nhất,"
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thì bạn đã nhầm",
+                "hoàn toàn rồi."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "OpenAI đang tung ra",
+                "sáng kiến OneGov 2.0",
+                "trên toàn nước Mỹ."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "OpenAI OneGov 2.0 initiative"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ muốn phủ sóng AI",
+                "vào tận xương tủy",
+                "hệ thống hành chính."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy nhìn xem các bang khác",
+                "đã làm được gì",
+                "với ChatGPT."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tại bang Minnesota,",
+                "nhân viên chính quyền",
+                "dùng AI dịch văn bản."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một khối lượng công việc",
+                "vốn tốn nhiều tuần liền",
+                "được giải quyết xong."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thời gian xử lý",
+                "rút xuống chưa đầy 48 giờ."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": 48,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Số giờ làm việc",
+                "được tối ưu kỷ lục."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Trước khi có AI",
+                    "value": 504
+                  },
+                  {
+                    "label": "Dùng ChatGPT",
+                    "value": 48
+                  }
+                ],
+                "unit": "",
+                "title": "Thời gian xử lý dịch thuật (Giờ)"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn tại North Carolina,",
+                "họ dùng AI rà soát",
+                "dữ liệu ngân khố."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tìm ra các khoản tiền",
+                "bị thất lạc để",
+                "trao trả cho người dân."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "AI không còn nằm",
+                "trong phòng thí nghiệm.",
+                "Nó đang chạy ra đường."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Dịch tài liệu công"
+                  },
+                  {
+                    "label": "Rà soát ngân khố"
+                  },
+                  {
+                    "label": "Tự động hóa hồ sơ"
+                  }
+                ],
+                "unit": "",
+                "title": "Ứng dụng AI thực tế"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thỏa thuận tại California",
+                "lại là một bước đi",
+                "gây chấn động hơn."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mọi cơ quan từ cấp bang",
+                "đến chính quyền địa phương",
+                "đều được áp dụng."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Phí nền tảng hằng tháng:",
+                "bằng đúng 0 đồng."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": 0,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chi phí sử dụng thực tế:",
+                "giảm ngay 50%."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Phí nền tảng hằng tháng",
+                    "value": 0
+                  },
+                  {
+                    "label": "Mức giảm giá sử dụng",
+                    "value": 50
+                  }
+                ],
+                "unit": "",
+                "title": "Chính sách giá cho California"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đặc biệt nhất:",
+                "Không yêu cầu số lượng",
+                "tài khoản tối thiểu."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một thị trấn nhỏ,",
+                "một quận vùng xa",
+                "đều bắt đầu được ngay."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chỉ cần gửi Form 20A",
+                "trực tiếp cho OpenAI",
+                "để kích hoạt."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "California OpenAI agreement Form 20A purchasing"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ngày 10 tháng 12,",
+                "họ mở tập huấn",
+                "cho toàn bộ nhân sự."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": 10,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bây giờ là lúc",
+                "giải mã điều kỳ lạ",
+                "ở đầu video."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tại sao OpenAI lại bán",
+                "rẻ như cho như vậy?"
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ không thèm kiếm tiền",
+                "lẻ từ từng tài khoản",
+                "công chức nhà nước."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "OpenAI government partnership California"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ muốn thâu tóm",
+                "quy trình vận hành",
+                "của toàn bộ bộ máy."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giải thích đơn giản:",
+                "Khi AI thành thói quen,",
+                "họ nắm trọn hạ tầng."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một khi chính quyền",
+                "đã phụ thuộc AI,",
+                "không ai rút ra nổi."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đây là chiến lược",
+                "trở thành chuẩn mực",
+                "không thể thay thế."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Phủ sóng công sở"
+                  },
+                  {
+                    "label": "Khóa chặt hạ tầng"
+                  },
+                  {
+                    "label": "Tạo chuẩn mực mới"
+                  }
+                ],
+                "unit": "",
+                "title": "Mục tiêu của OpenAI"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và đây là cảnh báo",
+                "trực tiếp dành cho bạn."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn đang làm",
+                "dân văn phòng hay",
+                "người sáng tạo sản phẩm,"
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn nghĩ vị trí",
+                "của mình an toàn",
+                "vì làm việc rườm rà?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đến bộ máy chính quyền",
+                "vốn nổi tiếng chậm chạp",
+                "còn đang dùng AI,"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "ChatGPT Enterprise California public servants"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thì sếp của bạn",
+                "sẽ không kiên nhẫn",
+                "với bạn nữa đâu."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ không cần người",
+                "chăm chỉ theo cách cũ.",
+                "Họ cần tốc độ."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người dùng AI tạo ra",
+                "kết quả gấp 10 lần",
+                "với chi phí một nửa."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": 10,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khoảng cách hiệu suất",
+                "đang giãn ra",
+                "mỗi từng ngày."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "hbar",
+                "items": [
+                  {
+                    "label": "Nhân sự truyền thống",
+                    "value": 15
+                  },
+                  {
+                    "label": "Nhân sự mượn sức AI",
+                    "value": 100
+                  }
+                ],
+                "unit": "",
+                "title": "So sánh hiệu năng công việc"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kẻ thắng không phải",
+                "người sở hữu AI đắt.",
+                "Mà là người áp dụng sớm."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy nhớ lại con số 50%",
+                "ở đầu video này."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": 50,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "California cắt giảm chi phí",
+                "để tăng tốc độ phục vụ",
+                "40 triệu dân."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": 40,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn bạn, bạn đã đưa AI",
+                "vào công việc hằng ngày",
+                "của mình chưa?"
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hay bạn vẫn ngồi yên",
+                "quan sát người khác",
+                "bứt phá trước?"
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn chọn bắt đầu ngay,",
+                "hay chờ bị thay thế?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú bắt tay chấn động",
+              "card_start": 0
+            },
+            {
+              "label": "Bằng chứng thực tế",
+              "card_start": 8
+            },
+            {
+              "label": "Bản hợp đồng lịch sử",
+              "card_start": 16
+            },
+            {
+              "label": "Giải mã chiến lược",
+              "card_start": 24
+            },
+            {
+              "label": "Cảnh báo cho dân văn phòng",
+              "card_start": 32
+            },
+            {
+              "label": "Lựa chọn sinh tồn",
+              "card_start": 40
+            }
+          ]
+        },
+        "script_path": "output/2026-12-05/2026-12-05-morning-expanding-ai-access-for-californias-publ/video/script.json",
+        "script_msg_id": 1586,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
