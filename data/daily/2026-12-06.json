@@ -1,0 +1,725 @@
+{
+  "date": "2026-12-06",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Học thêm 10 công cụ AI nữa không làm bạn giỏi hơn",
+      "style": "mono-bar",
+      "topic_key": "hoc-them-10-cong-cu-ai-nua-khong-lam-ban-gioi-hon",
+      "text_fb": "Thử thêm 10 AI không giúp bạn giỏi hơn.\n\nTuần nào mình cũng thấy mọi người sốt sắng truyền tay nhau danh sách hàng chục ứng dụng AI mới ra mắt. Bạn lưu hàng trăm bài viết, tải đủ loại phần mềm, nhưng hiệu suất công việc vẫn giậm chân tại chỗ. Lý do rất đơn giản: bạn đang sưu tập công cụ chứ không phải rèn luyện tư duy.\n\nCông cụ chỉ là vật phóng đại năng lực có sẵn của bạn. Nếu bạn không biết cách đặt câu hỏi, không hiểu bản chất bài toán mình đang giải quyết, thì dù sở hữu công cụ mạnh nhất thế giới, kết quả trả về vẫn là rác. Một người dùng duy nhất ChatGPT nhưng hiểu sâu sắc về công việc của mình luôn tạo ra giá trị gấp mười lần người đăng ký mười dịch vụ AI khác nhau mà chỉ biết gõ vài dòng prompt hời hợt.\n\nSự thật là những người dẫn đầu không tốn thời gian chạy theo từng xu hướng AI xuất hiện mỗi sáng. Họ chọn ra đúng một hoặc hai nền tảng phù hợp nhất, thấu hiểu từng giới hạn của nó và biến nó thành một phần trong quy trình làm việc hằng ngày. Kỹ năng đặt câu hỏi, tư duy phản biện và khả năng kiểm định kết quả mới là thứ quyết định bạn có bị thay thế hay không.\n\nĐừng biến mình thành kho chứa ứng dụng vô dụng. Hãy dừng việc tìm kiếm công cụ thần kỳ tiếp theo và bắt đầu tối ưu hóa cách bạn suy nghĩ ngay hôm nay. Bạn đang dùng bao nhiêu công cụ AI mỗi ngày và chúng thực sự giúp bạn giải quyết được việc gì?",
+      "text_ig": "Thử thêm 10 AI không giúp bạn giỏi hơn. Bạn đang sưu tập công cụ hay thực sự rèn luyện tư duy? Đừng chạy theo xu hướng. Hãy làm chủ một nền tảng và tối ưu hóa cách đặt câu hỏi ngay hôm nay. Bạn nghĩ sao?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#ArtificialIntelligence",
+        "#CongNgheAI",
+        "#TuDuyAI",
+        "#NangSuatLamViec",
+        "#PhapTrienBanThan",
+        "#KynangGiaiQuyetVanDe",
+        "#GocNhanChuyenGia",
+        "#HocHieuQua",
+        "#CongCuAI"
+      ],
+      "images": [
+        "assets/posts/2026-12-06/morning/01.jpg",
+        "assets/posts/2026-12-06/morning/02.jpg",
+        "assets/posts/2026-12-06/morning/03.jpg",
+        "assets/posts/2026-12-06/morning/04.jpg",
+        "assets/posts/2026-12-06/morning/05.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-06/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-06/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-06/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-06/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-06/morning/05.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": null,
+        "extra_sources": null,
+        "meta": {
+          "title": "Học Thêm 10 Công Cụ AI Nữa Không Giúp Bạn Giỏi Hơn",
+          "description": "Rất nhiều người sa bẫy sưu tập công cụ AI mà quên mất tư duy mới là thứ quyết định hiệu suất. Video này chỉ ra vì sao dùng 1 nền tảng sâu sắc hiệu quả gấp 10 lần 10 công cụ hời hợt, đồng thời tiết lộ 3 kỹ năng cốt lõi giúp bạn không bị thay thế. Nhấn theo dõi kênh A Hít Official để cập nhật góc nhìn công nghệ thực chiến!",
+          "hashtags": [
+            "#AHitOfficial",
+            "#AI",
+            "#CongNghe",
+            "#TuDuyAI",
+            "#ChatGPT",
+            "#HieuSuat",
+            "#KienThucAI",
+            "#PhanBien"
+          ],
+          "keywords": [
+            "AI",
+            "ChatGPT",
+            "công cụ AI",
+            "tư duy AI",
+            "hiệu suất công việc",
+            "học AI",
+            "A Hít Official"
+          ],
+          "tiktok_caption": "Học 10 công cụ AI chưa chắc giỏi hơn 1 người hiểu sâu ChatGPT! #AHitOfficial #AI #TuDuy #HieuSuat"
+        },
+        "spoken_text": "Bạn lưu 100 bài viết AI Tải 10 ứng dụng mới tuần này Nhưng hiệu suất vẫn giậm chân\nVấn đề không ở công cụ Nó nằm ở cách suy nghĩ Bạn đang sập bẫy truyền thông\nBạn đang sưu tập ứng dụng Thay vì rèn luyện tư duy Đó là sai lầm số đông\nNgay trong video này Mình sẽ tiết lộ 3 kỹ năng Giúp bạn không bị thay thế\nTuần nào mạng xã hội Cũng truyền tay hàng chục app Khiến bạn cảm thấy sốt sắng\nBạn sợ mình bị bỏ lại Nên vội vàng bấm lưu tất cả Rồi để đó không bao giờ dùng\nNhưng hãy tỉnh táo nhìn lại Công cụ chỉ phóng đại năng lực Nó không tư duy thay bạn\nNếu năng lực là số 0 Phóng đại lên vẫn bằng số 0 Không có phép thuật nào ở đây\nKhông biết cách đặt câu hỏi Không hiểu bản chất bài toán Công cụ mạnh nhất cũng bằng rác\nGõ một câu prompt hời hợt Kết quả nhận về chỉ là rác Lãng phí thời gian của bạn\nĐăng ký 10 dịch vụ đắt đỏ Không giúp bạn giỏi hơn Chỉ làm bạn tốn tiền vô ích\nRất nhiều người mắc bẫy này Tưởng mình đang tiến lên Nhưng thực ra đang giậm chân\nHãy nhìn sự khác biệt này Một người chỉ dùng duy nhất ChatGPT Nhưng thấu hiểu sâu công việc\nHọ tạo ra giá trị vượt trội So với kẻ sở hữu 10 app Mà chỉ biết dùng hời hợt\nGiá trị tạo ra gấp mười Chỉ nhờ hiểu sâu một thứ\nVì sao có sự chênh lệch? Vì AI không tự nghĩ được Nó chạy theo tư duy bạn\nNếu tư duy sắc bén AI là vũ khí hạng nặng Nếu tư duy mờ nhạt AI chỉ là đồ chơi đắt\nĐừng biến mình thành kho chứa Những ứng dụng vô dụng Vừa tốn tiền vừa tốn sức\nNhững người dẫn đầu làm gì? Họ không chạy theo xu hướng Họ chọn sự tập trung\nHọ chọn đúng 1 hoặc 2 AI Phù hợp nhất với công việc Và khai thác tối đa nó\nThấu hiểu từng giới hạn Nắm rõ điểm mạnh điểm yếu Biến nó thành thói quen\nHọ không tốn 2 giờ sáng Để vò đầu bứt tóc Thử các phần mềm vô thưởng\nHọ dành thời gian đó Đào sâu kiến thức chuyên môn Tối ưu hóa cách suy nghĩ\nĐó là sự khác biệt lớn Giữa người tạo ra kết quả Và kẻ chỉ biết sưu tập\nĐúng như lời hứa ban đầu Đây là 3 kỹ năng cốt lõi Giúp bạn luôn sống sót\nMột: Đặt câu hỏi trúng đích Hai: Tư duy phản biện sắc Ba: Kiểm định kết quả trả về\nChính 3 kỹ năng này Mới quyết định vị thế bạn Không phải số lượng app có\nDù làm sản phẩm AI Hay là người dùng công nghệ Nếu thiếu 3 kỹ năng này\nBạn sẽ sớm bị đào thải Bởi người biết tư duy thực Và làm chủ công nghệ sâu\nHãy dừng việc tìm kiếm Công cụ thần kỳ tiếp theo Nó không tồn tại đâu\nĐừng sưu tập 10 ứng dụng Hãy làm chủ 1 nền tảng Tối ưu tư duy mỗi ngày\nNhìn lại bài viết bạn lưu Bạn đã dùng được bao nhiêu? Hay chỉ làm đầy bộ nhớ?\nBạn chọn làm chủ 1 nền tảng Hay tiếp tục lưu 10 app rác? Comment góc nhìn bên dưới nhé",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Bạn lưu 100 bài viết AI",
+                "Tải 10 ứng dụng mới tuần này",
+                "Nhưng hiệu suất vẫn giậm chân"
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": 100,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vấn đề không ở công cụ",
+                "Nó nằm ở cách suy nghĩ",
+                "Bạn đang sập bẫy truyền thông"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đang sưu tập ứng dụng",
+                "Thay vì rèn luyện tư duy",
+                "Đó là sai lầm số đông"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "ChatGPT OpenAI application"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ngay trong video này",
+                "Mình sẽ tiết lộ 3 kỹ năng",
+                "Giúp bạn không bị thay thế"
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tuần nào mạng xã hội",
+                "Cũng truyền tay hàng chục app",
+                "Khiến bạn cảm thấy sốt sắng"
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn sợ mình bị bỏ lại",
+                "Nên vội vàng bấm lưu tất cả",
+                "Rồi để đó không bao giờ dùng"
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng hãy tỉnh táo nhìn lại",
+                "Công cụ chỉ phóng đại năng lực",
+                "Nó không tư duy thay bạn"
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu năng lực là số 0",
+                "Phóng đại lên vẫn bằng số 0",
+                "Không có phép thuật nào ở đây"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Bài viết lưu",
+                    "value": 100
+                  },
+                  {
+                    "label": "Ứng dụng tải",
+                    "value": 10
+                  },
+                  {
+                    "label": "Hiệu suất tăng",
+                    "value": 0
+                  }
+                ],
+                "unit": "",
+                "title": "Thực trạng sưu tập công cụ"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không biết cách đặt câu hỏi",
+                "Không hiểu bản chất bài toán",
+                "Công cụ mạnh nhất cũng bằng rác"
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Gõ một câu prompt hời hợt",
+                "Kết quả nhận về chỉ là rác",
+                "Lãng phí thời gian của bạn"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đăng ký 10 dịch vụ đắt đỏ",
+                "Không giúp bạn giỏi hơn",
+                "Chỉ làm bạn tốn tiền vô ích"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": 10,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Rất nhiều người mắc bẫy này",
+                "Tưởng mình đang tiến lên",
+                "Nhưng thực ra đang giậm chân"
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy nhìn sự khác biệt này",
+                "Một người chỉ dùng duy nhất ChatGPT",
+                "Nhưng thấu hiểu sâu công việc"
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ tạo ra giá trị vượt trội",
+                "So với kẻ sở hữu 10 app",
+                "Mà chỉ biết dùng hời hợt"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "1 AI hiểu sâu",
+                    "value": 10
+                  },
+                  {
+                    "label": "10 AI hời hợt",
+                    "value": 1
+                  }
+                ],
+                "unit": "",
+                "title": "Giá trị công việc tạo ra"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giá trị tạo ra gấp mười",
+                "Chỉ nhờ hiểu sâu một thứ"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": 10,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vì sao có sự chênh lệch?",
+                "Vì AI không tự nghĩ được",
+                "Nó chạy theo tư duy bạn"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu tư duy sắc bén",
+                "AI là vũ khí hạng nặng",
+                "Nếu tư duy mờ nhạt",
+                "AI chỉ là đồ chơi đắt"
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đừng biến mình thành kho chứa",
+                "Những ứng dụng vô dụng",
+                "Vừa tốn tiền vừa tốn sức"
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Những người dẫn đầu làm gì?",
+                "Họ không chạy theo xu hướng",
+                "Họ chọn sự tập trung"
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ chọn đúng 1 hoặc 2 AI",
+                "Phù hợp nhất với công việc",
+                "Và khai thác tối đa nó"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "ChatGPT"
+                  },
+                  {
+                    "label": "Claude"
+                  },
+                  {
+                    "label": "Perplexity"
+                  }
+                ],
+                "unit": "",
+                "title": "Nền tảng phổ biến"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thấu hiểu từng giới hạn",
+                "Nắm rõ điểm mạnh điểm yếu",
+                "Biến nó thành thói quen"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ không tốn 2 giờ sáng",
+                "Để vò đầu bứt tóc",
+                "Thử các phần mềm vô thưởng"
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": 2,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ dành thời gian đó",
+                "Đào sâu kiến thức chuyên môn",
+                "Tối ưu hóa cách suy nghĩ"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đó là sự khác biệt lớn",
+                "Giữa người tạo ra kết quả",
+                "Và kẻ chỉ biết sưu tập"
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đúng như lời hứa ban đầu",
+                "Đây là 3 kỹ năng cốt lõi",
+                "Giúp bạn luôn sống sót"
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một: Đặt câu hỏi trúng đích",
+                "Hai: Tư duy phản biện sắc",
+                "Ba: Kiểm định kết quả trả về"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Đặt câu hỏi"
+                  },
+                  {
+                    "label": "Tư duy phản biện"
+                  },
+                  {
+                    "label": "Kiểm định kết quả"
+                  }
+                ],
+                "unit": "",
+                "title": "3 Kỹ năng cốt lõi"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chính 3 kỹ năng này",
+                "Mới quyết định vị thế bạn",
+                "Không phải số lượng app có"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Dù làm sản phẩm AI",
+                "Hay là người dùng công nghệ",
+                "Nếu thiếu 3 kỹ năng này"
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn sẽ sớm bị đào thải",
+                "Bởi người biết tư duy thực",
+                "Và làm chủ công nghệ sâu"
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy dừng việc tìm kiếm",
+                "Công cụ thần kỳ tiếp theo",
+                "Nó không tồn tại đâu"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đừng sưu tập 10 ứng dụng",
+                "Hãy làm chủ 1 nền tảng",
+                "Tối ưu tư duy mỗi ngày"
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Số đông",
+                    "value": 10
+                  },
+                  {
+                    "label": "Người dẫn đầu",
+                    "value": 2
+                  }
+                ],
+                "unit": "",
+                "title": "Số nền tảng sử dụng"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhìn lại bài viết bạn lưu",
+                "Bạn đã dùng được bao nhiêu?",
+                "Hay chỉ làm đầy bộ nhớ?"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn chọn làm chủ 1 nền tảng",
+                "Hay tiếp tục lưu 10 app rác?",
+                "Comment góc nhìn bên dưới nhé"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": 1,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Bẫy sưu tập công cụ",
+              "card_start": 0
+            },
+            {
+              "label": "Bản chất thực sự của AI",
+              "card_start": 6
+            },
+            {
+              "label": "Sự chênh lệch 10 lần",
+              "card_start": 12
+            },
+            {
+              "label": "Cách người giỏi làm việc",
+              "card_start": 18
+            },
+            {
+              "label": "3 kỹ năng quyết định",
+              "card_start": 24
+            },
+            {
+              "label": "Lời cảnh tỉnh & Lựa chọn",
+              "card_start": 29
+            }
+          ]
+        },
+        "script_path": "output/2026-12-06/2026-12-06-morning-hoc-them-10-cong-cu-ai-nua-khong-lam-ban/video/script.json",
+        "script_msg_id": 1603,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
