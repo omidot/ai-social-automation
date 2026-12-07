@@ -1,0 +1,921 @@
+{
+  "date": "2026-12-07",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Apple could build an App Store for AI agents",
+      "style": "white-split",
+      "topic_key": "apple-could-build-an-app-store-for-ai-agents",
+      "text_fb": "Apple đang cố đưa các AI Agent vào mô hình App Store quen thuộc. Nhưng theo phóng viên Mark Gurman của Bloomberg, đây là một tư duy phần mềm lỗi thời.\n\nNếu bạn đang nghĩ AI chỉ là những ứng dụng mới được cài thêm vào điện thoại, bạn đang nhìn sai hướng. AI Agent thực sự không được sinh ra để nằm ngoan ngoãn trong một ô icon trên màn hình rồi chờ bạn bấm vào.\n\nHãy nhìn vào cách Apple thiết kế giao diện HomeView gần đây. Nó vẫn là một mớ hỗn độn kết hợp từ iOS, tvOS và CarPlay với lưới ứng dụng truyền thống. Đúng ra, một hệ thống điều hành AI phải là một quản gia thông minh, tự nhận biết bối cảnh xung quanh bạn và tự xử lý công việc mà không cần bạn nhắc.\n\nKhi bạn ép một công nghệ mang tính cách mạng chạy trên tư duy của thập kỷ cũ, bạn chỉ tạo ra một bản nâng cấp nửa vời. Người thắng trong kỷ nguyên AI không phải là người tạo ra Chợ ứng dụng chứa nhiều Agent nhất, mà là người dám xóa bỏ giao diện ứng dụng để AI tự hoạt động mượt mà ở hậu cảnh.\n\nNếu bạn đang phát triển sản phẩm hoặc ứng dụng AI công việc hàng ngày, hãy tự hỏi: Bạn đang dùng AI để tự động hóa hoàn toàn hay chỉ đang tạo ra thêm một nút bấm thủ công?\n\nBạn tin chiến lược App Store cho AI của Apple sẽ thành công hay thất bại?\n\nNguồn: The Verge AI",
+      "text_ig": "Apple định gom AI Agent vào App Store nhưng Mark Gurman cho rằng đây là tư duy lỗi thời. AI thực sự phải tự động hành động chứ không nằm chờ bấm icon. Bạn nghĩ sao về bước đi này của Apple?",
+      "hashtags": [
+        "#AI",
+        "#Apple",
+        "#AIAgent",
+        "#AppStore",
+        "#TechNews",
+        "#Siri",
+        "#FutureTech",
+        "#AHitOfficial"
+      ],
+      "images": [
+        "assets/posts/2026-12-07/morning/01.jpg",
+        "assets/posts/2026-12-07/morning/02.jpg",
+        "assets/posts/2026-12-07/morning/03.jpg",
+        "assets/posts/2026-12-07/morning/04.jpg",
+        "assets/posts/2026-12-07/morning/05.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-07/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-07/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-07/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-07/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-07/morning/05.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        },
+        {
+          "name": "WeRSM",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12R0Z3X083U1ZlSERLMEZfUXFvWFNISG5LSlpha1Q2dTBCTTY1U2o2R2Iyb1NnUkdNUFExNGxWUUZzZlE5OHZTdkU0MjhjaTU5SEhLY2d4bFg4d3kzM2c?oc=5"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/"
+        }
+      ],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "extra_sources": [
+          {
+            "name": "WeRSM",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12R0Z3X083U1ZlSERLMEZfUXFvWFNISG5LSlpha1Q2dTBCTTY1U2o2R2Iyb1NnUkdNUFExNGxWUUZzZlE5OHZTdkU0MjhjaTU5SEhLY2d4bFg4d3kzM2c?oc=5"
+          },
+          {
+            "name": "Engadget",
+            "url": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/"
+          }
+        ],
+        "meta": {
+          "title": "Mark Gurman Vạch Trần Sai Lầm AI 100 Tỷ Đô Của Apple",
+          "description": "Apple đang nỗ lực đưa AI Agent vào mô hình App Store quen thuộc, nhưng chuyên gia Mark Gurman của Bloomberg coi đây là một tư duy phần mềm lỗi thời. AI Agent thực sự không nên là một ứng dụng phải bấm thủ công. Hãy bấm đăng ký kênh để cập nhật những tư duy công nghệ mới nhất!",
+          "hashtags": [
+            "#AHitOfficial",
+            "#Apple",
+            "#AIAgent",
+            "#AppStore",
+            "#MarkGurman",
+            "#Bloomberg",
+            "#Fitbit",
+            "#AppleWatch",
+            "#CongNghe",
+            "#KienThucAI"
+          ],
+          "keywords": [
+            "Apple AI Agent App Store",
+            "Mark Gurman Bloomberg Siri",
+            "Apple Watch Series 12 pin",
+            "Fitbit Sense 2 vs Apple Watch",
+            "A Hít Official AI"
+          ],
+          "tiktok_caption": "Mark Gurman vạch trần sai lầm AI của Apple khi ép AI Agent vào App Store cũ kỹ. #AHitOfficial #Apple #AIAgent #TechNews #Bloomberg"
+        },
+        "spoken_text": "Mark Gurman của Bloomberg vừa vạch trần kế hoạch AI mới nhất từ Apple.\nHọ muốn biến App Store thành chợ bán AI Agent.\nNhưng đây là một sai lầm chiến lược cực kỳ nghiêm trọng.\nMình sẽ cho bạn thấy thứ kỳ lạ nhất ở cuối video.\nBạn nghĩ AI là ứng dụng? Bấm vào icon rồi nó chạy?\nNhìn vào giao diện HomeView mới của Apple mà xem.\nĐó chỉ là mớ hỗn độn gom từ iOS, tvOS và CarPlay.\nVẫn là lưới icon quen thuộc. Vẫn là widget bấm tay.\nMark Gurman gọi đây là tư duy phần mềm lỗi thời.\nAI Agent không được sinh ra để nằm ngoan ngoãn trong icon.\nMột quản gia AI thực sự phải tự nhận biết bối cảnh.\nNó phải tự xử lý công việc mà bạn không cần nhắc.\nApple đang cố áp dụng mô hình App Store thành công cũ.\nHọ muốn gom hoa hồng từ các ứng dụng Agent bên thứ ba.\nTự biến mình thành kẻ chậm chân trong chính cuộc đua này.\nHãy nhìn sang mảng phần cứng để thấy rõ bài học này.\nSự cố chấp vào hệ sinh thái đã bắt người dùng trả giá thế nào.\nFitbit Sense 2 chạy được 6 ngày chỉ với một lần sạc.\nApple Watch Series 12 đắt đỏ chỉ sống được đúng 24 giờ.\nDù bật chế độ tiết kiệm pin nó cũng chỉ gượng tới 38 giờ.\nSo sánh thông số pin thực tế của Apple Watch Series 12:\nChỉ sạc 15 phút thì dùng thêm được 12 giờ.\nNhưng bạn vẫn phải sạc mỗi ngày. Đó là sự phiền phức.\nCùng mức giá 250 đô la, Fitbit Sense 2 có đo điện tâm đồ ECG.\nCó cả đo oxy máu và cảm biến cEDA theo dõi căng thẳng.\nTrong khi Apple Watch SE 3 giá 250 đô bản GPS:\nBị cắt giảm đo oxy máu, thiếu hẳn cảm biến sức khỏe cao cấp.\nBảng giá so sánh các dòng máy cho thấy rõ khoảng cách:\nNếu bạn chỉ có 100 đô la? Apple hoàn toàn bỏ rơi bạn.\nFitbit Inspire 3 hay Fitbit Air đáp ứng ngay nhu cầu cơ bản.\nTại sao Apple vẫn bán tốt? Vì cái bẫy hệ sinh thái.\nTính năng phát hiện va chạm và trả lời tin nhắn nhịp nhàng.\nHọ bắt bạn chấp nhận rủi ro hết pin để lấy sự tiện lợi.\nVà giờ đây, Apple mang đúng tư duy đó sang cuộc đua AI.\nHọ muốn ép AI Agent vào chiếc áo App Store cũ kỹ.\nHọ muốn bạn bấm từng nút, chọn từng ứng dụng thủ công.\nNếu bạn đang làm sản phẩm AI, hãy tỉnh giấc đi.\nNgười thắng cuộc không phải người tạo ra Chợ ứng dụng nhiều Agent nhất.\nNgười thắng là người xóa bỏ hoàn toàn giao diện ứng dụng.\nĐể AI tự chạy mượt mà ngay ở phía hậu cảnh.\nBạn dùng AI để tự động hóa, hay chỉ tạo thêm nút bấm thủ công?\nQuay lại lời hứa ở đầu video: thứ kỳ lạ nhất là gì?\nĐó là Apple sẵn sàng đánh đổi trải nghiệm người dùng lấy doanh thu.\nNhư cách họ bắt bạn sạc pin Apple Watch hàng ngày.\nGiờ họ muốn bạn duyệt từng Agent trên HomeView hỗn độn.\nChiến lược App Store AI của Apple sẽ thành công hay thất bại?\nBạn chọn hệ sinh thái quen thuộc hay chọn sự tự động hóa thực sự?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Mark Gurman của Bloomberg vừa vạch trần",
+                "kế hoạch AI mới nhất từ Apple."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ muốn biến App Store",
+                "thành chợ bán AI Agent."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng đây là một sai lầm",
+                "chiến lược cực kỳ nghiêm trọng."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Bloomberg Mark Gurman Apple AI"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình sẽ cho bạn thấy",
+                "thứ kỳ lạ nhất ở cuối video."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn nghĩ AI là ứng dụng?",
+                "Bấm vào icon rồi nó chạy?"
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhìn vào giao diện HomeView mới",
+                "của Apple mà xem."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đó chỉ là mớ hỗn độn",
+                "gom từ iOS, tvOS và CarPlay."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "iOS"
+                  },
+                  {
+                    "label": "tvOS"
+                  },
+                  {
+                    "label": "CarPlay"
+                  }
+                ],
+                "unit": "",
+                "title": "Nền tảng tích hợp trong HomeView"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vẫn là lưới icon quen thuộc.",
+                "Vẫn là widget bấm tay."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mark Gurman gọi đây là",
+                "tư duy phần mềm lỗi thời."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "AI Agent không được sinh ra",
+                "để nằm ngoan ngoãn trong icon."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một quản gia AI thực sự",
+                "phải tự nhận biết bối cảnh."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Apple Siri AI Agent"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó phải tự xử lý công việc",
+                "mà bạn không cần nhắc."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Apple đang cố áp dụng",
+                "mô hình App Store thành công cũ."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ muốn gom hoa hồng",
+                "từ các ứng dụng Agent bên thứ ba."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tự biến mình thành kẻ chậm chân",
+                "trong chính cuộc đua này."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy nhìn sang mảng phần cứng",
+                "để thấy rõ bài học này."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Apple App Store AI Agents"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Sự cố chấp vào hệ sinh thái",
+                "đã bắt người dùng trả giá thế nào."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Fitbit Sense 2 chạy được 6 ngày",
+                "chỉ với một lần sạc."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Fitbit Sense 2",
+                    "value": 6
+                  },
+                  {
+                    "label": "Apple Watch S12",
+                    "value": 1
+                  }
+                ],
+                "unit": "",
+                "title": "Thời lượng pin tiêu chuẩn (Ngày)"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Apple Watch Series 12 đắt đỏ",
+                "chỉ sống được đúng 24 giờ."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": 12,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Dù bật chế độ tiết kiệm pin",
+                "nó cũng chỉ gượng tới 38 giờ."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": 38,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "So sánh thông số pin thực tế",
+                "của Apple Watch Series 12:"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Dùng tiêu chuẩn",
+                    "value": 24
+                  },
+                  {
+                    "label": "Tiết kiệm pin",
+                    "value": 38
+                  }
+                ],
+                "unit": "",
+                "title": "Thời lượng pin Series 12 (Giờ)"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chỉ sạc 15 phút thì",
+                "dùng thêm được 12 giờ."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": 15,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng bạn vẫn phải sạc mỗi ngày.",
+                "Đó là sự phiền phức."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cùng mức giá 250 đô la,",
+                "Fitbit Sense 2 có đo điện tâm đồ ECG."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": 250,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Có cả đo oxy máu",
+                "và cảm biến cEDA theo dõi căng thẳng."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Fitbit Sense 2 ECG cEDA"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trong khi Apple Watch SE 3",
+                "giá 250 đô bản GPS:"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bị cắt giảm đo oxy máu,",
+                "thiếu hẳn cảm biến sức khỏe cao cấp."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bảng giá so sánh các dòng máy",
+                "cho thấy rõ khoảng cách:"
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "hbar",
+                "items": [
+                  {
+                    "label": "Fitbit Inspire 3",
+                    "value": 100
+                  },
+                  {
+                    "label": "Fitbit Sense 2",
+                    "value": 250
+                  },
+                  {
+                    "label": "Apple Watch SE 3",
+                    "value": 250
+                  }
+                ],
+                "unit": "",
+                "title": "Giá bán khởi điểm (USD)"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn chỉ có 100 đô la?",
+                "Apple hoàn toàn bỏ rơi bạn."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": 100,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Fitbit Inspire 3 hay Fitbit Air",
+                "đáp ứng ngay nhu cầu cơ bản."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Fitbit Inspire 3 Fitbit Air 100 USD"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tại sao Apple vẫn bán tốt?",
+                "Vì cái bẫy hệ sinh thái."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tính năng phát hiện va chạm",
+                "và trả lời tin nhắn nhịp nhàng."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ bắt bạn chấp nhận rủi ro",
+                "hết pin để lấy sự tiện lợi."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và giờ đây, Apple mang đúng",
+                "tư duy đó sang cuộc đua AI."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ muốn ép AI Agent",
+                "vào chiếc áo App Store cũ kỹ."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Apple Watch Crash Fall Detection"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ muốn bạn bấm từng nút,",
+                "chọn từng ứng dụng thủ công."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn đang làm sản phẩm AI,",
+                "hãy tỉnh giấc đi."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người thắng cuộc không phải người",
+                "tạo ra Chợ ứng dụng nhiều Agent nhất."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người thắng là người xóa bỏ",
+                "hoàn toàn giao diện ứng dụng."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Để AI tự chạy mượt mà",
+                "ngay ở phía hậu cảnh."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Autonomous AI Agent Workflow"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn dùng AI để tự động hóa,",
+                "hay chỉ tạo thêm nút bấm thủ công?"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Quay lại lời hứa ở đầu video:",
+                "thứ kỳ lạ nhất là gì?"
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đó là Apple sẵn sàng đánh đổi",
+                "trải nghiệm người dùng lấy doanh thu."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Như cách họ bắt bạn sạc pin",
+                "Apple Watch hàng ngày."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ họ muốn bạn duyệt từng Agent",
+                "trên HomeView hỗn độn."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Apple HomeView Siri AI Agent"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chiến lược App Store AI của Apple",
+                "sẽ thành công hay thất bại?"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn chọn hệ sinh thái quen thuộc",
+                "hay chọn sự tự động hóa thực sự?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cái bẫy chiến lược",
+              "card_start": 0
+            },
+            {
+              "label": "Tư duy ứng dụng cũ",
+              "card_start": 8
+            },
+            {
+              "label": "Bài học từ phần cứng",
+              "card_start": 16
+            },
+            {
+              "label": "Định giá và đánh đổi",
+              "card_start": 25
+            },
+            {
+              "label": "Bản chất của AI Agent",
+              "card_start": 35
+            },
+            {
+              "label": "Lựa chọn sinh tồn",
+              "card_start": 41
+            }
+          ]
+        },
+        "script_path": "output/2026-12-07/2026-12-07-morning-apple-could-build-an-app-store-for-ai-ag/video/script.json",
+        "script_msg_id": 1613,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
