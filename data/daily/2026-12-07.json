@@ -916,6 +916,72 @@
           "tiktok": null
         }
       }
+    },
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "style": "navy-split",
+      "topic_key": "american-manufacturing-needs-you-nvidias-suppliers",
+      "text_fb": "Micron vừa công bố con số 250 tỷ USD để xây 6 nhà máy bán dẫn mới. Nhưng Hiệp hội Bán dẫn SIA đưa ra một cảnh báo giật mình: toàn ngành sẽ thiếu hụt 67.000 lao động vào năm 2030.\n\nNếu bạn nghĩ AI chỉ là chatbot trả lời tin nhắn hay công cụ vẽ tranh, bạn đang bỏ lỡ cuộc dịch chuyển lớn nhất thế kỷ. Đỉnh cao công nghệ vài thập kỷ qua chỉ xoay quanh phần mềm. Nhưng NVIDIA và các ông lớn phần cứng vừa xác nhận: bước tiếp theo là Physical AI — AI vật lý.\n\nToàn bộ hạ tầng bán dẫn, từ Micron, Amkor đến Corning và Rockwell, đang dồn hàng trăm tỷ đô để đưa sản xuất trở lại. Nhưng máy móc hay robot tiên tiến đến đâu cũng không thể tự vận hành nếu thiếu con người. Xây một nhà máy mất 2 đến 3 năm, nhưng hạ tầng điện cần tới 8 đến 10 năm. Sự đứt gãy nhân lực và năng lượng mới là điểm nghẽn thực sự.\n\nNhiều người vẫn mải mê học gõ vài câu prompt cơ bản. Trong khi đó, người chiến thắng trong làn sóng mới là người biết dùng AI để giải quyết các bài toán vật lý, tự động hóa nhà máy và điều phối chuỗi cung ứng.\n\nBạn đang chuẩn bị kỹ năng gì cho làn sóng AI vật lý này?\n\nNguồn: NVIDIA Blog",
+      "text_ig": "Micron chi 250 tỷ USD nhưng ngành bán dẫn vẫn thiếu 67.000 người vào năm 2030. AI không còn dừng ở màn hình máy tính mà đang bước ra nhà máy vật lý. Bạn đã sẵn sàng nâng cấp kỹ năng chưa?",
+      "hashtags": [
+        "#NVIDIA",
+        "#Micron",
+        "#PhysicalAI",
+        "#BanDan",
+        "#CongNghe",
+        "#AI",
+        "#AHitOfficial",
+        "#TuDongHoa",
+        "#TinCongNghe",
+        "#XuHuongAI"
+      ],
+      "images": [
+        "assets/posts/2026-12-07/evening/01.jpg",
+        "assets/posts/2026-12-07/evening/02.jpg",
+        "assets/posts/2026-12-07/evening/03.jpg",
+        "assets/posts/2026-12-07/evening/04.jpg",
+        "assets/posts/2026-12-07/evening/05.jpg",
+        "assets/posts/2026-12-07/evening/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-07/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-07/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-07/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-07/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-07/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-07/evening/06.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot/"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkpGYk1naWp0MTE2MTZ1aHlMY2QzQ19qMldIbkYtdUxnRVd0LWhTNVEtWjltZXBRREhNR2lUR3Y2enV2LUQzZEVYd2hscEtMQ180d0toZzJydVZRTDQ5TmVtWU5FTDZ3dUFEeGVGNGlyNWN4aTFyMmJmYmpOUFAycjl5MEp0eUpsQ0E?oc=5"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZTFMMjA3UDRnRzl5QWNWa2pESUFnSVh0UUdfSE5ONGVOQUFmNUxiRHVXUV9OMjF6WG5IbUt3REFjdWdna0hzTzRjRlc5NGk0cTFjWGhKRUpCZUZpSzZzUGxQbWVLOTZUTFVnVTFSR0VJRWhDRTd3bXpaOTI5WnpnUVc5bU5QanVlbjRyVk5n?oc=5"
+        },
+        {
+          "name": "Manufacturing.net",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPV2dWbVpSVVFTZmhEMTFzd2RKSHI5a3JHQ2IyOFlHLXE0N3F1ZC1GSnlmTndMTGZyMUhpLU5xbzRoRjdEX2dCWUFiRUs5M3lPSVZEOERiMjVqQkliZG5TRUlweDFFbTBNT3VTOFBPVzhNQ2xuMTNfaGt1dkRJR1JwdkM4ckNaODhyY29CMFBaY2FzY1NlYm9oYVhzM0EzM2lBNjNEVWk2T3hudlF1bl9UVTRQTVBKa2t4VWc0SmZQam9OdDFrNXVTaDlidE81d3YtV0w5VzRNZ2swVW9zb00zWUxhd0Nkc3RPV2VraDlvSQ?oc=5"
+        }
+      ],
+      "angle": "xu-huong"
     }
   }
 }
