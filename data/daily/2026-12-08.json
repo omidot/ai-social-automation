@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "posts": {
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
       "style": "warm-split",
@@ -1020,7 +1020,7 @@
       }
     },
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "AI làm được 80% việc — vì sao 20% còn lại mới là nghề của bạn",
       "style": "mono-split",
