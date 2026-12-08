@@ -918,7 +918,7 @@
       }
     },
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
       "style": "navy-split",
