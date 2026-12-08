@@ -1,0 +1,1023 @@
+{
+  "date": "2026-12-08",
+  "posts": {
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "style": "warm-split",
+      "topic_key": "nvidia-open-models-invite-researchers-to-break-gro",
+      "text_fb": "16 token mỗi lượt xử lý. Đó là con số NVIDIA vừa đạt được với mô hình Nemotron-Labs-Sigma tại hội nghị NeurIPS.\n\nĐa phần mọi người vẫn nghĩ LLM chỉ có một cách chạy: sinh từng từ một, từ sau phải đợi từ trước. NVIDIA vừa đập tan giới hạn đó. Họ cho AI sinh cả khối văn bản cùng lúc, tương tự cách AI tạo ảnh xử lý nhiễu. Tốc độ này giải quyết triệt để nút thắt cổ chai cho các agentic AI — những hệ thống vốn mất quá nhiều thời gian cho các vòng lặp suy luận và gọi công cụ.\n\nChưa dừng lại ở đó, bài báo đạt giải xuất sắc nhất NeurIPS đã gọi tên Nemotron-Cascade 14B. Bằng phương pháp huấn luyện nối tiếp từng miền, mô hình này vượt mặt chính \"người thầy\" DeepSeek-R1-0528 về khả năng lập trình và giành huy chương bạc tại Kỳ thi Olympiad Tin học Quốc tế 2025.\n\nSự dịch chuyển ở đây rất rõ ràng: NVIDIA mở sạch dữ liệu lẫnweights trên Hugging Face. Họ không chỉ bán chip, họ đang xây dựng toàn bộ tiêu chuẩn cho AI agent và AI vật lý như Cosmos hay GR00T 2.\n\nNếu bạn đang phát triển sản phẩm AI mà chỉ biết phụ thuộc vào việc gọi API đóng, bạn đang tự tước đi khả năng tùy biến sâu. Sức mạnh thực sự thuộc về những người biết làm chủ và tối ưu mô hình mở.\n\nBạn sẽ chọn tự tùy biến mô hình mở hay tiếp tục phụ thuộc vào API đắt đỏ?\n\nNguồn: NVIDIA Blog",
+      "text_ig": "16 token mỗi lượt xử lý. NVIDIA vừa thay đổi cách AI tạo văn bản tại NeurIPS với Nemotron-Labs-Sigma. Mô hình mở đang đe dọa vị thế của các API đóng. Bạn đã sẵn sàng tự làm chủ mô hình riêng chưa?",
+      "hashtags": [
+        "#NVIDIA",
+        "#Nemotron",
+        "#NeurIPS",
+        "#OpenSourceAI",
+        "#AgenticAI",
+        "#DeepSeekR1",
+        "#PhysicalAI",
+        "#CongNgheAI",
+        "#AHitOfficial"
+      ],
+      "images": [
+        "assets/posts/2026-12-08/evening/01.jpg",
+        "assets/posts/2026-12-08/evening/02.jpg",
+        "assets/posts/2026-12-08/evening/03.jpg",
+        "assets/posts/2026-12-08/evening/04.jpg",
+        "assets/posts/2026-12-08/evening/05.jpg",
+        "assets/posts/2026-12-08/evening/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-08/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-08/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-08/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-08/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-08/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-08/evening/06.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkpGYk1naWp0MTE2MTZ1aHlMY2QzQ19qMldIbkYtdUxnRVd0LWhTNVEtWjltZXBRREhNR2lUR3Y2enV2LUQzZEVYd2hscEtMQ180d0toZzJydVZRTDQ5TmVtWU5FTDZ3dUFEeGVGNGlyNWN4aTFyMmJmYmpOUFAycjl5MEp0eUpsQ0E?oc=5"
+        },
+        {
+          "name": "EIN Presswire",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVXQtNlJESWJNcHJuMS10cFFEMEJvUkRwQl9mWl9CMlp6S2hTUEpuSjRFQkdEN0k5d3ZQSXg1U1UyX1FqYTlBdXQ3QXVtVHdEbGFsQ1JhVER0ZXdXYUVuaUZFanRDZlhmLVpTZHU3dTJHTkF0MEZrZnJuV21OV1RiTjYxa01iMDM5aTFoWkpYVERIb0pZWllWZHplbi1zVmxuYlJBb2xfbEZUVWk4Qk02SDVxRzc5M0F3VHdXeVNwVFMzbTlXVDdnTW9VVnpsc28?oc=5"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xMlIwTTREWE92ckhQbGRCeWlXZGEzaGhIOE9TdHVwbjZjajliOTZiUWxPZFhoa0tNM01zWFhJaHNHeG5YY0Z0NmlzZjNDZi1LYnpjZnBMa2xYaDd3N1YtZVdaSTVIdw?oc=5"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZTFMMjA3UDRnRzl5QWNWa2pESUFnSVh0UUdfSE5ONGVOQUFmNUxiRHVXUV9OMjF6WG5IbUt3REFjdWdna0hzTzRjRlc5NGk0cTFjWGhKRUpCZUZpSzZzUGxQbWVLOTZUTFVnVTFSR0VJRWhDRTd3bXpaOTI5WnpnUVc5bU5QanVlbjRyVk5n?oc=5"
+        }
+      ],
+      "angle": "xu-huong",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+        "extra_sources": [
+          {
+            "name": "Unite.AI",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkpGYk1naWp0MTE2MTZ1aHlMY2QzQ19qMldIbkYtdUxnRVd0LWhTNVEtWjltZXBRREhNR2lUR3Y2enV2LUQzZEVYd2hscEtMQ180d0toZzJydVZRTDQ5TmVtWU5FTDZ3dUFEeGVGNGlyNWN4aTFyMmJmYmpOUFAycjl5MEp0eUpsQ0E?oc=5"
+          },
+          {
+            "name": "EIN Presswire",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVXQtNlJESWJNcHJuMS10cFFEMEJvUkRwQl9mWl9CMlp6S2hTUEpuSjRFQkdEN0k5d3ZQSXg1U1UyX1FqYTlBdXQ3QXVtVHdEbGFsQ1JhVER0ZXdXYUVuaUZFanRDZlhmLVpTZHU3dTJHTkF0MEZrZnJuV21OV1RiTjYxa01iMDM5aTFoWkpYVERIb0pZWllWZHplbi1zVmxuYlJBb2xfbEZUVWk4Qk02SDVxRzc5M0F3VHdXeVNwVFMzbTlXVDdnTW9VVnpsc28?oc=5"
+          },
+          {
+            "name": "Unite.AI",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xMlIwTTREWE92ckhQbGRCeWlXZGEzaGhIOE9TdHVwbjZjajliOTZiUWxPZFhoa0tNM01zWFhJaHNHeG5YY0Z0NmlzZjNDZi1LYnpjZnBMa2xYaDd3N1YtZVdaSTVIdw?oc=5"
+          },
+          {
+            "name": "Engadget",
+            "url": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/"
+          },
+          {
+            "name": "Unite.AI",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZTFMMjA3UDRnRzl5QWNWa2pESUFnSVh0UUdfSE5ONGVOQUFmNUxiRHVXUV9OMjF6WG5IbUt3REFjdWdna0hzTzRjRlc5NGk0cTFjWGhKRUpCZUZpSzZzUGxQbWVLOTZUTFVnVTFSR0VJRWhDRTd3bXpaOTI5WnpnUVc5bU5QanVlbjRyVk5n?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "NVIDIA Tung 16-Token AI Tại NeurIPS: Đòn Quyết Định Đập Tan API Đóng?",
+          "description": "NVIDIA vừa tung loạt mô hình mở Nemotron-Labs-Sigma và Nemotron-Cascade tại hội nghị NeurIPS, cho phép sinh 16 token cùng lúc và vượt qua cả DeepSeek-R1. Đây không chỉ là bước tiến công nghệ mà là chiến lược thâu tóm hạ tầng AI của gã khổng lồ này. Theo dõi A Hít Official để cập nhật những phân tích AI thực chiến nhất mỗi ngày!",
+          "hashtags": [
+            "#NVIDIA",
+            "#NeurIPS",
+            "#Nemotron",
+            "#AI",
+            "#AgenticAI",
+            "#PhysicalAI",
+            "#CôngNghệ",
+            "#AHítOfficial"
+          ],
+          "keywords": [
+            "NVIDIA",
+            "NeurIPS",
+            "Nemotron-Labs-Sigma",
+            "Nemotron-Cascade",
+            "Physical AI",
+            "Cosmos",
+            "A Hít Official"
+          ],
+          "tiktok_caption": "NVIDIA vừa tung AI sinh 16 token cùng lúc tại NeurIPS! Bạn chọn làm chủ mô hình mở hay mua API đóng? #NVIDIA #AI #NeurIPS #AHítOfficial"
+        },
+        "spoken_text": "NVIDIA vừa đập tan giới hạn sinh văn bản tại hội nghị NeurIPS\nNemotron-Labs-Sigma sinh 16 token cùng lúc thay vì từng từ một\nNhưng bí mật thực sự nằm ở lý do vì sao NVIDIA mở sạch dữ liệu\nNếu bạn đang làm AI mà chỉ biết gọi API bạn đang tụt hậu\nMô hình truyền thống phải viết từng từ một từ sau chờ từ trước\nVòng lặp suy luận của các AI agent bị nghẽn nghiêm trọng\nNVIDIA đã thay đổi toàn bộ cuộc chơi này\nNemotron-Labs-Sigma 8B khởi đầu từ nhiễu rồi làm nét thành văn bản\nGiống như cách AI tạo ảnh xử lý một bức hình\nSinh cả khối văn bản trong một lượt xử lý đạt tốc độ kỷ lục\nTốc độ này cứu sống các hệ thống AI agent chạy lập trình và suy luận\nChỉ trong hai tuần mô hình này đã có hơn 40.000 lượt tải\nNgười dùng có thể giải các bài toán khó hơn trên cùng một phần cứng\nNhưng đó mới chỉ là một nửa câu chuyện\nTại NeurIPS năm nay NVIDIA còn thắng giải Bài báo xuất sắc nhất\nGiải thưởng thuộc về Nemotron-Cascade 14B\nMột mô hình lý luận được huấn luyện nối tiếp từng miền kiến thức\nThay vì trộn lẫn mọi thứ như các phương pháp cũ\nNemotron-Cascade 14B đã vượt qua chính người thầy DeepSeek-R1-0528\nNó giành huy chương bạc tại Kỳ thi Olympiad Tin học Quốc tế 2025\nToàn bộ dữ liệu huấn luyện và trọng số mô hình đều được mở công khai\nKhông dừng lại ở văn bản NVIDIA đang đánh mạnh vào an toàn của Agent\nHọ giới thiệu NeMo User Sim tại hội thảo NeurIPS Paris\nKhung kiểm thử mở này mô phỏng người dùng thật để bắt lỗi sớm\nTránh hậu quả nghiêm trọng khi AI tương tác với khách hàng thực tế\nBây giờ hãy nhìn sang mảng AI vật lý\nCó ít nhất 288 bài báo tại NeurIPS năm nay sử dụng công nghệ NVIDIA\nThách thức lớn nhất của robot là thiếu dữ liệu huấn luyện trong thế giới thực\nThu thập dữ liệu thực tế vừa đắt đỏ vừa nguy hiểm\nNVIDIA giải quyết bằng Cosmos kết hợp công cụ PhyProbe và bộ nhớ WorldTrace\nPhyProbe chấm điểm video xem có tuân theo quy luật vật lý không\nĐảm bảo AI chỉ học từ các mô phỏng chuẩn xác\nCòn WorldTrace giúp AI ghi nhớ không gian cũ khi góc camera quay lại\nTránh hiện tượng robot quên căn phòng vừa đi qua\nHọ cũng ra mắt bộ dữ liệu TAR và TAR-Bench để giải thích sự cố giao thông\nVà bộ đo Smart Spaces để theo dõi vật thể 3D trong kho hàng và bệnh viện\nChưa hết, mô hình STRATA cho phép mô phỏng khí quyển với chi phí cực thấp\nGiúp các nhà khoa học dự đoán biến đổi khí hậu tiết kiệm năng lượng\nTổng cộng NVIDIA mang tới hơn 150 bài báo và hội thảo tại Sydney, Paris và Atlanta\nTrải dài từ nghiên cứu y tế thị giác 3D đến mô hình thế giới\nSố đông vẫn nghĩ NVIDIA chỉ kiếm tiền từ việc bán GPU\nNhưng chiến lược thực sự của họ sâu sắc hơn nhiều\nHọ đang tự tay xây dựng toàn bộ hệ sinh thái mô hình mở\nTừ agentic AI trong phần mềm đến robot trong đời thực\nBí mật là: NVIDIA mở dữ liệu và weights để khóa chặt người dùng vào chip\nKhi mọi mô hình mở tốt nhất đều được tối ưu cho GPU của họ\nKhông ai có thể rời bỏ hạ tầng phần cứng của NVIDIA\nBài học cho bạn rất rõ ràng:\nKhi AI đã sinh 16 token một lượt việc dựa dẫm API đóng sẽ rất đắt\nBạn sẽ tự làm chủ mô hình mở hay tiếp tục phụ thuộc API đóng?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "NVIDIA vừa đập tan",
+                "giới hạn sinh văn bản",
+                "tại hội nghị NeurIPS"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "NVIDIA NeurIPS open models"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nemotron-Labs-Sigma",
+                "sinh 16 token cùng lúc",
+                "thay vì từng từ một"
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": 16,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng bí mật thực sự",
+                "nằm ở lý do vì sao",
+                "NVIDIA mở sạch dữ liệu"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn đang làm AI",
+                "mà chỉ biết gọi API",
+                "bạn đang tụt hậu"
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mô hình truyền thống",
+                "phải viết từng từ một",
+                "từ sau chờ từ trước"
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": 16,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vòng lặp suy luận",
+                "của các AI agent",
+                "bị nghẽn nghiêm trọng"
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "NVIDIA đã thay đổi",
+                "toàn bộ cuộc chơi này"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nemotron-Labs-Sigma 8B",
+                "khởi đầu từ nhiễu",
+                "rồi làm nét thành văn bản"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Tham số mô hình (tỷ)",
+                    "value": 8
+                  },
+                  {
+                    "label": "Token sinh ra mỗi lượt",
+                    "value": 16
+                  }
+                ],
+                "unit": "",
+                "title": "Thông số Nemotron-Labs-Sigma"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giống như cách AI tạo ảnh",
+                "xử lý một bức hình"
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Sinh cả khối văn bản",
+                "trong một lượt xử lý",
+                "đạt tốc độ kỷ lục"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tốc độ này cứu sống",
+                "các hệ thống AI agent",
+                "chạy lập trình và suy luận"
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chỉ trong hai tuần",
+                "mô hình này đã có",
+                "hơn 40.000 lượt tải"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Lượt tải mô hình",
+                    "value": 40000
+                  },
+                  {
+                    "label": "Thời gian ra mắt (ngày)",
+                    "value": 14
+                  }
+                ],
+                "unit": "",
+                "title": "Số lượt tải trên Hugging Face"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người dùng có thể",
+                "giải các bài toán khó hơn",
+                "trên cùng một phần cứng"
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng đó mới chỉ là",
+                "một nửa câu chuyện"
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tại NeurIPS năm nay",
+                "NVIDIA còn thắng giải",
+                "Bài báo xuất sắc nhất"
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giải thưởng thuộc về",
+                "Nemotron-Cascade 14B"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": 14,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một mô hình lý luận",
+                "được huấn luyện nối tiếp",
+                "từng miền kiến thức"
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thay vì trộn lẫn mọi thứ",
+                "như các phương pháp cũ"
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nemotron-Cascade 14B",
+                "đã vượt qua chính người thầy",
+                "DeepSeek-R1-0528"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Nemotron-Cascade",
+                    "value": 14
+                  },
+                  {
+                    "label": "Nemotron-Labs-Sigma",
+                    "value": 8
+                  }
+                ],
+                "unit": "",
+                "title": "So sánh tham số mô hình mở NVIDIA"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó giành huy chương bạc",
+                "tại Kỳ thi Olympiad",
+                "Tin học Quốc tế 2025"
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": 2025,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Toàn bộ dữ liệu huấn luyện",
+                "và trọng số mô hình",
+                "đều được mở công khai"
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không dừng lại ở văn bản",
+                "NVIDIA đang đánh mạnh",
+                "vào an toàn của Agent"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ giới thiệu NeMo User Sim",
+                "tại hội thảo NeurIPS Paris"
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khung kiểm thử mở này",
+                "mô phỏng người dùng thật",
+                "để bắt lỗi sớm"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "NVIDIA NeMo User Sim framework NeurIPS"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tránh hậu quả nghiêm trọng",
+                "khi AI tương tác",
+                "với khách hàng thực tế"
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bây giờ hãy nhìn sang",
+                "mảng AI vật lý"
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Có ít nhất 288 bài báo",
+                "tại NeurIPS năm nay",
+                "sử dụng công nghệ NVIDIA"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": 288,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thách thức lớn nhất của robot",
+                "là thiếu dữ liệu huấn luyện",
+                "trong thế giới thực"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thu thập dữ liệu thực tế",
+                "vừa đắt đỏ vừa nguy hiểm"
+              ],
+              "variant": "strike",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "NVIDIA giải quyết bằng Cosmos",
+                "kết hợp công cụ PhyProbe",
+                "và bộ nhớ WorldTrace"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Cosmos"
+                  },
+                  {
+                    "label": "PhyProbe"
+                  },
+                  {
+                    "label": "WorldTrace"
+                  }
+                ],
+                "unit": "",
+                "title": "Bộ nền tảng Physical AI của NVIDIA"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "PhyProbe chấm điểm video",
+                "xem có tuân theo",
+                "quy luật vật lý không"
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đảm bảo AI chỉ học",
+                "từ các mô phỏng chuẩn xác"
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn WorldTrace giúp AI",
+                "ghi nhớ không gian cũ",
+                "khi góc camera quay lại"
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tránh hiện tượng robot quên",
+                "căn phòng vừa đi qua"
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ cũng ra mắt bộ dữ liệu",
+                "TAR và TAR-Bench",
+                "để giải thích sự cố giao thông"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và bộ đo Smart Spaces",
+                "để theo dõi vật thể 3D",
+                "trong kho hàng và bệnh viện"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chưa hết, mô hình STRATA",
+                "cho phép mô phỏng khí quyển",
+                "với chi phí cực thấp"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "NVIDIA STRATA atmosphere simulation NeurIPS"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giúp các nhà khoa học",
+                "dự đoán biến đổi khí hậu",
+                "tiết kiệm năng lượng"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tổng cộng NVIDIA mang tới",
+                "hơn 150 bài báo và hội thảo",
+                "tại Sydney, Paris và Atlanta"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": 150,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trải dài từ nghiên cứu y tế",
+                "thị giác 3D đến mô hình thế giới"
+              ],
+              "variant": "numeral",
+              "anchor": "low",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Số đông vẫn nghĩ",
+                "NVIDIA chỉ kiếm tiền",
+                "từ việc bán GPU"
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng chiến lược thực sự",
+                "của họ sâu sắc hơn nhiều"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ đang tự tay xây dựng",
+                "toàn bộ hệ sinh thái mô hình mở"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "hbar",
+                "items": [
+                  {
+                    "label": "Bài báo & hội thảo",
+                    "value": 150
+                  },
+                  {
+                    "label": "Nghiên cứu Physical AI",
+                    "value": 288
+                  }
+                ],
+                "unit": "",
+                "title": "Quy mô đóng góp nghiên cứu tại NeurIPS"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Từ agentic AI trong phần mềm",
+                "đến robot trong đời thực"
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bí mật là:",
+                "NVIDIA mở dữ liệu và weights",
+                "để khóa chặt người dùng vào chip"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khi mọi mô hình mở tốt nhất",
+                "đều được tối ưu cho GPU của họ"
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không ai có thể rời bỏ",
+                "hạ tầng phần cứng của NVIDIA"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bài học cho bạn rất rõ ràng:"
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khi AI đã sinh 16 token một lượt",
+                "việc dựa dẫm API đóng sẽ rất đắt"
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": 16,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn sẽ tự làm chủ mô hình mở",
+                "hay tiếp tục phụ thuộc API đóng?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Nút thắt tốc độ",
+              "card_start": 0
+            },
+            {
+              "label": "Đột phá sinh văn bản",
+              "card_start": 7
+            },
+            {
+              "label": "Mô hình đoạt giải NeurIPS",
+              "card_start": 14
+            },
+            {
+              "label": "Bứt phá AI vật lý",
+              "card_start": 25
+            },
+            {
+              "label": "Mô phỏng khí quyển và thế giới",
+              "card_start": 36
+            },
+            {
+              "label": "Bài học chiến lược",
+              "card_start": 42
+            }
+          ]
+        },
+        "script_path": "output/2026-12-08/2026-12-08-evening-nvidia-open-models-invite-researchers-to/video/script.json",
+        "script_msg_id": null,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
