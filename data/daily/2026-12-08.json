@@ -1018,6 +1018,705 @@
           "tiktok": null
         }
       }
+    },
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "AI làm được 80% việc — vì sao 20% còn lại mới là nghề của bạn",
+      "style": "mono-split",
+      "topic_key": "ai-lam-uoc-80-viec-vi-sao-20-con-lai-moi-la-nghe-c",
+      "text_fb": "ChatGPT xử lý xong 80% khối lượng công việc của bạn chỉ trong vài giây. Đó là sự thật phũ phàng mà nhiều người đang cố tình lờ đi. Nhưng đây mới là điều tách biệt kẻ thua cuộc với người dẫn đầu: 80% đó hoàn toàn vô giá trị nếu thiếu đi 20% quyết định cuối cùng của bạn.\n\nMáy tính có thể tổng hợp dữ liệu, viết bản nháp, tạo hình ảnh hay sửa lỗi code cực nhanh. Nhưng AI không chịu trách nhiệm khi chiến dịch thất bại. AI không hiểu được bối cảnh chính trị trong doanh nghiệp bạn, và nó càng không thể đứng ra đàm phán với khách hàng khi có sự cố xảy ra. Nếu bạn chỉ làm đúng phần việc mà máy làm tốt hơn bạn gấp một nghìn lần, bạn đang tự biến mình thành linh kiện dễ bị thay thế nhất.\n\nGiá trị thực sự không nằm ở việc tạo ra số lượng sản phẩm thô, mà nằm ở góc nhìn, gu thẩm mỹ, và sự chịu trách nhiệm cho quyết định cuối cùng. 20% còn lại — gồm bối cảnh, tư duy chiến lược và sự thấu cảm — mới là thứ định giá mức lương của bạn trên thị trường.\n\nNgừng tự hào vì bạn gõ phím nhanh hơn hay tạo ra hàng trăm tấm ảnh vô hồn mỗi ngày. Hãy tập trung làm chủ phần việc mà không thuật toán nào có thể thay thế.\n\nBạn đang dành bao nhiêu phần trăm thời gian mỗi ngày cho 20% cốt lõi đó?",
+      "text_ig": "ChatGPT làm xong 80% công việc trong 5 giây. Nhưng 20% còn lại — tư duy, bối cảnh và trách nhiệm — mới là thứ định giá bản thân bạn. Đừng tự hào vì làm nhanh thứ mà máy làm miễn phí. Bạn đang làm chủ 20% đó chứ?",
+      "hashtags": [
+        "#AI",
+        "#TriTueNhanTao",
+        "#TuDuyKyThuat",
+        "#PhatTrienBanThan",
+        "#AHitOfficial",
+        "#CongNghe",
+        "#KyNangTuongLai",
+        "#TuDuyChienLuoc",
+        "#KinhNhiemAI"
+      ],
+      "images": [
+        "assets/posts/2026-12-08/morning/01.jpg",
+        "assets/posts/2026-12-08/morning/02.jpg",
+        "assets/posts/2026-12-08/morning/03.jpg",
+        "assets/posts/2026-12-08/morning/04.jpg",
+        "assets/posts/2026-12-08/morning/05.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-08/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-08/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-08/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-08/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-08/morning/05.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": null,
+        "extra_sources": null,
+        "meta": {
+          "title": "ChatGPT làm 80% việc: 20% còn lại mới định giá bạn",
+          "description": "ChatGPT có thể tạo bản nháp và sửa lỗi code trong vài giây, nhưng 80% công việc thô đó hoàn toàn vô giá trị nếu thiếu đi 20% quyết định chiến lược của bạn. Sự chịu trách nhiệm, gu thẩm mỹ và tư duy bối cảnh mới là thứ quyết định mức lương thực sự trên thị trường. Hãy tập trung làm chủ những năng lực không thuật toán nào thay thế được. Đăng ký kênh A Hít Official để cập nhật góc nhìn thực chiến về AI và công nghệ mỗi ngày!",
+          "hashtags": [
+            "#AHitOfficial",
+            "#AI",
+            "#ChatGPT",
+            "#TriTueNhanTao",
+            "#CongNghe",
+            "#TuDuyChienLuong",
+            "#KyNangTuongLai",
+            "#PhanTichAI"
+          ],
+          "keywords": [
+            "ChatGPT",
+            "AI thay thế con người",
+            "kỹ năng AI",
+            "A Hít Official",
+            "tư duy công nghệ",
+            "trí tuệ nhân tạo",
+            "giá trị bản thân"
+          ],
+          "tiktok_caption": "ChatGPT làm xong 80% việc trong vài giây. Nhưng 20% quyết định còn lại mới định giá bạn! Bạn chọn làm thô hay chốt giá trị? #AHitOfficial #AI #ChatGPT"
+        },
+        "spoken_text": "ChatGPT xử lý 80% khối lượng công việc của bạn chỉ trong vài giây.\nMột yếu tố ở cuối video sẽ quyết định trực tiếp bạn thắng hay thất bại.\nĐó là sự thật phũ phàng mà nhiều người làm việc đang cố tình lờ đi.\nBạn nghĩ làm việc chăm chỉ là đủ để giữ được ghế?\nBạn đang nhầm lẫn nghiêm trọng.\n80% sản lượng tạo ra bằng máy tính đó... hoàn toàn vô giá trị.\nNếu bạn thiếu đi 20% quyết định chiến lược cuối cùng.\nNhìn vào con số thực tế giữa hai phần việc này.\nMáy tính có thể tổng hợp dữ liệu nhanh hơn bạn gấp một nghìn lần.\nAI làm cực kỳ xuất sắc bốn nhiệm vụ thô này.\nNó gõ phím nhanh hơn tạo bản nháp liên tục và sửa code trong giây lát.\nNếu bạn chỉ làm phần việc mà máy tính làm tốt hơn... bạn đang tự hạ giá mình.\nBạn tự biến bản thân thành một linh kiện máy móc dễ bị thay thế nhất.\nNhưng hãy nhìn vào sự thật mà ít ai dám nói thẳng.\nKhi một chiến dịch thất bại, AI có đứng ra chịu trách nhiệm?\nCâu trả lời luôn là không.\nChatGPT không thể hiểu được bối cảnh chính trị phức tạp trong nội bộ doanh nghiệp.\nNó càng không thể đứng ra đàm phán trực tiếp với khách hàng khi có sự cố lớn xảy ra.\nThuật toán không có góc nhìn, không có gu thẩm mỹ và không có sự thấu cảm.\nVậy điều gì mới thực sự định giá mức lương của bạn trên thị trường lao động?\nĐó là ba năng lực nằm trong 20% cốt lõi của con người.\nGiá trị thực sự của bạn không nằm ở số lượng sản phẩm thô tạo ra.\nNó nằm ở góc nhìn, gu thẩm mỹ... và bản lĩnh quyết định.\nĐó chính là lời hứa mình đã nói ở đầu video.\nSự chịu trách nhiệm cho kết quả mới là thứ đắt giá nhất.\nMáy làm xong 80% phần thô, nhưng bạn là người chốt hạ.\nNgừng tự hào vì bạn gõ phím nhanh hơn người khác.\nNgừng tự hào vì tạo ra hàng trăm tấm ảnh vô hồn mỗi ngày bằng công cụ AI.\nHãy tập trung làm chủ năng lực cốt lõi mà không thuật toán nào thay thế được.\nNếu bạn đang làm sản phẩm hay phát triển công nghệ... đây là lời cảnh báo cho bạn.\nChỉ khi bạn làm chủ 20% bạn mới thực sự an toàn và giữ vững vị thế.\nChatGPT làm xong 80% công việc chỉ trong vài giây.\nBạn dành bao nhiêu phần trăm thời gian cho 20% cốt lõi? Bạn chọn số lượng hay giá trị?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "ChatGPT xử lý 80%",
+                "khối lượng công việc của bạn",
+                "chỉ trong vài giây."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": 80,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một yếu tố ở cuối video",
+                "sẽ quyết định trực tiếp",
+                "bạn thắng hay thất bại."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đó là sự thật phũ phàng",
+                "mà nhiều người làm việc",
+                "đang cố tình lờ đi."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn nghĩ làm việc chăm chỉ",
+                "là đủ để giữ được ghế?"
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đang nhầm lẫn nghiêm trọng."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "80% sản lượng tạo ra",
+                "bằng máy tính đó...",
+                "hoàn toàn vô giá trị."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": 80,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn thiếu đi 20%",
+                "quyết định chiến lược cuối cùng."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": 20,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhìn vào con số thực tế",
+                "giữa hai phần việc này."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "AI xử lý",
+                    "value": 80
+                  },
+                  {
+                    "label": "Bạn quyết định",
+                    "value": 20
+                  }
+                ],
+                "unit": "",
+                "title": "Khối lượng công việc vs Giá trị thật"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Máy tính có thể tổng hợp",
+                "dữ liệu nhanh hơn bạn",
+                "gấp một nghìn lần."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": 1000,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "AI làm cực kỳ xuất sắc",
+                "bốn nhiệm vụ thô này."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Tổng hợp dữ liệu"
+                  },
+                  {
+                    "label": "Viết bản nháp"
+                  },
+                  {
+                    "label": "Tạo hình ảnh"
+                  },
+                  {
+                    "label": "Sửa lỗi code"
+                  }
+                ],
+                "unit": "",
+                "title": "Nhiệm vụ máy tính làm cực nhanh"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó gõ phím nhanh hơn",
+                "tạo bản nháp liên tục",
+                "và sửa code trong giây lát."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn chỉ làm phần việc",
+                "mà máy tính làm tốt hơn...",
+                "bạn đang tự hạ giá mình."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn tự biến bản thân",
+                "thành một linh kiện máy móc",
+                "dễ bị thay thế nhất."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng hãy nhìn vào sự thật",
+                "mà ít ai dám nói thẳng."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khi một chiến dịch thất bại,",
+                "AI có đứng ra chịu trách nhiệm?"
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Chịu trách nhiệm",
+                    "value": 0
+                  },
+                  {
+                    "label": "Hiểu bối cảnh",
+                    "value": 0
+                  }
+                ],
+                "unit": "",
+                "title": "Khả năng gánh vác của AI khi sự cố xảy ra"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Câu trả lời luôn là không."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "ChatGPT không thể hiểu được",
+                "bối cảnh chính trị phức tạp",
+                "trong nội bộ doanh nghiệp."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "ChatGPT OpenAI interface"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó càng không thể đứng ra",
+                "đàm phán trực tiếp với khách hàng",
+                "khi có sự cố lớn xảy ra."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thuật toán không có góc nhìn,",
+                "không có gu thẩm mỹ",
+                "và không có sự thấu cảm."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vậy điều gì mới thực sự",
+                "định giá mức lương của bạn",
+                "trên thị trường lao động?"
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đó là ba năng lực nằm trong",
+                "20% cốt lõi của con người."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Bối cảnh thực tế"
+                  },
+                  {
+                    "label": "Tư duy chiến lược"
+                  },
+                  {
+                    "label": "Sự thấu cảm"
+                  }
+                ],
+                "unit": "",
+                "title": "Ba yếu tố quyết định giá trị nhân sự"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giá trị thực sự của bạn",
+                "không nằm ở số lượng",
+                "sản phẩm thô tạo ra."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó nằm ở góc nhìn,",
+                "gu thẩm mỹ...",
+                "và bản lĩnh quyết định."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đó chính là lời hứa",
+                "mình đã nói ở đầu video."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Sự chịu trách nhiệm cho kết quả",
+                "mới là thứ đắt giá nhất."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Máy làm xong 80% phần thô,",
+                "nhưng bạn là người chốt hạ."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": 20,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ngừng tự hào vì bạn gõ phím",
+                "nhanh hơn người khác."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ngừng tự hào vì tạo ra",
+                "hàng trăm tấm ảnh vô hồn",
+                "mỗi ngày bằng công cụ AI."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy tập trung làm chủ",
+                "năng lực cốt lõi mà không",
+                "thuật toán nào thay thế được."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Góc nhìn cá nhân"
+                  },
+                  {
+                    "label": "Gu thẩm mỹ"
+                  },
+                  {
+                    "label": "Chịu trách nhiệm"
+                  }
+                ],
+                "unit": "",
+                "title": "Vũ khí không thể bị thay thế"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn đang làm sản phẩm",
+                "hay phát triển công nghệ...",
+                "đây là lời cảnh báo cho bạn."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chỉ khi bạn làm chủ 20%",
+                "bạn mới thực sự an toàn",
+                "và giữ vững vị thế."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": 20,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "ChatGPT làm xong 80% công việc",
+                "chỉ trong vài giây."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": 80,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn dành bao nhiêu phần trăm",
+                "thời gian cho 20% cốt lõi?",
+                "Bạn chọn số lượng hay giá trị?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": 20,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "BÁO ĐỘNG VÀ HOOK",
+              "card_start": 0
+            },
+            {
+              "label": "BẢN CHẤT CỦA 80%",
+              "card_start": 7
+            },
+            {
+              "label": "AI KHÔNG THỂ THAY THẾ BẠN",
+              "card_start": 13
+            },
+            {
+              "label": "20% GIÁ TRỊ CỐT LÕI",
+              "card_start": 19
+            },
+            {
+              "label": "BÀI HỌC VÀ LỰA CHỌN",
+              "card_start": 26
+            }
+          ]
+        },
+        "script_path": "output/2026-12-08/2026-12-08-morning-ai-lam-uoc-80-viec-vi-sao-20-con-lai-moi/video/script.json",
+        "script_msg_id": 1640,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
     }
   }
 }
