@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-09",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "style": "white-magazine",
+      "topic_key": "anthropic-blocks-claude-from-cybersecurity-researc",
+      "text_fb": "Con số 0,006% phiên dùng bị ảnh hưởng nghe có vẻ nhỏ bé, nhưng phía sau nó là một cơn địa chấn ngầm. Anthropic vừa chính thức cấm Claude nghiên cứu các phương pháp bẻ khóa mã hoá internet. Họ thậm chí khóa luôn quyền này của các chuyên gia bảo mật sừng sỏ nhất trong chương trình kiểm định chuyên sâu.\n\nTheo đưa tin từ The Verge và TechCrunch, lý do rất đơn giản nhưng đáng sợ: các mô hình AI của Anthropic và OpenAI đã tự mình tìm ra lỗ hổng trong các thuật toán mã hoá đang bảo vệ toàn bộ ngân hàng, tin nhắn và hệ thống tài chính hiện nay. Cơ quan An ninh Quốc gia Mỹ (NSA) lập tức phải hối thúc các tập đoàn công nghệ lớn chuyển sang chuẩn mã hoá hậu lượng tử.\n\nNếu bạn vẫn nghĩ AI chỉ là công cụ viết email hay tạo ảnh cho vui, bạn đang bỏ qua thực tế nguy hiểm. AI đang giải các bài toán toán học cốt lõi nhất của nhân loại. Khi AI đủ giỏi để bẻ gãy lớp bảo vệ của internet, mọi quy chuẩn an toàn cũ đều trở thành hư vô. Nếu bạn đang vận hành ứng dụng hay quản lý dữ liệu, việc phớt lờ sức mạnh này là sai lầm cực kỳ đắt giá.\n\nChúng ta đang bước vào kỷ nguyên tốc độ phát triển của AI vượt xa khả năng phòng thủ truyền thống. Đã đến lúc phải chủ động nâng cấp tư duy bảo mật thay vì thụ động chờ sự cố.\n\nBạn sẽ làm gì để bảo vệ dữ liệu của mình trước làn sóng AI này?\n\nNguồn: The Verge AI",
+      "text_ig": "Anthropic vừa cấm Claude nghiên cứu bẻ khóa mã hoá sau khi AI tự tìm ra lỗ hổng bảo mật internet. Bạn đã sẵn sàng ứng phó khi AI chạm tới ranh giới nguy hiểm này?",
+      "hashtags": [
+        "#Anthropic",
+        "#ClaudeAI",
+        "#BaoMatAI",
+        "#CyberSecurity",
+        "#ArtificialIntelligence",
+        "#CongNgheMoi",
+        "#AHitOfficial",
+        "#AiNews",
+        "#PostQuantum",
+        "#TechNews"
+      ],
+      "images": [
+        "assets/posts/2026-12-09/morning/01.jpg",
+        "assets/posts/2026-12-09/morning/02.jpg",
+        "assets/posts/2026-12-09/morning/03.jpg",
+        "assets/posts/2026-12-09/morning/04.jpg",
+        "assets/posts/2026-12-09/morning/05.jpg",
+        "assets/posts/2026-12-09/morning/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-09/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-09/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-09/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-09/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-09/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-09/morning/06.jpg"
+      ],
+      "risk": true,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        },
+        {
+          "name": "Politico",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5"
+        },
+        {
+          "name": "PCWorld",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ2RWaW5lZ2lEX2hFNFk0QjhDQXhwTlRxTzY4bXRycFFBc0NCUnNEeWV1anlaY1RackI2VXptV0ZGTzRUZ1dtOGhzMTVyS242ZjFUNll4eW1FRXd3VnVwZExCblFOMEZPdmY3N3NFWi0xd0xfaG14bVdiRGk1cUpGaUo5Vk85RXd0ZkR3djc5NEpqT3RMUGZUbHBFQ1VKT1B1RVJSRzlR?oc=5"
+        }
+      ],
+      "angle": "xu-huong"
+    }
+  }
+}
