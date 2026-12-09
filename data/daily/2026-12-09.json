@@ -2,7 +2,7 @@
   "date": "2026-12-09",
   "posts": {
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
       "style": "white-magazine",
