@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-10",
+  "posts": {
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "style": "navy-magazine",
+      "topic_key": "how-mazda-and-openai-are-rethinking-automotive-des",
+      "text_fb": "16 AI agent của OpenAI vừa tự tay tối ưu khí động học cho chiếc Mazda CX-5, giảm 9.3% lực cản toàn xe mà không cần con người vẽ từng đường nét.\n\nNếu bạn vẫn đang nghĩ AI chỉ dừng lại ở việc gõ văn bản hay tạo ảnh hư cấu, bạn đang bỏ lỡ một cuộc cách mạng thực sự. OpenAI cùng Mazda đã dùng AI Astra can thiệp thẳng vào quy trình kỹ thuật cơ khí nặng đô.\n\nTrong 24 giờ, AI tự thiết kế, tự chạy mô phỏng vật lý trên phần mềm Siemens NX và OpenFOAM, thử nghiệm hàng chục biến thể phần khung đầu xe. Nó tạo ra bộ phận hấp thụ va chạm tốt gấp đôi bản gốc nhưng lại nhẹ hơn. Khi một chi tiết làm tăng lực cản phía sau xe, 4 đội gồm 16 AI agent đã tự chia việc, trao đổi dữ liệu qua bảng tin chung để điều chỉnh toàn bộ chiếc xe cùng lúc.\n\nBài học ở đây rất rõ ràng. Nút thắt cổ chai của sản xuất không còn nằm ở tốc độ nghĩ ra ý tưởng hay vẽ CAD. AI tạo ra hàng nghìn thiết kế tối ưu chỉ trong chớp mắt. Điểm nghẽn mới nằm ở tốc độ mô phỏng và kiểm chứng vật lý. Người thắng cuộc trong vài năm tới không phải người ngồi vẽ giỏi nhất, mà là người biết đặt đề bài và điều phối một dàn AI agent làm việc cho mình.\n\nBạn tin con người hay AI sẽ thiết kế chiếc xe tiếp theo bạn lái?\n\nNguồn: OpenAI Blog",
+      "text_ig": "OpenAI và Mazda dùng 16 AI agent tự thiết kế chiếc CX-5, giảm 9.3% lực cản trong 24 giờ. AI không còn là chatbot giải trí, nó đang thay đổi quy trình sản xuất cơ khí vật lý. Bạn đã sẵn sàng điều hành dàn AI agent của riêng mình chưa?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#OpenAI",
+        "#Mazda",
+        "#AstraAI",
+        "#AgenticAI",
+        "#CongNgheAI",
+        "#XuHuongAI",
+        "#ThietKeCoKhi",
+        "#KinhDoanhCongNghe",
+        "#DoiMoiSangTao"
+      ],
+      "images": [
+        "assets/posts/2026-12-10/evening/01.jpg",
+        "assets/posts/2026-12-10/evening/02.jpg",
+        "assets/posts/2026-12-10/evening/03.jpg",
+        "assets/posts/2026-12-10/evening/04.jpg",
+        "assets/posts/2026-12-10/evening/05.jpg",
+        "assets/posts/2026-12-10/evening/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-10/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-10/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-10/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-10/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-10/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-10/evening/06.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORUJHZzM0VTl3ZGNLTDBTeFBQQlZPZVNPZHAzYWctVTNGQ3hBRDhxX0tWTVJkWnFKS3V5TWR6SWg1Y19HRDRhVEZHZjVhUmtMVmVXbDBxN2ZlTlNaQjRyNnVBQWIyeVdfRmpWTmVUM0hvd3VQMWxFN21fcnFWVHZ6VHdHQTRrenpjNUJHZzVOYVdYS0FUc0s5V3ZYNlp2bEh4UUFDTW92SHlNWl9vd2lMX2REYl9nZw?oc=5"
+        },
+        {
+          "name": "Gizmodo",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMG1tTFJxTGZMaWZvUXVzTWhFb2hUVnJZNkpjaExRLUpOdnJXTTRBeVRyQkxMTFlsRUJuRUZnNkdnWDl1azVSblYwY1BYdTU4Ry01ZWd5dEIxeEN0aGJpQjQtWnlSTEhQWWZ4cDdmTXR5S0JkZjdTX0REeEtIUEtxdFRrVlk0ZVJNSlFwUWpiS2w?oc=5"
+        },
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+        },
+        {
+          "name": "Futurism",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqM3Q2M3RsYjlhUHp2WHd4Rm5LcE9DV1A3a0ZiRlpTWTJQT3VkOWN2WG1YOUc0SmJpam9neW5yOEdiRWJQTHpLc2JfUlVvSVFxb085THBfRjZFUEgwRkVkS04tNWhrSFR4MGdKazlGU29wQ3EwSldZRW8xc25kaDQ?oc=5"
+        }
+      ],
+      "angle": "xu-huong"
+    }
+  }
+}
