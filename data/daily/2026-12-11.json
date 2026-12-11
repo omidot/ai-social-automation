@@ -2,7 +2,7 @@
   "date": "2026-12-11",
   "posts": {
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Reconstructing molecular structures with AI",
       "style": "mono-magazine",
@@ -54,7 +54,7 @@
       "angle": "tin-nong"
     },
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Agent tự làm việc nhưng ai chịu trách nhiệm khi nó làm sai",
       "style": "white-ticket",
