@@ -2,7 +2,7 @@
   "date": "2026-12-10",
   "posts": {
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "style": "navy-magazine",
@@ -68,7 +68,7 @@
       "angle": "xu-huong"
     },
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
       "style": "warm-magazine",
