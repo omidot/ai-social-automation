@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "posts": {
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Reconstructing molecular structures with AI",
+      "style": "mono-magazine",
+      "topic_key": "reconstructing-molecular-structures-with-ai",
+      "text_fb": "Phân tích dữ liệu cryo-EM thường mất nhiều tuần. GPT-6.2 Astra làm một số bộ dữ liệu trong vài giờ. Và nó làm mà không dùng RELION hay Coot.\n\nĐiểm đáng nói không phải là tốc độ. Điểm đáng nói là cách nó làm. Astra không gọi phần mềm có sẵn. Nó tự viết code cho hiệu chỉnh chuyển động, phân loại hạt và dựng bản đồ mật độ. Nó nhìn kết quả trung gian rồi tự quyết định giữ hạt nào, áp dụng đối xứng nào, có nên tinh chỉnh thêm không. Đây là việc trước giờ cần phán đoán của chuyên gia, không chỉ cần sức tính.\n\nCon số cụ thể: OpenAI cùng Ligo Biosciences dựng CryoAnalysisBench với 100 tác vụ. Phức hợp phân tử đi từ 40 kDa đến 3,4 MDa, kể cả cả một hạt adenovirus. Trên ba mẫu chuẩn, độ phân giải của Astra nằm trong khoảng 0,1 Å so với kết quả đã công bố. Apoferritin đạt 1,50 Å, β-galactosidase đạt 1,76 Å.\n\nMình muốn nói thẳng một điều. Đừng đọc tin này như \"AI thay nhà khoa học\". Đây là benchmark do chính hãng công bố, nên bạn cần thận trọng với từng con số. Nhưng hướng đi thì rõ: phần việc lặp lại, tốn tuần của chuyên gia đang bị nén lại. Người thắng sẽ là người biết đặt câu hỏi và kiểm chứng kết quả, không phải người giỏi bấm qua từng bước.\n\nNếu công việc của bạn là xử lý dữ liệu theo một quy trình dài, hãy tự hỏi: bước nào trong đó chỉ là thao tác, bước nào mới là phán đoán? Phần thao tác sẽ đi trước.\n\nBạn nghĩ chuyên gia nên tin kết quả của AI đến mức nào khi nó không dùng công cụ chuẩn của ngành?\n\nNguồn: OpenAI Blog",
+      "text_ig": "Phân tích cryo-EM mất nhiều tuần. Astra làm một số bộ dữ liệu trong vài giờ, không cần RELION. Thao tác sẽ đi trước, phán đoán ở lại. Bạn đang làm phần nào trong công việc của mình?",
+      "hashtags": [
+        "#AI",
+        "#OpenAI",
+        "#GPT",
+        "#CryoEM",
+        "#Benchmark",
+        "#KhoaHoc",
+        "#AIAgent",
+        "#DuocPham",
+        "#CongNghe",
+        "#AHitOfficial"
+      ],
+      "images": [
+        "assets/posts/2026-12-11/evening/01.jpg",
+        "assets/posts/2026-12-11/evening/02.jpg",
+        "assets/posts/2026-12-11/evening/03.jpg",
+        "assets/posts/2026-12-11/evening/04.jpg",
+        "assets/posts/2026-12-11/evening/05.jpg",
+        "assets/posts/2026-12-11/evening/06.jpg",
+        "assets/posts/2026-12-11/evening/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/evening/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/evening/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5YmVKS01iUlNfRFU4OFAzM1U2aVB1OVJTNTJuejZvdnR6ak1Hdm5pbjBvb2Fja29mbnN0eUlPbmJOOWs5ejBiWGx3QWJpbm9FUzFtQW9CV0x2V2ZTZjl5MTV1UTNoZ1lkYmJtMm9Mc1c2aUtHTjBRRg?oc=5"
+        }
+      ],
+      "angle": "tin-nong"
+    }
+  }
+}
