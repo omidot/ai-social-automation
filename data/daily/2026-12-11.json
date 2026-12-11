@@ -52,6 +52,49 @@
         }
       ],
       "angle": "tin-nong"
+    },
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Agent tự làm việc nhưng ai chịu trách nhiệm khi nó làm sai",
+      "style": "white-ticket",
+      "topic_key": "agent-tu-lam-viec-nhung-ai-chiu-trach-nhiem-khi-no",
+      "text_fb": "Một agent AI tự đặt vé, tự gửi email, tự chuyển tiền thay bạn. Rồi nó làm sai. Ai trả giá?\n\nKhông phải AI. Nó không có tài khoản ngân hàng, không có tên trên hợp đồng, không bị khách hàng gọi lúc 11 giờ đêm. Người trả giá là bạn.\n\nĐây là chỗ mình thấy nhiều người Việt bỏ qua. Cả năm nay mọi người cãi nhau xem agent nào thông minh hơn, nhanh hơn, rẻ hơn. Rất ít người hỏi câu quan trọng hơn: nếu nó sai thì sao, và mình có chặn kịp không?\n\nTrước kia AI chỉ trả lời. Sai thì bạn đọc, thấy sai, bỏ qua. Cái giá bằng không. Giờ AI hành động. Sai là email đã gửi, tiền đã đi, dữ liệu đã xóa. Cái giá không còn bằng không nữa.\n\nNgười thắng trong giai đoạn này không phải người giao nhiều việc nhất cho agent. Họ là người biết rõ việc nào giao được, việc nào không. Người thua giao hết rồi cầu may.\n\nMình tin vào một nguyên tắc đơn giản: quyền của agent phải nhỏ hơn khả năng bạn sửa sai. Việc nào đảo ngược được, cho nó tự làm. Việc nào không đảo ngược được, như chi tiền, gửi cho khách, xóa dữ liệu, thì bạn phải bấm duyệt.\n\nTự động hóa không xóa trách nhiệm. Nó chỉ chuyển trách nhiệm sang người đã bấm nút giao việc.\n\nBạn đang để agent tự làm những việc nào mà nếu sai, bạn không thể rút lại?",
+      "text_ig": "Agent làm sai, bạn là người trả giá. Không phải AI. Việc đảo ngược được thì cho nó tự làm. Việc không rút lại được thì bạn phải duyệt. Bạn đang giao cho agent việc nào không thể sửa?",
+      "hashtags": [
+        "#AI",
+        "#AIAgent",
+        "#TrachNhiem",
+        "#QuanDiem",
+        "#TuDongHoa",
+        "#AHitOfficial",
+        "#TriTueNhanTao",
+        "#KiemSoat",
+        "#CongNghe",
+        "#LamViecVoiAI"
+      ],
+      "images": [
+        "assets/posts/2026-12-11/morning/01.jpg",
+        "assets/posts/2026-12-11/morning/02.jpg",
+        "assets/posts/2026-12-11/morning/03.jpg",
+        "assets/posts/2026-12-11/morning/04.jpg",
+        "assets/posts/2026-12-11/morning/05.jpg",
+        "assets/posts/2026-12-11/morning/06.jpg",
+        "assets/posts/2026-12-11/morning/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-11/morning/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [],
+      "angle": "quan-diem"
     }
   }
 }
