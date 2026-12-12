@@ -1,0 +1,845 @@
+{
+  "date": "2026-12-12",
+  "posts": {
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Giá token rớt hàng trăm lần — điều đó mở ra cái gì",
+      "style": "navy-ticket",
+      "topic_key": "gia-token-rot-hang-tram-lan-ieu-o-mo-ra-cai-gi",
+      "text_fb": "Năm 2023, chạy một agent AI cả ngày là chuyện của công ty có ngân sách. Bây giờ chi phí cho mỗi lượt gọi mô hình đã rẻ đi hàng chục, có loại hàng trăm lần so với lúc đầu. Mình nói thẳng: đa phần người ta vẫn tiếp tục tính toán như thời giá còn đắt.\n\nGiá rẻ không làm bạn giỏi hơn. Nó chỉ xoá đi cái cớ \"tốn kém quá\". Ngày trước, một đoạn việc lặp đi lặp lại như phân loại email, đọc báo giá, soạn trả lời khách hay theo dõi đối thủ đều không đáng để tự động hoá, vì tiền chạy AI ngốn hết phần lời. Giờ phép tính đã đảo ngược. Việc nhỏ, lặt vặt, chỉ đáng vài chục nghìn đồng mỗi tháng, lại chính là chỗ AI chạy nền sinh lời đều nhất.\n\nHãy nhìn sự tương phản. Người thua vẫn hỏi \"AI làm được gì cho mình\" rồi mở chat gõ từng câu. Người thắng hỏi \"việc nào tuần nào mình cũng làm lại\" rồi dựng một agent chạy ngầm cả đêm, sáng ra chỉ việc duyệt. Cùng một công nghệ, hai cách dùng, hai kết quả khác hẳn.\n\nVới cá nhân và đội nhỏ ở Việt Nam, cơ hội nằm ở những thị trường ngách mà công ty lớn chê vì quá nhỏ: tiệm nhỏ cần trả lời khách tự động, người bán hàng online cần viết mô tả cho hàng trăm sản phẩm, kế toán tự do cần đối chiếu chứng từ. Mỗi cái là một dịch vụ bạn có thể làm riêng cho từng khách, với chi phí vận hành gần như bằng không.\n\nMình tin điều này: khi chi phí biến mất, lợi thế chuyển sang người hiểu vấn đề của khách hàng. Và cửa sổ này không mở mãi. Khi ai cũng làm được, lợi thế của người đi sớm sẽ mỏng đi.\n\nVậy bạn đang để việc lặp đi lặp lại nào trong tuần vẫn tự tay làm, trong khi AI có thể làm nốt với chi phí gần bằng không?",
+      "text_ig": "Chi phí chạy AI rẻ đi hàng chục, có loại hàng trăm lần. Cái cớ \"tốn kém quá\" biến mất. Người thắng dựng agent chạy nền cả đêm, người thua vẫn gõ từng câu. Bạn đang ở phía nào? Việc nào trong tuần bạn vẫn làm tay?",
+      "hashtags": [
+        "#AI",
+        "#TokenAI",
+        "#AIAgent",
+        "#TuDongHoa",
+        "#KiemTien",
+        "#KhoiNghiep",
+        "#AHitOfficial",
+        "#CongNghe",
+        "#AIVietNam",
+        "#NangSuat"
+      ],
+      "images": [
+        "assets/posts/2026-12-12/evening/01.jpg",
+        "assets/posts/2026-12-12/evening/02.jpg",
+        "assets/posts/2026-12-12/evening/03.jpg",
+        "assets/posts/2026-12-12/evening/04.jpg",
+        "assets/posts/2026-12-12/evening/05.jpg",
+        "assets/posts/2026-12-12/evening/06.jpg",
+        "assets/posts/2026-12-12/evening/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/evening/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/evening/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [],
+      "angle": "xu-huong",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": null,
+        "extra_sources": null,
+        "meta": {
+          "title": "Giá token rớt hàng trăm lần: bạn đang tính sai",
+          "description": "Từ 2023 đến giờ, chi phí mỗi lượt gọi mô hình AI đã rẻ đi hàng chục, có loại hàng trăm lần. Giá rẻ không làm bạn giỏi hơn, nó chỉ xoá cái cớ tốn kém. Video này chỉ ra phép tính đã đảo ngược ra sao và ngách nào ở Việt Nam đang chờ bạn. Theo dõi A Hít Official để cập nhật AI mỗi ngày.",
+          "hashtags": [
+            "#AI",
+            "#AHitOfficial",
+            "#AIAgent",
+            "#TuDongHoa",
+            "#TokenAI",
+            "#CongNgheAI",
+            "#KhoiNghiep",
+            "#KiemTienOnline",
+            "#XuHuongAI",
+            "#TriTueNhanTao"
+          ],
+          "keywords": [
+            "giá token AI",
+            "AI agent",
+            "tự động hoá bằng AI",
+            "chi phí AI giảm",
+            "AI cho đội nhỏ",
+            "xu hướng AI",
+            "A Hít Official"
+          ],
+          "tiktok_caption": "Năm 2023 chạy agent AI là đặc quyền. Giờ rẻ hơn hàng trăm lần. Bạn dùng chưa? #AI #AIAgent #TuDongHoa #AHitOfficial"
+        },
+        "spoken_text": "Năm 2023, chạy một agent AI cả ngày là đặc quyền của công ty có ngân sách.\nGiờ mỗi lượt gọi mô hình rẻ hơn hàng chục lần. Có loại rẻ hơn hàng trăm.\nNhưng phép tính đảo ngược mới là thứ đáng nghe. Nó nằm ở cuối video.\n2023 Năm AI còn là xa xỉ\nMình nói thẳng: đa phần người ta vẫn tính toán như thể giá còn đắt.\nGiá rẻ không làm bạn giỏi hơn.\nNó chỉ xoá đi cái cớ “tốn kém quá”.\nNgày trước, việc lặp đi lặp lại không đáng để tự động hoá.\nPhân loại email. Đọc báo giá. Soạn trả lời khách. Theo dõi đối thủ.\nVì tiền chạy AI ngốn hết phần lời.\nGiờ phép tính đảo ngược.\nViệc nhỏ, lặt vặt, chỉ đáng vài chục nghìn mỗi tháng.\nLại chính là chỗ AI chạy nền sinh lời đều nhất.\nLãi từ việc nhỏ không to. Nhưng nó chạy mỗi ngày, không cần bạn ngồi canh.\nBạn nghĩ việc lớn mới đáng tiền? Sai hướng rồi.\nHãy nhìn sự tương phản.\nNgười thua hỏi: “AI làm được gì cho mình?” Rồi mở chat gõ từng câu.\nNgười thắng hỏi: “Việc nào tuần nào mình cũng làm lại?”\nRồi dựng agent chạy ngầm cả đêm. Sáng ra chỉ việc duyệt.\nCùng một công nghệ. Hai cách dùng. Hai kết quả khác hẳn.\nCông nghệ không chia phe. Cách bạn dùng mới chia phe.\nBạn đang ở phe nào?\nCòn ở Việt Nam? Cơ hội nằm ở thị trường ngách.\nNgách công ty lớn chê vì quá nhỏ.\nỞ đó, bạn không phải đấu với công ty lớn.\nTiệm nhỏ cần trả lời khách Người bán online cần viết mô tả cho hàng trăm sản phẩm\nKế toán tự do cần đối chiếu chứng từ.\nMỗi cái là một dịch vụ làm riêng cho từng khách, chi phí vận hành gần bằng không.\nMột người, một agent, nhiều khách cùng lúc.\nMình tin điều này: chi phí biến mất thì lợi thế thuộc về người hiểu khách hàng.\nBạn không cần vốn lớn nữa. Bạn cần biết khách đang kẹt đâu.\nVà cửa sổ này không mở mãi.\nKhi ai cũng làm được, lợi thế người đi sớm mỏng đi.\nĐi sớm thì ăn phần ngon. Đi muộn thì cạnh tranh giá.\nĐừng chờ công cụ hoàn hảo. Hãy bắt đầu từ một việc lặp.\nPhép tính đảo ngược: việc nhỏ nhất, rẻ nhất, lại sinh lời đều nhất.\nNếu bạn bán hàng, làm tự do hay vận hành tiệm nhỏ: việc lặp lại là mỏ vàng.\nNăm 2023 là chuyện ngân sách. Giờ là chuyện bạn có chịu làm.\nViệc lặp lại nào trong tuần bạn vẫn tự tay làm? Chọn đi: tự làm hay giao AI?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Năm 2023, chạy một agent AI",
+                "cả ngày là đặc quyền",
+                "của công ty có ngân sách."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": 2023,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ mỗi lượt gọi mô hình",
+                "rẻ hơn hàng chục lần.",
+                "Có loại rẻ hơn hàng trăm."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Hàng chục lần"
+                  },
+                  {
+                    "label": "Có loại hàng trăm lần"
+                  }
+                ],
+                "unit": "",
+                "title": "Mức giảm chi phí mỗi lượt gọi"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng phép tính đảo ngược",
+                "mới là thứ đáng nghe.",
+                "Nó nằm ở cuối video."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "2023",
+                "Năm AI còn là xa xỉ"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": 2023,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình nói thẳng:",
+                "đa phần người ta vẫn tính toán",
+                "như thể giá còn đắt."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giá rẻ không làm bạn giỏi hơn."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó chỉ xoá đi",
+                "cái cớ “tốn kém quá”."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ngày trước, việc lặp đi lặp lại",
+                "không đáng để tự động hoá."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Phân loại email.",
+                "Đọc báo giá.",
+                "Soạn trả lời khách.",
+                "Theo dõi đối thủ."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Phân loại email"
+                  },
+                  {
+                    "label": "Đọc báo giá"
+                  },
+                  {
+                    "label": "Soạn trả lời khách"
+                  },
+                  {
+                    "label": "Theo dõi đối thủ"
+                  }
+                ],
+                "unit": "",
+                "title": "Việc từng bị bỏ qua vì tốn tiền"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vì tiền chạy AI",
+                "ngốn hết phần lời."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ phép tính đảo ngược."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Việc nhỏ, lặt vặt,",
+                "chỉ đáng vài chục nghìn",
+                "mỗi tháng."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Lại chính là chỗ",
+                "AI chạy nền sinh lời đều nhất."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Lãi từ việc nhỏ không to.",
+                "Nhưng nó chạy mỗi ngày,",
+                "không cần bạn ngồi canh."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Chạy nền"
+                  },
+                  {
+                    "label": "Lặp mỗi ngày"
+                  },
+                  {
+                    "label": "Không cần canh"
+                  }
+                ],
+                "unit": "",
+                "title": "Vì sao việc nhỏ sinh lời đều"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn nghĩ việc lớn mới đáng tiền?",
+                "Sai hướng rồi."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy nhìn sự tương phản."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người thua hỏi:",
+                "“AI làm được gì cho mình?”",
+                "Rồi mở chat gõ từng câu."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Người thua: gõ từng câu"
+                  },
+                  {
+                    "label": "Người thắng: agent chạy ngầm"
+                  }
+                ],
+                "unit": "",
+                "title": "Hai cách dùng cùng một công nghệ"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người thắng hỏi:",
+                "“Việc nào tuần nào",
+                "mình cũng làm lại?”"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Rồi dựng agent chạy ngầm cả đêm.",
+                "Sáng ra chỉ việc duyệt."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cùng một công nghệ.",
+                "Hai cách dùng.",
+                "Hai kết quả khác hẳn."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Công nghệ không chia phe.",
+                "Cách bạn dùng mới chia phe."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đang ở phe nào?"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "AI làm được gì cho mình?"
+                  },
+                  {
+                    "label": "Việc nào mình làm lại mỗi tuần?"
+                  }
+                ],
+                "unit": "",
+                "title": "Câu hỏi bạn đang tự đặt"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn ở Việt Nam?",
+                "Cơ hội nằm ở thị trường ngách."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ngách công ty lớn chê",
+                "vì quá nhỏ."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ở đó, bạn không phải đấu",
+                "với công ty lớn."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tiệm nhỏ cần trả lời khách",
+                "Người bán online cần viết",
+                "mô tả cho hàng trăm sản phẩm"
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Tiệm nhỏ"
+                  },
+                  {
+                    "label": "Bán hàng online"
+                  },
+                  {
+                    "label": "Kế toán tự do"
+                  }
+                ],
+                "unit": "",
+                "title": "Ngách công ty lớn bỏ qua"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kế toán tự do",
+                "cần đối chiếu chứng từ."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mỗi cái là một dịch vụ",
+                "làm riêng cho từng khách,",
+                "chi phí vận hành gần bằng không."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một người, một agent,",
+                "nhiều khách cùng lúc."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình tin điều này:",
+                "chi phí biến mất thì lợi thế",
+                "thuộc về người hiểu khách hàng."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Trước: ai có ngân sách"
+                  },
+                  {
+                    "label": "Giờ: ai hiểu khách hàng"
+                  }
+                ],
+                "unit": "",
+                "title": "Lợi thế đã chuyển chỗ"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn không cần vốn lớn nữa.",
+                "Bạn cần biết khách đang kẹt đâu."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và cửa sổ này không mở mãi."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khi ai cũng làm được,",
+                "lợi thế người đi sớm mỏng đi."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đi sớm thì ăn phần ngon.",
+                "Đi muộn thì cạnh tranh giá."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Đi sớm"
+                  },
+                  {
+                    "label": "Đi muộn"
+                  }
+                ],
+                "unit": "",
+                "title": "Hai kịch bản của cửa sổ này"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đừng chờ công cụ hoàn hảo.",
+                "Hãy bắt đầu từ một việc lặp."
+              ],
+              "variant": "strike",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Phép tính đảo ngược:",
+                "việc nhỏ nhất, rẻ nhất,",
+                "lại sinh lời đều nhất."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn bán hàng, làm tự do",
+                "hay vận hành tiệm nhỏ:",
+                "việc lặp lại là mỏ vàng."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Người bán hàng"
+                  },
+                  {
+                    "label": "Dân làm tự do"
+                  },
+                  {
+                    "label": "Chủ tiệm nhỏ"
+                  }
+                ],
+                "unit": "",
+                "title": "Ai nên tự động hoá việc lặp"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Năm 2023 là chuyện ngân sách.",
+                "Giờ là chuyện bạn có chịu làm."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": 2023,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Việc lặp lại nào trong tuần",
+                "bạn vẫn tự tay làm?",
+                "Chọn đi: tự làm hay giao AI?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú sốc giá",
+              "card_start": 0
+            },
+            {
+              "label": "Cái cớ biến mất",
+              "card_start": 6
+            },
+            {
+              "label": "Hai phe",
+              "card_start": 15
+            },
+            {
+              "label": "Ngách Việt Nam",
+              "card_start": 22
+            },
+            {
+              "label": "Niềm tin",
+              "card_start": 29
+            },
+            {
+              "label": "Hệ quả cho bạn",
+              "card_start": 35
+            }
+          ]
+        },
+        "script_path": "output/2026-12-12/2026-12-12-evening-gia-token-rot-hang-tram-lan-ieu-o-mo-ra/video/script.json",
+        "script_msg_id": 1697,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
