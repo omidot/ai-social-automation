@@ -840,6 +840,74 @@
           "tiktok": null
         }
       }
+    },
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "style": "warm-ticket",
+      "topic_key": "10-years-from-a-landmark-paper-to-one-million-ai-e",
+      "text_fb": "128.000 ảnh võng mạc. Hội đồng 54 bác sĩ nhãn khoa chấm điểm. Năm 2016, Google công bố trên JAMA một mô hình phát hiện bệnh võng mạc tiểu đường ngang tầm bác sĩ.\n\nĐến đây, hầu hết các câu chuyện AI y tế đã kết thúc bằng một dòng tít đẹp. Mình thì thấy phần quan trọng mới bắt đầu.\n\nMười năm sau, đối tác của Google đã dùng mô hình này cho hơn một triệu ca sàng lọc ở Ấn Độ, Thái Lan và Úc, tại hàng trăm phòng khám. Mô hình năm 2016 không phải thứ làm nên con số đó. Thứ làm nên là mười năm đi cùng bệnh viện.\n\nCách nó chạy ngoài đời rất đơn giản. Bệnh nhân ngồi trước máy chụp đáy mắt. Y tá chụp ảnh. Phần mềm của đối tác phân tích ngay trong buổi khám. Ca cần can thiệp được chuyển cho bác sĩ chuyên khoa liền, không phải chờ vài tuần. Bác sĩ nhờ vậy dành thời gian cho người thực sự cần điều trị.\n\nChính Google cũng nói thẳng: độ chính xác trong phòng thí nghiệm chỉ là điểm xuất phát. Giá trị thật nằm ở đối tác, quy trình làm việc và niềm tin.\n\nMình tin điều này: nếu bạn đang làm sản phẩm AI, đừng chỉ đua benchmark. Hãy đi hiểu một phòng khám, một nhà máy, một đội ngũ cụ thể, rồi ở lại đủ lâu. Người thắng không phải người có mô hình tốt nhất ngày ra mắt. Họ là người còn ở đó sau mười năm.\n\nBạn nghĩ đâu là thứ khó nhất khi đưa AI vào đời thật: công nghệ, quy trình hay niềm tin của con người?\n\nNguồn: Google Research",
+      "text_ig": "128.000 ảnh võng mạc, 54 bác sĩ chấm điểm, năm 2016. Mười năm sau mới có một triệu ca sàng lọc. Mô hình giỏi chỉ là điểm xuất phát. Bạn nghĩ thứ khó nhất là gì?",
+      "hashtags": [
+        "#AI",
+        "#GoogleResearch",
+        "#AIYTe",
+        "#MedGemma",
+        "#DiabeticRetinopathy",
+        "#SucKhoe",
+        "#CongNghe",
+        "#TriTueNhanTao",
+        "#HealthAI",
+        "#AHitOfficial"
+      ],
+      "images": [
+        "assets/posts/2026-12-12/morning/01.jpg",
+        "assets/posts/2026-12-12/morning/02.jpg",
+        "assets/posts/2026-12-12/morning/03.jpg",
+        "assets/posts/2026-12-12/morning/04.jpg",
+        "assets/posts/2026-12-12/morning/05.jpg",
+        "assets/posts/2026-12-12/morning/06.jpg",
+        "assets/posts/2026-12-12/morning/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-12/morning/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "Google Research",
+          "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+        },
+        {
+          "name": "Google Research",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYmplQnJ6Qkx4VkxXcnBFRlkySVhidkl6dWZJZmNsUUU5YlphTk1wdFJPcVBDdmJySEt5VG9zWm1xVHkzZmRQVVlITGtEZTJIcEd2Ykh4ekk3d1hobzVrQkFsRS1TU2FpOC1fX0s0RTRrd1dhWHBxWnpGMGJqc2p0RUQ3UVBYWUU3di1ZQmEzYTlQR1FOZWhiOQ?oc=5"
+        },
+        {
+          "name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMEF5Z2M3SXNmdk1zc3V2anVidDZwSjAweHhoTnRqRzMwSExxQk5wX25JbXpNYnMzTmRCQVlYWUVoTTRhZUxGbmJKRXVxai1fclFDT2VBM2FFeW1RQWFMNG41U2NPc0tyZlh4XzF2eHgzeDBXYnpmTzV6cFBncG82c2pQZnRXM2tqd3YwOTRn?oc=5"
+        },
+        {
+          "name": "AI Insider",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFFuc0VWeWhoa3drcFhxMDhrdWpCSG9CWTJtSlhWX2NZaS01N1lHN2Z5V2RDMzdMT05BVWpiRUg3Rkw5M3ltZTRERnFoQlhiMUdiZ3l6MU5sUnBicTN5Q2R4YVhtRk11RzdrYVZ4MjhIenNKUjRHNzd4Nk9wSlNnbmtwWHZmR1BwZGhIZWVfdG45NU8xekVXWmpwRUNfbjVSQ2RvOWJWcDZwY010SFhvUA?oc=5"
+        },
+        {
+          "name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS0RWcEQ4dmdJUjQwTUlHaUk5NTFQM1FVaE9qM3hwOUN3VnpfTGZjMlY0NEIzN2RQSGpzM1lPb0lOMlhZWUdONzNGcUE3SlhFbV9NWlZzWlFXSlJhOGZKM2c4OTRPOXgtc2w4MVZ6UC04NWJCSmRpMk5kT0ZyR2E5UTdzMjJOSVFQZFFPaDZ3?oc=5"
+        },
+        {
+          "name": "Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOHg4NjJTZ0o1X29Rd3F3SVhtd3NVQnFsajB5UEplY04zRl9ld2VCSmVOZXdjcExpS0xzNXZEcUZmNVZYUnpyeVgweFF3Ri1XREFIMWxPX2lHX0xOQ2MyR0xfanBzanpySWgxYXVTQnl6ZDJWamg3d3VZZnkzTFdPQ3ZUcEptUm5ZMXdTQmJKVFBRTkZ6MENydDJYa3lnZjJiV3c5dDVJbEUtUWtMY2NiMzRlMjZXRUZTdTVLTGdWOEZLUVdQTWxRWFAzQ3Bhdm5jYWpWOWNhNk1jMXJablN1WlRaNkRwMG5O0gHuAUFVX3lxTE9EUDhVWWhoYzk4cVYtV3NkdTVuTll1T2NfRFdnOGpQYW10czJhanktanpqRlFNalh5OHF3UzdaOHpad0wxZl93eXVxTU5Eb19TZ29meE5HcUdiSlk1Vm9vUDdTaHJHM3V2SUJtN3RKbHlLNnVLLWg3SmE1TjEtN2sxRzlNWE5Rd3VyWmw1OWpPYl9PaG1rZUR5WEdxU2I3cEE5ZzBsR2NBSGhPRThneFJZd0J0QUppbGFIYTdBaExuam1CWmtMaHhsWDkzNEJ0TEtGQVYzbkF4cXBWV0FsVHFlNEp5eVgzUG1HRjF1Q2c?oc=5"
+        }
+      ],
+      "angle": "quan-diem"
     }
   }
 }
