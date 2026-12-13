@@ -804,6 +804,74 @@
           "tiktok": null
         }
       }
+    },
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "style": "white-centered",
+      "topic_key": "ex-openai-and-anthropic-safety-insiders-turn-to-la",
+      "text_fb": "Tháng 2, Claude dẫn dắt khoảng 1% công việc nghiên cứu và phát triển ở Anthropic. Đến tháng 8, con số đó là khoảng 26%. Người nói ra điều này là Gavin Weinberg, người vừa rời Anthropic.\n\nSố đông nghĩ các lab AI sẽ tự lo được chuyện an toàn. Anthropic tự gọi mình là công ty an toàn AI. OpenAI nói họ từng hai lần dừng huấn luyện mô hình tiên phong và hoãn GPT-6.1 Astra vì chưa đạt chuẩn. Nghe thì yên tâm.\n\nNhưng Weinberg và Jasmine Wang, cựu nhân viên an toàn của OpenAI, đã rời lab sang Encode, một tổ chức phi lợi nhuận vận động chính sách. Họ tin các công ty này không thể tự giám sát mình. Theo METR, AI có thể đã chịu trách nhiệm cho khoảng 80% mức tăng tốc gần đây của các mô hình Anthropic. METR nhấn mạnh con số này rất bất định, nên bạn đừng đọc nó như một sự thật chắc chắn.\n\nMình thấy điểm mấu chốt không nằm ở chuyện ai tốt ai xấu. Đây là bài toán hành động tập thể. Khi đối thủ không dừng, bạn dừng là thua. Lời hứa của một công ty không giải được bài toán đó. Luật ép được tất cả cùng dừng một lúc.\n\nNên Encode đồng bảo trợ dự luật SB 27 ở California. Bang có thể giới hạn sức mạnh tính toán dành cho nghiên cứu AI tiên phong. Nhà phát triển phải chờ một khoảng thời gian sau khi đổi trọng số mô hình mới được dùng nó để phát triển tiếp. Thời gian chờ vẫn đang bàn.\n\nNếu bạn xây sản phẩm trên các mô hình này, đừng mặc định nhịp ra mô hình mới sẽ đều đặn mãi. Hãy thiết kế để đổi được mô hình khi cần.\n\nAn toàn là rào cản hay là mục tiêu cuối cùng? Bạn đứng về bên nào: để lab tự quyết, hay để luật ép?\n\nNguồn: TechCrunch AI",
+      "text_ig": "Tháng 2: Claude làm khoảng 1% R&D ở Anthropic. Tháng 8: khoảng 26%. Hai cựu nhân viên an toàn của OpenAI và Anthropic đã chuyển sang vận động luật. Lab tự kiềm chế được không, hay cần luật ép? Bạn nghĩ sao?",
+      "hashtags": [
+        "#AI",
+        "#AnSanToanAI",
+        "#Anthropic",
+        "#OpenAI",
+        "#Claude",
+        "#ChinhSachAI",
+        "#TuCaiTienDeQuy",
+        "#AHitOfficial",
+        "#TinCongNghe",
+        "#TuongLaiAI"
+      ],
+      "images": [
+        "assets/posts/2026-12-13/morning/01.jpg",
+        "assets/posts/2026-12-13/morning/02.jpg",
+        "assets/posts/2026-12-13/morning/03.jpg",
+        "assets/posts/2026-12-13/morning/04.jpg",
+        "assets/posts/2026-12-13/morning/05.jpg",
+        "assets/posts/2026-12-13/morning/06.jpg",
+        "assets/posts/2026-12-13/morning/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/morning/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjBxcUk5MnVENTBOSkFxSTJUb1llXzhzbWtUVExKNkduRVhLUmNaN2F3WVZxQXpyeWZUT2RaZVdoWE4wMnJ0SmF4SDYtaDQyRThVeTB4YUxxVldULW9fV25QSlo3MEY3c18zSVlvU0VnTDdzdEFFSGdvcDNzZThDZ3J5T3h4ekMyR00tTkdhclotWWVUcTRzQ05Ua2F2YnVFTEJfWTNoNWNYVG9waDFFOVZFTk5vOTJGOVpHLUw0dlFBb20yWFh1c2lSckdhbXRwV0E?oc=5"
+        },
+        {
+          "name": "GenK.vn",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeUItb3AtS0ZTa0RDOGFvNk9tRDRGM0JGczhnejdKenBqMHBYRE9PZW1tdjlqUXNteTNoS0hLRjJmd1ViM3hKeV95d1A1ajJjV191dk1tdE53d0tWYWNjajFrNWxUaDFqaGpFeC1pcncxX25ubU9aYnhac1E2OWdKYnNqOG02cUFoVU8yelo0ZWJXWEl0dXNQZEdPZU9VVjV2SEJB?oc=5"
+        },
+        {
+          "name": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHJucjBkWjZaU1JpSDN3dWNMR09XWnZiRUt1TUJWRkJVRTB4MWJpVEpYaG5BbmZzZ0RLSE5yb19LZVRxNVdUd2x2WE5OVF91UXJ2YkVoSVZUNXhYNWgzVmxKUVZ6TFJfY1YyU08wMlhxZDhzM2U5NXU1RjFIVUVITU92WVlRLUFCVEFvVXpVMEZCeGcwZlE?oc=5"
+        },
+        {
+          "name": "Security Affairs",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGdWbXFoNjJNQ2pnak1EOXFpaFNwdDliMFJRcUxTUmIxaUlhNlhiZlBSQjZEZlFKa2JNZ1JDbFR0WTBQeEZfSGdQU0xFMXJQejEzcHJ2T3lZbUJKbjAwdHJCd3dkZGNYU09ac3RRUW9BLUIwbzJsWGVpMEVncUtOSFkwV0l3SFV2c0FOc2hBYlhVdDR3YkM4TW50QUlxcVRLalY3QmlkN1hNNWU1Q3lQRTRYUXJfR0c1SHhObXN5NNIBxAFBVV95cUxQVmdONnRTdTU4T081dllDenhIRDkybXVlTTVXNWhTYVlPRGd5UWlKSUZxRUs4aWt4NnIyd3I2UGtuWXZxVmZ2akxuLUIyaFpMY1duUkxSakl6dXh3TlRlSGpFYU1LaFJQaVFESk1LVlVBeEJEMWtqVDJLaUpwV2xXclhlS3FQQWFjdGhsUlNuSGF6M3k5UjZiQk5TOGNUMEU1bjNFVDR4aUZsQ202Y01yNUE5MmM5NDBiQk52UFBLTi1kb1Bq?oc=5"
+        }
+      ],
+      "angle": "quan-diem"
     }
   }
 }
