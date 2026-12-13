@@ -2,7 +2,7 @@
   "date": "2026-12-12",
   "posts": {
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Giá token rớt hàng trăm lần — điều đó mở ra cái gì",
       "style": "navy-ticket",
@@ -842,7 +842,7 @@
       }
     },
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "10 years: From a landmark paper to one million AI eye screenings",
       "style": "warm-ticket",
