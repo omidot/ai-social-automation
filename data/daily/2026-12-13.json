@@ -1,0 +1,809 @@
+{
+  "date": "2026-12-13",
+  "posts": {
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "style": "mono-ticket",
+      "topic_key": "openai-reportedly-sees-major-revenue-slowdown",
+      "text_fb": "OpenAI trượt 42% mục tiêu doanh thu ở mảng doanh nghiệp trong tháng 11. Đây là theo báo cáo của Wall Street Journal, OpenAI chưa xác nhận từng con số. Nhưng mình vẫn thấy đáng đọc kỹ.\n\nNhìn vào chi tiết. Doanh thu từ khách hàng doanh nghiệp chỉ tăng 1% so với tháng trước. Mảng người dùng cá nhân tăng 6%. Chi tiêu của một số khách lớn như GitHub, Jane Street, OpenRouter cũng giảm mạnh. Doanh thu quy năm quanh mức 50 tỷ đô cuối tháng 11, nghĩa là mấy tháng gần đây gần như đứng yên.\n\nLý do được nhắc tới: đợt giảm giá hồi đầu năm, và GPT 6.2 ra mắt không được như kỳ vọng. Chính Sam Altman thừa nhận: \"Clearly, there was stuff people didn't like about 6.2.\" Giờ OpenAI đặt cược vào 6.3 Astra.\n\nBài học của mình: dẫn đầu về công nghệ không có nghĩa là doanh thu cứ thế tăng. Khi khách hàng trả tiền nhiều nhất bắt đầu siết chi tiêu, họ đang nói thật nhất về giá trị mà họ nhận được.\n\nVới bạn, chuyện này không phải drama của một công ty. Nếu bạn đang xây sản phẩm hay quy trình trên một mô hình duy nhất, bạn đang đặt cả công việc vào quyết định giá, chất lượng và lộ trình của đúng một hãng. Hãng đó đang chịu áp lực tăng trưởng thật.\n\nViệc nên làm ngay: tách lớp gọi mô hình khỏi phần còn lại, đo chi phí trên mỗi tác vụ hoàn thành thay vì trên mỗi token, và luôn có sẵn một phương án thay thế đã được test.\n\nMình tin người thắng giai đoạn tới không phải người dùng mô hình mạnh nhất. Mà là người không bị khóa chặt vào bất kỳ ai.\n\nBạn đang phụ thuộc vào bao nhiêu nhà cung cấp AI trong công việc của mình?\n\nNguồn: TechCrunch AI",
+      "text_ig": "OpenAI trượt 42% mục tiêu doanh thu doanh nghiệp tháng 11, theo WSJ. Khách lớn đang siết chi tiêu. Bài học: đừng phụ thuộc một mô hình duy nhất. Bạn đang dùng bao nhiêu nhà cung cấp AI?",
+      "hashtags": [
+        "#OpenAI",
+        "#ChatGPT",
+        "#AI",
+        "#TriTueNhanTao",
+        "#GPT",
+        "#SamAltman",
+        "#DoanhThu",
+        "#CongNghe",
+        "#AHitOfficial",
+        "#KinhDoanhAI"
+      ],
+      "images": [
+        "assets/posts/2026-12-13/evening/01.jpg",
+        "assets/posts/2026-12-13/evening/02.jpg",
+        "assets/posts/2026-12-13/evening/03.jpg",
+        "assets/posts/2026-12-13/evening/04.jpg",
+        "assets/posts/2026-12-13/evening/05.jpg",
+        "assets/posts/2026-12-13/evening/06.jpg",
+        "assets/posts/2026-12-13/evening/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/evening/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-13/evening/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        },
+        {
+          "name": "hn",
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+        },
+        {
+          "name": "GenK.vn",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWEpCdVZqTTJKOS1famF3b3Z3ZWZwSGZXUE55eTNMenhEQXpZdGx0ekk3cFRjbHJ4UGU4ZXI3Y2IzaEFhZ2JpMG82Z001MWpqeEZfd1htY1N2dWc2Umw2cVUxaUdhcVMxd2k0dUFBTW5ITG1NdDJhTHEtQ1JQRmJiZDRxQUVfSzhJb3Mxc3ZBSU5tTUFJUTFqdDV4aWVkNTBTWVVaTE02SVh6WFVPWnBYdGVRbHJfMlNkbU00eFpLVzkyMFFyRldGZjFpeEhRMFYxVTJkY2doMA?oc=5"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        },
+        {
+          "name": "TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHJVRzQzVFNONm1CTEt0bEhYb2ZyY2NPZm9uSXlIQ0hqcXRVSmhrZDJ2b1F6ajZFbUQtQTNqSTlBWjVjLWJtOHVrdVRhNHF3djYwWVdWcnZqYWc0N2h0NmFmdmY0ZXpjTUljdkgzSFYzM19hcXM0OTBLN25SNTJ5MFBKZ09KNnJ5?oc=5"
+        },
+        {
+          "name": "Báo Pháp Luật Việt Nam",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObjZZY2N6d3NPTFNNMGg2ZHF3bWJBUDEwRF9qSENXOTMyRWNIa0ZfeV9oUW5rUktNaldZQXZta0FNU2RTZ0pDWWlaRlpNNl9KeWhOczhuOGxKMU1rRDRTTGMxSldHbHdEOHNWRVNPSEZpc0VoZVhqWGlINHo3S0djR0tDQXBvSjV2OVVDTERXV09kQi1fS1FaNEJCU1hya0xTTlZ1WFBMYndmelhkWGlaTXdENU5Xc3pRQXZWVExtSDRqNUw2bUtGUVkya0YtOEJxS2dOT091Z0tNZw?oc=5"
+        }
+      ],
+      "angle": "tin-nong",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "extra_sources": [
+          {
+            "name": "hn",
+            "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+          },
+          {
+            "name": "GenK.vn",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWEpCdVZqTTJKOS1famF3b3Z3ZWZwSGZXUE55eTNMenhEQXpZdGx0ekk3cFRjbHJ4UGU4ZXI3Y2IzaEFhZ2JpMG82Z001MWpqeEZfd1htY1N2dWc2Umw2cVUxaUdhcVMxd2k0dUFBTW5ITG1NdDJhTHEtQ1JQRmJiZDRxQUVfSzhJb3Mxc3ZBSU5tTUFJUTFqdDV4aWVkNTBTWVVaTE02SVh6WFVPWnBYdGVRbHJfMlNkbU00eFpLVzkyMFFyRldGZjFpeEhRMFYxVTJkY2doMA?oc=5"
+          },
+          {
+            "name": "The Verge AI",
+            "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+          },
+          {
+            "name": "TIKR.com",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHJVRzQzVFNONm1CTEt0bEhYb2ZyY2NPZm9uSXlIQ0hqcXRVSmhrZDJ2b1F6ajZFbUQtQTNqSTlBWjVjLWJtOHVrdVRhNHF3djYwWVdWcnZqYWc0N2h0NmFmdmY0ZXpjTUljdkgzSFYzM19hcXM0OTBLN25SNTJ5MFBKZ09KNnJ5?oc=5"
+          },
+          {
+            "name": "Báo Pháp Luật Việt Nam",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObjZZY2N6d3NPTFNNMGg2ZHF3bWJBUDEwRF9qSENXOTMyRWNIa0ZfeV9oUW5rUktNaldZQXZta0FNU2RTZ0pDWWlaRlpNNl9KeWhOczhuOGxKMU1rRDRTTGMxSldHbHdEOHNWRVNPSEZpc0VoZVhqWGlINHo3S0djR0tDQXBvSjV2OVVDTERXV09kQi1fS1FaNEJCU1hya0xTTlZ1WFBMYndmelhkWGlaTXdENU5Xc3pRQXZWVExtSDRqNUw2bUtGUVkya0YtOEJxS2dOT091Z0tNZw?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "OpenAI trượt 42% mục tiêu: chuyện gì đang xảy ra?",
+          "description": "Theo Wall Street Journal, OpenAI trượt 42% mục tiêu doanh thu mảng doanh nghiệp trong tháng 11, còn doanh thu doanh nghiệp chỉ tăng 1% so với tháng trước. Sam Altman thừa nhận GPT 6.2 có thứ khách không ưa, và OpenAI giờ cược vào 6.3 Astra. Mình phân tích vì sao bạn không nên phụ thuộc vào một nhà cung cấp AI duy nhất. Theo dõi A Hít Official để cập nhật tin AI mỗi ngày.",
+          "hashtags": [
+            "#OpenAI",
+            "#ChatGPT",
+            "#SamAltman",
+            "#GPT6",
+            "#AI",
+            "#TinAI",
+            "#CongNghe",
+            "#AHitOfficial",
+            "#TinNong",
+            "#TriTueNhanTao"
+          ],
+          "keywords": [
+            "OpenAI",
+            "doanh thu OpenAI",
+            "Sam Altman",
+            "GPT 6.2",
+            "GPT 6.3 Astra",
+            "Wall Street Journal",
+            "ChatGPT",
+            "tin AI"
+          ],
+          "tiktok_caption": "OpenAI trượt 42% mục tiêu doanh thu doanh nghiệp tháng 11. Bạn dựa vào mấy hãng AI? #OpenAI #AI #TinAI #SamAltman"
+        },
+        "spoken_text": "OpenAI trượt 42% mục tiêu doanh thu mảng doanh nghiệp, tháng 11.\nTheo Wall Street Journal. Và lý do nằm ở một câu chính Sam Altman nói ra.\nDoanh nghiệp tăng 1%. Cá nhân tăng 6%. So với tháng trước.\nMột phần trăm. Chỉ vậy thôi. Công ty 50 tỷ đô mỗi năm.\nKhách lớn cũng siết hầu bao. Theo WSJ, chi tiêu giảm mạnh.\nMình nói thẳng: khách trả nhiều nhất đang nói thật nhất về giá trị.\n50 tỷ đô. Doanh thu quy năm cuối tháng 11.\nNghĩa là gần hai tháng tăng trưởng gần như đứng yên. OpenAI chưa xác nhận từng số.\nTin gốc từ WSJ, TechCrunch dẫn lại.\nBạn nghĩ dẫn đầu công nghệ là doanh thu tự tăng? Sai.\nVậy chuyện gì xảy ra? Có hai nghi phạm.\nMột: đợt giảm giá hồi đầu năm.\nHai: GPT 6.2. Ra mắt nhạt nhòa.\nSam Altman thừa nhận: “Clearly, there was stuff people didn’t like about 6.2.”\nDịch ra: có thứ khách hàng không ưa. Và CEO nói thẳng.\nHiếm CEO nào nói vậy. Mình đánh giá cao điều đó.\nGiờ OpenAI đặt cược vào bản vừa ra mắt.\nBài học cho bạn: mô hình mạnh chưa đảm bảo khách ở lại trả tiền.\nCùng tuần đó, OpenAI công bố một bộ số khác: môi trường.\nMỗi truy vấn ChatGPT, trung vị 0,33 Wh. Bằng 15 giây xem TV.\n0,002 mililít nước. Một giọt cỡ hạt mè.\nNghe chẳng đáng kể. Đúng không?\nTrung bình thì 2,9 Wh. Hơn hai phút xem TV.\nChính OpenAI cảnh báo: “Nó đo truy vấn, không đo cộng đồng.”\nCon số trên chưa tính huấn luyện mô hình.\nPretraining một mô hình đầu bảng tính ra 2,43 Wh mỗi truy vấn.\nOpenAI khuyên đừng cộng vào. Vì con số này giảm khi mô hình trả lời nhiều hơn.\nChưa kể sản xuất chip và xây trung tâm dữ liệu. Cũng không được tính.\nMột cơ sở cỡ lớn có thể ngốn điện bằng vài thành phố.\nHàng trăm nghìn GPU trong một cơ sở. Giọt nước hạt mè? Đừng tin vội.\nNhớ con số 42% ở đầu chứ? Đó là lúc khách nói “không”.\nNếu bạn xây sản phẩm trên đúng một mô hình, bạn gánh rủi ro của một hãng.\nViệc nên làm: tách lớp gọi mô hình. Đo chi phí mỗi tác vụ, không phải mỗi token.\nLuôn có sẵn một phương án thay thế đã test.\nNgười thắng giai đoạn tới không dùng mô hình mạnh nhất. Họ không bị khóa vào ai.\nBạn chọn một hãng cho tiện hay nhiều hãng cho an toàn?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "OpenAI trượt 42%",
+                "mục tiêu doanh thu",
+                "mảng doanh nghiệp, tháng 11."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": 42,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Theo Wall Street Journal.",
+                "Và lý do nằm ở một câu",
+                "chính Sam Altman nói ra."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Doanh nghiệp tăng 1%.",
+                "Cá nhân tăng 6%.",
+                "So với tháng trước."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Doanh nghiệp",
+                    "value": 1
+                  },
+                  {
+                    "label": "Cá nhân",
+                    "value": 6
+                  }
+                ],
+                "unit": "%",
+                "title": "Tăng trưởng doanh thu so với tháng trước"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một phần trăm.",
+                "Chỉ vậy thôi.",
+                "Công ty 50 tỷ đô mỗi năm."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": 50,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khách lớn cũng siết hầu bao.",
+                "Theo WSJ, chi tiêu giảm mạnh."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "GitHub"
+                  },
+                  {
+                    "label": "Jane Street"
+                  },
+                  {
+                    "label": "OpenRouter"
+                  }
+                ],
+                "unit": "",
+                "title": "Khách hàng lớn bị nhắc tên"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình nói thẳng:",
+                "khách trả nhiều nhất đang",
+                "nói thật nhất về giá trị."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "50 tỷ đô.",
+                "Doanh thu quy năm",
+                "cuối tháng 11."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": 50,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghĩa là gần hai tháng",
+                "tăng trưởng gần như đứng yên.",
+                "OpenAI chưa xác nhận từng số."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tin gốc từ WSJ,",
+                "TechCrunch dẫn lại."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "TechCrunch OpenAI reportedly sees major revenue slowdown"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn nghĩ dẫn đầu công nghệ",
+                "là doanh thu tự tăng?",
+                "Sai."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vậy chuyện gì xảy ra?",
+                "Có hai nghi phạm."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một: đợt giảm giá",
+                "hồi đầu năm."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hai: GPT 6.2.",
+                "Ra mắt nhạt nhòa."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "OpenAI GPT 6.2"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Sam Altman thừa nhận:",
+                "“Clearly, there was stuff",
+                "people didn’t like about 6.2.”"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": 62,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Dịch ra: có thứ khách hàng",
+                "không ưa. Và CEO nói thẳng."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hiếm CEO nào nói vậy.",
+                "Mình đánh giá cao điều đó."
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ OpenAI đặt cược",
+                "vào bản vừa ra mắt."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "GPT 6.2"
+                  },
+                  {
+                    "label": "GPT 6.3 Astra"
+                  }
+                ],
+                "unit": "",
+                "title": "Từ bản gây thất vọng sang bản cược mới"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bài học cho bạn:",
+                "mô hình mạnh chưa đảm bảo",
+                "khách ở lại trả tiền."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cùng tuần đó, OpenAI công bố",
+                "một bộ số khác: môi trường."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mỗi truy vấn ChatGPT,",
+                "trung vị 0,33 Wh.",
+                "Bằng 15 giây xem TV."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Trung vị",
+                    "value": 0.33
+                  },
+                  {
+                    "label": "Trung bình",
+                    "value": 2.9
+                  }
+                ],
+                "unit": "Wh",
+                "title": "Điện mỗi truy vấn ChatGPT"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "0,002 mililít nước.",
+                "Một giọt cỡ hạt mè."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": 0.002,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghe chẳng đáng kể.",
+                "Đúng không?"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trung bình thì 2,9 Wh.",
+                "Hơn hai phút xem TV."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": 29,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chính OpenAI cảnh báo:",
+                "“Nó đo truy vấn,",
+                "không đo cộng đồng.”"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Con số trên chưa tính",
+                "huấn luyện mô hình."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Chưa tính huấn luyện",
+                    "value": 0.33
+                  },
+                  {
+                    "label": "Gồm pretraining",
+                    "value": 2.43
+                  }
+                ],
+                "unit": "Wh",
+                "title": "Điện mỗi truy vấn theo cách tính"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Pretraining một mô hình đầu bảng",
+                "tính ra 2,43 Wh mỗi truy vấn."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": 243,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "OpenAI khuyên đừng cộng vào.",
+                "Vì con số này giảm",
+                "khi mô hình trả lời nhiều hơn."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chưa kể sản xuất chip",
+                "và xây trung tâm dữ liệu.",
+                "Cũng không được tính."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một cơ sở cỡ lớn",
+                "có thể ngốn điện",
+                "bằng vài thành phố."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "OpenAI water and power ChatGPT query report The Verge"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hàng trăm nghìn GPU",
+                "trong một cơ sở.",
+                "Giọt nước hạt mè? Đừng tin vội."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhớ con số 42% ở đầu chứ?",
+                "Đó là lúc khách nói “không”."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": 42,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn xây sản phẩm",
+                "trên đúng một mô hình,",
+                "bạn gánh rủi ro của một hãng."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Việc nên làm: tách lớp gọi mô hình.",
+                "Đo chi phí mỗi tác vụ,",
+                "không phải mỗi token."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Luôn có sẵn",
+                "một phương án thay thế",
+                "đã test."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "OpenRouter AI models"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người thắng giai đoạn tới",
+                "không dùng mô hình mạnh nhất.",
+                "Họ không bị khóa vào ai."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn chọn một hãng cho tiện",
+                "hay nhiều hãng cho an toàn?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú trượt 42%",
+              "card_start": 0
+            },
+            {
+              "label": "Khách lớn siết hầu bao",
+              "card_start": 4
+            },
+            {
+              "label": "Hai nghi phạm",
+              "card_start": 9
+            },
+            {
+              "label": "Bộ số môi trường",
+              "card_start": 18
+            },
+            {
+              "label": "Phần chưa ai đo",
+              "card_start": 24
+            },
+            {
+              "label": "Bạn cần làm gì",
+              "card_start": 30
+            }
+          ]
+        },
+        "script_path": "output/2026-12-13/2026-12-13-evening-openai-reportedly-sees-major-revenue-slo/video/script.json",
+        "script_msg_id": 1716,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
