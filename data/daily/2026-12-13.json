@@ -2,7 +2,7 @@
   "date": "2026-12-13",
   "posts": {
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "OpenAI reportedly sees major revenue slowdown",
       "style": "mono-ticket",
@@ -806,7 +806,7 @@
       }
     },
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
       "style": "white-centered",
