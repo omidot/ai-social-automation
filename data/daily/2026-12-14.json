@@ -644,6 +644,795 @@
           "tiktok": null
         }
       }
+    },
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Tự động hoá sai việc còn tệ hơn làm tay — hãy chọn việc trước khi chọn công cụ",
+      "style": "warm-centered",
+      "topic_key": "tu-ong-hoa-sai-viec-con-te-hon-lam-tay-hay-chon-vi",
+      "text_fb": "Một đội làm nội dung dựng xong quy trình AI chạy hết từ ý tưởng đến đăng bài. Nhanh gấp mấy lần trước. Rồi họ nhìn lại: không ai đọc những bài đó.\n\nĐây là cái bẫy mình thấy lặp đi lặp lại. Bạn nghe một công cụ mới, bạn hào hứng, bạn tự động hoá. Nhưng bạn chưa bao giờ hỏi: việc này có đáng làm không?\n\nTự động hoá không sửa một việc sai. Nó khuếch đại việc sai. Làm tay, bạn sai chậm, bạn còn kịp nhận ra. Chạy bằng AI, bạn sai nhanh, sai nhiều, và sai đều đặn mỗi ngày mà không ai để ý.\n\nMình tin một điều: công cụ là câu trả lời cuối cùng, không phải câu hỏi đầu tiên. Người thắng không hỏi \"AI làm được gì cho mình?\". Họ hỏi \"việc nào thực sự tạo ra kết quả?\". Rồi mới chọn công cụ. Người thua làm ngược lại: có công cụ trước, đi tìm việc để nhét vào sau.\n\nTrước kia, làm sai tốn thời gian của bạn. Giờ, làm sai gần như miễn phí, nên bạn dễ làm sai thật nhiều.\n\nCách mình dùng rất đơn giản. Trước khi tự động hoá bất kỳ thứ gì, hãy tự làm tay vài lần. Hỏi xem việc này có đem lại khách, doanh thu hay thời gian thật không. Nếu câu trả lời là không, đừng tự động hoá. Hãy bỏ nó đi.\n\nViệc không đáng làm thì làm nhanh hơn cũng chẳng đáng.\n\nBạn đang tự động hoá việc nào mà chưa từng kiểm tra xem nó có đáng không?",
+      "text_ig": "Tự động hoá một việc sai không làm bạn nhanh hơn. Nó chỉ giúp bạn sai nhanh và sai nhiều hơn. Chọn việc trước, chọn công cụ sau. Việc nào bạn đang tự động hoá mà chưa hỏi nó có đáng không?",
+      "hashtags": [
+        "#AI",
+        "#TuDongHoa",
+        "#AHitOfficial",
+        "#QuanDiem",
+        "#NangSuat",
+        "#KinhDoanh",
+        "#LamViecVoiAI",
+        "#ChienLuoc",
+        "#Automation",
+        "#TuDuy"
+      ],
+      "images": [
+        "assets/posts/2026-12-14/morning/01.jpg",
+        "assets/posts/2026-12-14/morning/02.jpg",
+        "assets/posts/2026-12-14/morning/03.jpg",
+        "assets/posts/2026-12-14/morning/04.jpg",
+        "assets/posts/2026-12-14/morning/05.jpg",
+        "assets/posts/2026-12-14/morning/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-14/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-14/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-14/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-14/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-14/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-14/morning/06.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": null,
+        "extra_sources": null,
+        "meta": {
+          "title": "Đội AI nhanh gấp mấy lần, nhưng không ai đọc",
+          "description": "Một đội làm nội dung dựng xong quy trình AI từ ý tưởng đến đăng bài, nhanh hơn hẳn, rồi nhận ra không ai đọc những bài đó. Tự động hoá không sửa việc sai, nó khuếch đại việc sai. Video này nói về cách chọn việc trước khi chọn công cụ, và một phép thử đơn giản để biết việc nào đáng tự động hoá. Theo dõi A Hít Official để xem thêm góc nhìn về AI.",
+          "hashtags": [
+            "#AI",
+            "#TuDongHoa",
+            "#AHitOfficial",
+            "#NoiDung",
+            "#QuyTrinhAI",
+            "#KinhDoanh",
+            "#NangSuat",
+            "#QuanDiem",
+            "#CongCuAI",
+            "#ChienLuoc"
+          ],
+          "keywords": [
+            "tự động hoá AI",
+            "quy trình AI",
+            "chọn việc trước công cụ",
+            "AI cho nội dung",
+            "năng suất làm việc",
+            "A Hít Official",
+            "sai lầm khi dùng AI"
+          ],
+          "tiktok_caption": "Đội AI nhanh gấp mấy lần nhưng không ai đọc. Chọn việc trước, công cụ sau. #AI #TuDongHoa #NangSuat #QuanDiem"
+        },
+        "spoken_text": "Một đội làm nội dung dựng xong quy trình AI từ ý tưởng đến đăng bài. Nhanh gấp mấy lần trước.\nRồi họ nhìn lại. Không ai đọc những bài đó.\nThứ đáng sợ nhất nằm ở câu hỏi họ bỏ qua. Mình nói ở cuối video.\nĐội đó không lười. Không dở công nghệ. Họ chỉ làm sai thứ tự.\nBạn nghe một công cụ mới. Bạn hào hứng. Bạn tự động hoá.\nNhưng bạn chưa từng hỏi: việc này có đáng làm không?\nMình thấy cái bẫy này lặp đi lặp lại. Rất nhiều người sa vào.\nCông cụ mới nhìn rất đẹp. Demo nhìn rất mượt. Nhưng mượt chưa là kết quả.\nNhanh là thước đo của công cụ. Kết quả là thước đo của công việc.\nTự động hoá không sửa một việc sai. Nó khuếch đại việc sai.\nLàm tay, bạn sai chậm. Bạn còn kịp nhận ra.\nChạy bằng AI, bạn sai nhanh, sai nhiều, sai đều mỗi ngày.\nKhông ai chê. Không ai báo lỗi. Mọi thứ cứ chạy êm.\nHãy tưởng tượng bạn đăng bài mỗi ngày, đúng giờ, không sót. Nhìn rất chuyên nghiệp.\nĐăng đúng giờ không đồng nghĩa có người đọc.\nBạn đo số bài đã đăng. Nhưng khách không mua vì số bài của bạn.\nTrước kia, làm sai tốn thời gian của bạn.\nGiờ làm sai gần như miễn phí. Nên bạn dễ làm sai thật nhiều.\nChi phí thấp không có nghĩa là vô hại. Nó chỉ giấu cái giá đi.\nNgười thắng hỏi: việc nào thực sự tạo ra kết quả?\nNgười thua hỏi: AI làm được gì cho mình?\nCó công cụ trước, rồi đi tìm việc để nhét vào sau.\nNghe quen không? Bạn mua công cụ trước, rồi mới nghĩ xem dùng vào đâu.\nMình tin một điều: công cụ là câu trả lời cuối cùng, không phải câu hỏi đầu tiên.\nCách mình dùng rất đơn giản. Trước khi tự động hoá, hãy tự làm tay vài lần.\nRồi hỏi: việc này có đem lại gì thật không?\nNếu câu trả lời là không, đừng tự động hoá. Hãy bỏ nó đi.\nBỏ một việc vô ích còn hơn tối ưu nó gấp nhiều lần.\nViệc đáng làm thì khác. Làm tay thấy có kết quả, lúc đó hãy tự động hoá.\nViệc không đáng làm thì làm nhanh hơn cũng chẳng đáng.\nNếu bạn làm nội dung, hãy hỏi trước khi dựng quy trình: có ai đọc không?\nNếu bạn làm sản phẩm AI hay chạy doanh nghiệp nhỏ, tốc độ không cứu việc vô ích.\nBạn không cần thêm công cụ. Bạn cần chọn đúng việc trước khi chọn công cụ.\nNhớ đội ở đầu video chứ? Nhanh gấp mấy lần. Mà không ai đọc.\nTua lại xem. Họ thiếu công cụ hay thiếu câu hỏi?\nBạn đang tự động hoá việc nào mà chưa kiểm tra có đáng không? Giữ hay bỏ? Nói mình nghe.",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Một đội làm nội dung",
+                "dựng xong quy trình AI",
+                "từ ý tưởng đến đăng bài.",
+                "Nhanh gấp mấy lần trước."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Rồi họ nhìn lại.",
+                "Không ai đọc",
+                "những bài đó."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thứ đáng sợ nhất",
+                "nằm ở câu hỏi họ bỏ qua.",
+                "Mình nói ở cuối video."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đội đó không lười.",
+                "Không dở công nghệ.",
+                "Họ chỉ làm sai thứ tự."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn nghe một công cụ mới.",
+                "Bạn hào hứng.",
+                "Bạn tự động hoá."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Công cụ mới"
+                  },
+                  {
+                    "label": "Hào hứng"
+                  },
+                  {
+                    "label": "Tự động hoá"
+                  }
+                ],
+                "unit": "",
+                "title": "Con đường quen thuộc"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng bạn chưa từng hỏi:",
+                "việc này có đáng làm không?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình thấy cái bẫy này",
+                "lặp đi lặp lại.",
+                "Rất nhiều người sa vào."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Công cụ mới nhìn rất đẹp.",
+                "Demo nhìn rất mượt.",
+                "Nhưng mượt chưa là kết quả."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhanh là thước đo của công cụ.",
+                "Kết quả là thước đo",
+                "của công việc."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tự động hoá",
+                "không sửa một việc sai.",
+                "Nó khuếch đại việc sai."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Làm tay, bạn sai chậm.",
+                "Bạn còn kịp nhận ra."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Làm tay: sai chậm"
+                  },
+                  {
+                    "label": "AI: sai nhanh"
+                  }
+                ],
+                "unit": "",
+                "title": "Cùng một lỗi, hai tốc độ"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chạy bằng AI,",
+                "bạn sai nhanh, sai nhiều,",
+                "sai đều mỗi ngày."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không ai chê.",
+                "Không ai báo lỗi.",
+                "Mọi thứ cứ chạy êm."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy tưởng tượng bạn đăng bài",
+                "mỗi ngày, đúng giờ, không sót.",
+                "Nhìn rất chuyên nghiệp."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đăng đúng giờ",
+                "không đồng nghĩa",
+                "có người đọc."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Đúng giờ"
+                  },
+                  {
+                    "label": "Đều đặn"
+                  },
+                  {
+                    "label": "Không ai đọc"
+                  }
+                ],
+                "unit": "",
+                "title": "Trông thì ổn"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đo số bài đã đăng.",
+                "Nhưng khách không mua",
+                "vì số bài của bạn."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trước kia, làm sai",
+                "tốn thời gian của bạn."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ làm sai gần như miễn phí.",
+                "Nên bạn dễ làm sai",
+                "thật nhiều."
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chi phí thấp",
+                "không có nghĩa là vô hại.",
+                "Nó chỉ giấu cái giá đi."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người thắng hỏi:",
+                "việc nào thực sự",
+                "tạo ra kết quả?"
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Người thắng: chọn việc"
+                  },
+                  {
+                    "label": "Người thua: chọn công cụ"
+                  }
+                ],
+                "unit": "",
+                "title": "Hai cách chọn"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người thua hỏi:",
+                "AI làm được gì cho mình?"
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Có công cụ trước,",
+                "rồi đi tìm việc",
+                "để nhét vào sau."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghe quen không?",
+                "Bạn mua công cụ trước,",
+                "rồi mới nghĩ xem dùng vào đâu."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình tin một điều:",
+                "công cụ là câu trả lời cuối cùng,",
+                "không phải câu hỏi đầu tiên."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Chọn việc"
+                  },
+                  {
+                    "label": "Làm tay"
+                  },
+                  {
+                    "label": "Chọn công cụ"
+                  }
+                ],
+                "unit": "",
+                "title": "Thứ tự đúng"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cách mình dùng rất đơn giản.",
+                "Trước khi tự động hoá,",
+                "hãy tự làm tay vài lần."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Rồi hỏi: việc này",
+                "có đem lại gì thật không?"
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Khách"
+                  },
+                  {
+                    "label": "Doanh thu"
+                  },
+                  {
+                    "label": "Thời gian"
+                  }
+                ],
+                "unit": "",
+                "title": "Ba thứ cần đo"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu câu trả lời là không,",
+                "đừng tự động hoá.",
+                "Hãy bỏ nó đi."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bỏ một việc vô ích",
+                "còn hơn tối ưu nó",
+                "gấp nhiều lần."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Việc đáng làm thì khác.",
+                "Làm tay thấy có kết quả,",
+                "lúc đó hãy tự động hoá."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Việc không đáng làm",
+                "thì làm nhanh hơn",
+                "cũng chẳng đáng."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn làm nội dung,",
+                "hãy hỏi trước khi dựng quy trình:",
+                "có ai đọc không?"
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Người làm nội dung"
+                  },
+                  {
+                    "label": "Người làm sản phẩm AI"
+                  },
+                  {
+                    "label": "Chủ doanh nghiệp nhỏ"
+                  }
+                ],
+                "unit": "",
+                "title": "Ai cần nghe điều này"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn làm sản phẩm AI",
+                "hay chạy doanh nghiệp nhỏ,",
+                "tốc độ không cứu việc vô ích."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn không cần thêm công cụ.",
+                "Bạn cần chọn đúng việc",
+                "trước khi chọn công cụ."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhớ đội ở đầu video chứ?",
+                "Nhanh gấp mấy lần.",
+                "Mà không ai đọc."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tua lại xem.",
+                "Họ thiếu công cụ",
+                "hay thiếu câu hỏi?"
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đang tự động hoá việc nào",
+                "mà chưa kiểm tra có đáng không?",
+                "Giữ hay bỏ? Nói mình nghe."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú sốc",
+              "card_start": 0
+            },
+            {
+              "label": "Cái bẫy",
+              "card_start": 4
+            },
+            {
+              "label": "Khuếch đại",
+              "card_start": 9
+            },
+            {
+              "label": "Người thắng, người thua",
+              "card_start": 19
+            },
+            {
+              "label": "Cách làm",
+              "card_start": 24
+            },
+            {
+              "label": "Ảnh hưởng và chốt",
+              "card_start": 30
+            }
+          ]
+        },
+        "script_path": "output/2026-12-14/2026-12-14-morning-tu-ong-hoa-sai-viec-con-te-hon-lam-tay-h/video/script.json",
+        "script_msg_id": 1743,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
     }
   }
 }
