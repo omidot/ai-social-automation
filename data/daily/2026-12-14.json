@@ -1,0 +1,649 @@
+{
+  "date": "2026-12-14",
+  "posts": {
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Từ 'biết code' sang 'biết mô tả điều mình muốn' — nghề lập trình đang đổi",
+      "style": "navy-centered",
+      "topic_key": "tu-biet-code-sang-biet-mo-ta-ieu-minh-muon-nghe-la",
+      "text_fb": "Một lập trình viên giỏi từng được trả tiền vì gõ đúng cú pháp. Giờ AI gõ cú pháp trong vài giây. Vậy bạn còn bán cái gì?\n\nMình nói thẳng: câu trả lời không phải là \"học thêm một ngôn ngữ nữa\". Thứ đang mất giá là khả năng thuộc lòng và gõ nhanh. Thứ đang lên giá là khả năng nói rõ mình muốn gì, rồi kiểm tra xem máy làm có đúng không.\n\nNghe đơn giản. Thực tế thì rất khó. Hai người cùng đưa một yêu cầu mơ hồ cho AI sẽ nhận hai kết quả khác hẳn nhau. Người mô tả được bối cảnh, giới hạn, trường hợp biên thì nhận code chạy được. Người gõ một dòng chung chung thì nhận một đống thứ trông hợp lý nhưng sai ở chỗ không ai để ý. Cái sai đó mới đắt.\n\nTrước kia, người thắng là người viết nhanh. Bây giờ, người thắng là người hiểu bài toán đủ sâu để biết đâu là đáp án đúng. Người thua vẫn đang tự hào vì nhớ hết cú pháp, trong khi máy nhớ nhiều hơn họ.\n\nMình tin điều này: AI không xoá nghề lập trình. Nó xoá phần dễ nhất của nghề, và để lại phần khó nhất là hiểu vấn đề, thiết kế, và chịu trách nhiệm với kết quả.\n\nNếu bạn đang đi làm, hãy tập đọc code AI viết như đọc bài của một thực tập sinh: nghi ngờ, chạy thử, hỏi lại. Nếu bạn định vào nghề, đừng bỏ nền tảng. Không hiểu nền tảng thì bạn không biết máy sai ở đâu.\n\nBạn đang đầu tư vào kỹ năng nào: gõ nhanh hơn hay nghĩ rõ hơn? Mình muốn nghe bạn phản biện.",
+      "text_ig": "Máy gõ cú pháp trong vài giây. Vậy lập trình viên còn bán gì? Diễn đạt rõ yêu cầu và kiểm soát kết quả. Gõ nhanh đang rẻ đi, nghĩ rõ đang đắt lên. Bạn đang luyện kỹ năng nào? #AI #LapTrinh",
+      "hashtags": [
+        "#AI",
+        "#LapTrinh",
+        "#VibeCoding",
+        "#NgheLapTrinh",
+        "#AIcoding",
+        "#KyNang",
+        "#SuNghiep",
+        "#CongNghe",
+        "#AHitOfficial"
+      ],
+      "images": [
+        "assets/posts/2026-12-14/evening/01.jpg",
+        "assets/posts/2026-12-14/evening/02.jpg",
+        "assets/posts/2026-12-14/evening/03.jpg",
+        "assets/posts/2026-12-14/evening/04.jpg",
+        "assets/posts/2026-12-14/evening/05.jpg",
+        "assets/posts/2026-12-14/evening/06.jpg",
+        "assets/posts/2026-12-14/evening/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-14/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-14/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-14/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-14/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-14/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-14/evening/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-14/evening/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [],
+      "angle": "xu-huong",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": null,
+        "extra_sources": null,
+        "meta": {
+          "title": "AI gõ code trong vài giây: bạn còn bán được gì?",
+          "description": "AI gõ cú pháp trong vài giây, vậy lập trình viên còn giá trị ở đâu? Thứ đang mất giá là thuộc lòng và gõ nhanh. Thứ đang lên giá là nói rõ mình muốn gì, rồi kiểm tra xem máy làm có đúng không. Video này chỉ ra vì sao hai người cùng đưa một yêu cầu cho AI lại nhận hai kết quả khác hẳn nhau, và bạn nên làm gì ngay hôm nay. Theo dõi kênh A Hít Official để cập nhật góc nhìn thẳng về AI mỗi ngày.",
+          "hashtags": [
+            "#AI",
+            "#LapTrinh",
+            "#NgheLapTrinh",
+            "#ViecLamAI",
+            "#AHitOfficial",
+            "#CongNghe",
+            "#PromptEngineering",
+            "#KyNangTuongLai",
+            "#LapTrinhVien",
+            "#XuHuongAI"
+          ],
+          "keywords": [
+            "AI thay thế lập trình viên",
+            "nghề lập trình và AI",
+            "mô tả yêu cầu cho AI",
+            "đọc code AI viết",
+            "kỹ năng lập trình tương lai",
+            "vibe coding",
+            "học lập trình có còn cần không",
+            "A Hít Official"
+          ],
+          "tiktok_caption": "AI gõ code trong vài giây. Vậy bạn còn bán cái gì? Gõ nhanh hay nghĩ rõ, chọn phe đi 👇 #AI #LapTrinh #XuHuongAI #AHitOfficial"
+        },
+        "spoken_text": "AI gõ cú pháp trong vài giây. Từng có thời, đó là thứ người ta trả lương cao cho lập trình viên giỏi.\nVậy bạn còn bán cái gì? Câu trả lời nằm ở cuối video. Và nó không phải thứ bạn đoán.\nCú pháp là gì? Là cách viết đúng từng ký tự của một ngôn ngữ lập trình. Sai một dấu, máy không chạy.\nNgười giỏi thuộc lòng nó. Người giỏi gõ nó rất nhanh. Giờ máy làm cả hai, và không biết mệt.\nHai thứ đang mất giá. Bạn có đang đầu tư vào chúng?\nHai thứ đang lên giá: nói rõ mình muốn gì, rồi kiểm tra máy làm đúng chưa.\nMình nói thẳng. Đáp án không phải học thêm một ngôn ngữ nữa. Đó là cách trốn câu hỏi.\nThêm một ngôn ngữ nữa chỉ là thêm một thứ mà máy gõ thay bạn được. Bạn vẫn đứng đúng chỗ cũ.\nNghe thì đơn giản. Thực tế thì rất khó.\nVì sao khó? Hai người đưa AI cùng một yêu cầu mơ hồ sẽ nhận hai kết quả khác hẳn nhau.\nNgười thứ nhất mô tả rõ ba thứ, và nhận code chạy được.\nTrường hợp biên là gì? Là tình huống hiếm gặp mà code dễ hỏng nhất. Người giỏi nghĩ tới nó trước.\nNgười thứ hai gõ một dòng chung chung. Nhận về một đống thứ trông rất hợp lý.\nNhưng sai. Sai ở chỗ không ai để ý.\nCái sai đó mới đắt. Vì nó nhìn rất đúng. Bạn đã bao giờ tin một thứ chỉ vì nó trông ổn chưa?\nTrước kia, người thắng là người viết nhanh. Tốc độ gõ là lợi thế.\nBây giờ thì ngược lại. Người thắng hiểu bài toán đủ sâu để biết đâu là đáp án đúng.\nCòn người thua? Vẫn tự hào vì nhớ hết cú pháp. Trong khi máy nhớ nhiều hơn họ.\nBạn thuộc phe nào? Phe gõ nhanh, nhớ nhiều, hay phe hiểu sâu?\nMình tin điều này: AI không xoá nghề lập trình. Nó xoá phần dễ nhất của nghề.\nVà để lại phần khó nhất. Phần mà máy không gánh thay bạn được.\nĐây là lời giải cho câu hỏi đầu: bạn bán ba thứ này.\nChịu trách nhiệm với kết quả nghĩa là gì? Là khi code sai, bạn không đổ cho AI.\nNếu bạn đang đi làm, hãy đọc code AI viết như bài của một thực tập sinh.\nBa động tác cho mỗi đoạn code:\nNếu bạn định vào nghề, đừng bỏ nền tảng. Không hiểu nền tảng, bạn không biết máy sai ở đâu.\nAI gõ cú pháp trong vài giây. Nhưng người chịu trách nhiệm với kết quả vẫn là bạn. Tua lại câu đầu mà xem.\nBạn chọn gõ nhanh hơn hay nghĩ rõ hơn? Mình muốn nghe bạn phản biện.",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "AI gõ cú pháp",
+                "trong vài giây.",
+                "Từng có thời, đó là thứ",
+                "người ta trả lương cao",
+                "cho lập trình viên giỏi."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vậy bạn còn bán cái gì?",
+                "Câu trả lời nằm ở cuối video.",
+                "Và nó không phải thứ bạn đoán."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cú pháp là gì?",
+                "Là cách viết đúng từng ký tự",
+                "của một ngôn ngữ lập trình.",
+                "Sai một dấu, máy không chạy."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người giỏi thuộc lòng nó.",
+                "Người giỏi gõ nó rất nhanh.",
+                "Giờ máy làm cả hai,",
+                "và không biết mệt."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hai thứ đang mất giá.",
+                "Bạn có đang đầu tư vào chúng?"
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Thuộc lòng"
+                  },
+                  {
+                    "label": "Gõ nhanh"
+                  }
+                ],
+                "unit": "",
+                "title": "Hai thứ đang mất giá"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hai thứ đang lên giá:",
+                "nói rõ mình muốn gì,",
+                "rồi kiểm tra máy làm đúng chưa."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình nói thẳng.",
+                "Đáp án không phải",
+                "học thêm một ngôn ngữ nữa.",
+                "Đó là cách trốn câu hỏi."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thêm một ngôn ngữ nữa",
+                "chỉ là thêm một thứ",
+                "mà máy gõ thay bạn được.",
+                "Bạn vẫn đứng đúng chỗ cũ."
+              ],
+              "variant": "invert",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghe thì đơn giản.",
+                "Thực tế thì rất khó."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vì sao khó?",
+                "Hai người đưa AI",
+                "cùng một yêu cầu mơ hồ",
+                "sẽ nhận hai kết quả",
+                "khác hẳn nhau."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người thứ nhất mô tả rõ",
+                "ba thứ, và nhận code chạy được."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Bối cảnh"
+                  },
+                  {
+                    "label": "Giới hạn"
+                  },
+                  {
+                    "label": "Trường hợp biên"
+                  }
+                ],
+                "unit": "",
+                "title": "Ba thứ cần nói rõ với AI"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trường hợp biên là gì?",
+                "Là tình huống hiếm gặp",
+                "mà code dễ hỏng nhất.",
+                "Người giỏi nghĩ tới nó trước."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người thứ hai gõ",
+                "một dòng chung chung.",
+                "Nhận về một đống thứ",
+                "trông rất hợp lý."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng sai.",
+                "Sai ở chỗ không ai để ý."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cái sai đó mới đắt.",
+                "Vì nó nhìn rất đúng.",
+                "Bạn đã bao giờ tin một thứ",
+                "chỉ vì nó trông ổn chưa?"
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trước kia, người thắng",
+                "là người viết nhanh.",
+                "Tốc độ gõ là lợi thế."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bây giờ thì ngược lại.",
+                "Người thắng hiểu bài toán",
+                "đủ sâu để biết",
+                "đâu là đáp án đúng."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Trước: viết nhanh"
+                  },
+                  {
+                    "label": "Giờ: hiểu bài toán"
+                  }
+                ],
+                "unit": "",
+                "title": "Người thắng: trước và nay"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn người thua?",
+                "Vẫn tự hào vì nhớ hết cú pháp.",
+                "Trong khi máy nhớ nhiều hơn họ."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn thuộc phe nào?",
+                "Phe gõ nhanh, nhớ nhiều,",
+                "hay phe hiểu sâu?"
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình tin điều này:",
+                "AI không xoá nghề lập trình.",
+                "Nó xoá phần dễ nhất của nghề."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và để lại phần khó nhất.",
+                "Phần mà máy không",
+                "gánh thay bạn được."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đây là lời giải cho câu hỏi đầu:",
+                "bạn bán ba thứ này."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Hiểu vấn đề"
+                  },
+                  {
+                    "label": "Thiết kế"
+                  },
+                  {
+                    "label": "Chịu trách nhiệm"
+                  }
+                ],
+                "unit": "",
+                "title": "Thứ bạn thực sự bán"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chịu trách nhiệm với kết quả",
+                "nghĩa là gì? Là khi code sai,",
+                "bạn không đổ cho AI."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn đang đi làm,",
+                "hãy đọc code AI viết",
+                "như bài của một thực tập sinh."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ba động tác cho mỗi đoạn code:"
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Nghi ngờ"
+                  },
+                  {
+                    "label": "Chạy thử"
+                  },
+                  {
+                    "label": "Hỏi lại"
+                  }
+                ],
+                "unit": "",
+                "title": "Cách đọc code AI viết"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn định vào nghề,",
+                "đừng bỏ nền tảng.",
+                "Không hiểu nền tảng,",
+                "bạn không biết máy sai ở đâu."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "AI gõ cú pháp trong vài giây.",
+                "Nhưng người chịu trách nhiệm",
+                "với kết quả vẫn là bạn.",
+                "Tua lại câu đầu mà xem."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn chọn gõ nhanh hơn",
+                "hay nghĩ rõ hơn?",
+                "Mình muốn nghe bạn phản biện."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú pháp hết thời",
+              "card_start": 0
+            },
+            {
+              "label": "Đừng học thêm ngôn ngữ",
+              "card_start": 6
+            },
+            {
+              "label": "Cùng yêu cầu, hai kết quả",
+              "card_start": 9
+            },
+            {
+              "label": "Người thắng, người thua",
+              "card_start": 15
+            },
+            {
+              "label": "Niềm tin của mình",
+              "card_start": 19
+            },
+            {
+              "label": "Việc làm ngay hôm nay",
+              "card_start": 23
+            }
+          ]
+        },
+        "script_path": "output/2026-12-14/2026-12-14-evening-tu-biet-code-sang-biet-mo-ta-ieu-minh-mu/video/script.json",
+        "script_msg_id": 1735,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
