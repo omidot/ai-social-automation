@@ -2,7 +2,7 @@
   "date": "2026-12-14",
   "posts": {
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Từ 'biết code' sang 'biết mô tả điều mình muốn' — nghề lập trình đang đổi",
       "style": "navy-centered",
@@ -646,7 +646,7 @@
       }
     },
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Tự động hoá sai việc còn tệ hơn làm tay — hãy chọn việc trước khi chọn công cụ",
       "style": "warm-centered",
