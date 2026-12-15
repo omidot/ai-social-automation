@@ -731,6 +731,856 @@
           "tiktok": null
         }
       }
+    },
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "style": "white-rail",
+      "topic_key": "what-should-companies-invest-in-when-ai-models-kee",
+      "text_fb": "Shopify đưa điểm của một mô hình Nemotron từ khoảng 37 lên hơn 74 sau sáu vòng huấn luyện. Con số đó cao hơn mô hình frontier (73). Chi phí suy luận giảm 90%.\n\nTheo bài của NVIDIA Blog, họ không làm điều đó bằng cách chờ một mô hình thần kỳ ra mắt. Mỗi đêm, họ lấy mẫu các cuộc hội thoại thật của trợ lý Sidekick, biến lỗi và chỗ con người sửa thành dữ liệu huấn luyện, rồi chấm bản mới bằng đúng thước đo cũ.\n\nĐây là chỗ mình muốn phản bác số đông. Rất nhiều đội làm AI đang ngồi chờ bản mô hình tiếp theo, như thể mô hình mạnh hơn sẽ tự giải quyết mọi thứ. Nhưng mô hình mạnh hơn thì đối thủ của bạn cũng mua được, cùng giá, cùng khả năng. Cái họ không mua được là bộ đánh giá được xây từ công việc thật của bạn, dữ liệu lỗi thật của bạn, và quy trình mà bạn đã tinh chỉnh qua nhiều vòng.\n\nBài còn nêu thêm vài con số đáng chú ý. Scale AI và Skydance báo cáo một mô hình Nemotron sau huấn luyện đạt độ chính xác ngang mô hình frontier đang chạy thật, nhanh hơn 5 lần và rẻ hơn khoảng 40 lần. CodeRabbit và Baseten tùy biến một mô hình trong chưa đầy 3 giờ, với chi phí dưới 100 đô.\n\nLưu ý: đây là số liệu do các công ty tự báo cáo, đăng trên blog của NVIDIA, nên bạn hãy tự kiểm chứng trên tác vụ của mình.\n\nNếu bạn đang làm AI trong doanh nghiệp, việc đầu tiên không phải là chọn mô hình. Hãy chọn một tác vụ lặp lại thường xuyên, định nghĩa thế nào là thành công, và đo hiện trạng. Mô hình sẽ thay đổi. Thước đo của bạn thì ở lại.\n\nBạn đang đầu tư vào mô hình hay vào bộ đánh giá của chính mình?\n\nNguồn: NVIDIA Blog",
+      "text_ig": "Shopify nâng điểm mô hình từ 37 lên hơn 74, giảm 90% chi phí. Không nhờ chờ mô hình mới. Nhờ bộ đánh giá và dữ liệu lỗi thật của chính họ. Bạn đang đầu tư vào đâu?",
+      "hashtags": [
+        "#AI",
+        "#TriTueNhanTao",
+        "#Nemotron",
+        "#NVIDIA",
+        "#Shopify",
+        "#OpenModel",
+        "#LLM",
+        "#AIAgent",
+        "#DoanhNghiep",
+        "#AHitOfficial"
+      ],
+      "images": [
+        "assets/posts/2026-12-15/morning/01.jpg",
+        "assets/posts/2026-12-15/morning/02.jpg",
+        "assets/posts/2026-12-15/morning/03.jpg",
+        "assets/posts/2026-12-15/morning/04.jpg",
+        "assets/posts/2026-12-15/morning/05.jpg",
+        "assets/posts/2026-12-15/morning/06.jpg",
+        "assets/posts/2026-12-15/morning/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-15/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-15/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-15/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-15/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-15/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-15/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-15/morning/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+        },
+        {
+          "name": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNTRTNHJqMk9pcWx1T1I2QlBjamxUZC1TS21zcU9ybWpzVDNpaW1VY1I2a3NVemM2aTlQa3M2ZXlnWEdvc3dhaWx3V3BKZ2NZeTJ6MzFjSkhBOHlYb212d2tXVGhPWkRLTHlZT19laFJXNmh4ZG0yeUZLUVlaaldWS3hvNVVzUThWNU5qRWlsOWluUHA5RmxFMEtOaEJVVUdEaGE5QnJWek45anlraXln?oc=5"
+        },
+        {
+          "name": "JD Supra",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUE5GbFFLdWxNdU1kM0haSlRpWDZoVHJWQVhMOFBkeXJyR3NaaERydmotNEpQRTZNY2NPcVY0bG1ncUd6WEZ5OF9DMzJRRWNMX0xQSUZibmtOeW1ONEloRkYtTFAwcmRQdHkwSE5lbjA2b0gyc1pEQTZWNFBEOG43LWdYSzFYeXpPMHc?oc=5"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01MG5KMHdySWVXcHFzdVNjbUR2TUxFZ2hTendpOTUyT0tfMFN1T1VLdkMzVjFza3FMd2xMZDRoTDM4clp2ZGZFYmljSHBWWlI2ZzRMb3hwWTFGSndXWGpTaFNNSURnQjlWTHZBSlI1bC1tdWlVWlE?oc=5"
+        },
+        {
+          "name": "Inc.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEw5VmlzUHNveEpqb0tsdmduejQ2Uy1HWTlEOFR0NXQ2QWttaUEzWlI0c3RjVVJ4ZE9sdDhLT0M0OTl5VnlmSGtwRWNyNVh4NlctN1hKZ0FKVVVxWTl1NFRaNEpUMUJUNUd1X0xOcVFmcndDOUF2elNSS1I3bkpHaXBlbmZ6SkVZNmVJMy15Z19XeDBOd0hIYXI5WFZ5NTA1Tmp3?oc=5"
+        },
+        {
+          "name": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVm15cFJ5cFlRUE50NkFka3ZDb05LYm42ak1tSDkxMmtjdXg1SXdSOHBqV3BvbW9rZmxTN0QwZmExWGtvYUR4YzM0YXFVRlBLeThFNXZpNVdGaF9BVllwVzVuU3B3U3BCX0hsX2lhLWhrZGtjTE5YY1RkY3liTm1JSGZ1ZU1xemw4TXRYTE1oMDA?oc=5"
+        }
+      ],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+        "extra_sources": [
+          {
+            "name": "Newsweek",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNTRTNHJqMk9pcWx1T1I2QlBjamxUZC1TS21zcU9ybWpzVDNpaW1VY1I2a3NVemM2aTlQa3M2ZXlnWEdvc3dhaWx3V3BKZ2NZeTJ6MzFjSkhBOHlYb212d2tXVGhPWkRLTHlZT19laFJXNmh4ZG0yeUZLUVlaaldWS3hvNVVzUThWNU5qRWlsOWluUHA5RmxFMEtOaEJVVUdEaGE5QnJWek45anlraXln?oc=5"
+          },
+          {
+            "name": "JD Supra",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUE5GbFFLdWxNdU1kM0haSlRpWDZoVHJWQVhMOFBkeXJyR3NaaERydmotNEpQRTZNY2NPcVY0bG1ncUd6WEZ5OF9DMzJRRWNMX0xQSUZibmtOeW1ONEloRkYtTFAwcmRQdHkwSE5lbjA2b0gyc1pEQTZWNFBEOG43LWdYSzFYeXpPMHc?oc=5"
+          },
+          {
+            "name": "BigGo Finance",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01MG5KMHdySWVXcHFzdVNjbUR2TUxFZ2hTendpOTUyT0tfMFN1T1VLdkMzVjFza3FMd2xMZDRoTDM4clp2ZGZFYmljSHBWWlI2ZzRMb3hwWTFGSndXWGpTaFNNSURnQjlWTHZBSlI1bC1tdWlVWlE?oc=5"
+          },
+          {
+            "name": "Inc.com",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEw5VmlzUHNveEpqb0tsdmduejQ2Uy1HWTlEOFR0NXQ2QWttaUEzWlI0c3RjVVJ4ZE9sdDhLT0M0OTl5VnlmSGtwRWNyNVh4NlctN1hKZ0FKVVVxWTl1NFRaNEpUMUJUNUd1X0xOcVFmcndDOUF2elNSS1I3bkpHaXBlbmZ6SkVZNmVJMy15Z19XeDBOd0hIYXI5WFZ5NTA1Tmp3?oc=5"
+          },
+          {
+            "name": "FourWeekMBA",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVm15cFJ5cFlRUE50NkFka3ZDb05LYm42ak1tSDkxMmtjdXg1SXdSOHBqV3BvbW9rZmxTN0QwZmExWGtvYUR4YzM0YXFVRlBLeThFNXZpNVdGaF9BVllwVzVuU3B3U3BCX0hsX2lhLWhrZGtjTE5YY1RkY3liTm1JSGZ1ZU1xemw4TXRYTE1oMDA?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "Shopify nâng điểm AI từ 37 lên 74, vượt cả frontier",
+          "description": "Shopify đưa điểm một mô hình Nemotron từ khoảng 37 lên hơn 74 sau sáu vòng huấn luyện, cao hơn mô hình frontier, chi phí suy luận giảm 90%. Bí quyết không phải chờ mô hình mới mà là vòng lặp đánh giá chạy mỗi đêm. Video này mổ xẻ cách làm và việc bạn có thể làm ngay hôm nay. Theo dõi A Hít Official để cập nhật AI mỗi ngày.",
+          "hashtags": [
+            "#AI",
+            "#Nemotron",
+            "#NVIDIA",
+            "#Shopify",
+            "#MoHinhMo",
+            "#DoanhNghiep",
+            "#AIAgent",
+            "#HocAI",
+            "#CongNghe",
+            "#AHitOfficial"
+          ],
+          "keywords": [
+            "Nemotron",
+            "NVIDIA",
+            "Shopify Sidekick",
+            "mô hình mở",
+            "đánh giá AI",
+            "post-training",
+            "AI doanh nghiệp",
+            "chi phí suy luận"
+          ],
+          "tiktok_caption": "Shopify nâng điểm AI từ 37 lên 74, vượt frontier, giảm 90% chi phí. Bí quyết không phải mô hình mới. #AI #Nemotron #Shopify #NVIDIA"
+        },
+        "spoken_text": "Shopify đưa điểm Nemotron từ 37 lên hơn 74. Vượt cả mô hình frontier.\nKhông ai ngồi chờ mô hình thần kỳ. Bí quyết nằm ở cuối video.\n% chi phí suy luận biến mất. Mà điểm số còn tăng.\nSáu vòng huấn luyện. Điểm gần gấp đôi.\nMô hình frontier chỉ đạt 73. Bản được chỉnh đã vượt qua.\nNemotron là mô hình mở của NVIDIA. Mở nghĩa là bạn tự chỉnh nó theo dữ liệu riêng của mình.\nNhiều đội AI đang ngồi chờ bản mô hình tiếp theo.\nNhư thể mô hình mạnh hơn sẽ tự giải quyết mọi thứ.\nSai. Đối thủ của bạn cũng mua được. Cùng giá. Cùng khả năng.\nCái họ không mua được là bộ đánh giá xây từ công việc thật của bạn.\nBộ đánh giá là bài kiểm tra. Nó chấm xem AI làm việc của bạn tốt đến đâu.\nMô hình tốt hơn ra mỗi vài tháng. Mô hình chỉnh một lần sẽ lệch dần khỏi công việc thật.\nNhân viên không ngừng học sau onboarding. AI cũng cần phản hồi và được sửa lỗi.\nQuay lại Shopify. Trợ lý thương mại của họ tên là Sidekick.\nMỗi đêm, họ lấy mẫu các cuộc hội thoại thật của Sidekick.\nLỗi của AI thành bài học. Chỗ con người sửa cũng vậy.\nRồi chấm bản mô hình mới bằng đúng thước đo cũ. Thước đo không đổi.\nCứ thế lặp lại. Sáu vòng. 37 thành hơn 74.\nChưa tin? Còn ba ví dụ nữa.\nScale AI và Skydance: độ chính xác ngang mô hình frontier đang chạy thật.\nNhanh hơn 5 lần. Rẻ hơn khoảng 40 lần. Trên các memo tín dụng nhà cung cấp.\nCodeRabbit và Baseten chỉnh một mô hình định tuyến việc review code.\nDưới 3 giờ thử nghiệm. Dưới 100 đô. Cho một mô hình chạy đúng việc.\nHarvey và Trajectory chỉnh mô hình tra cứu pháp lý để tìm án lệ.\n% vụ việc liên quan hơn. Lượng token gần như giữ nguyên.\nGlean ghép mô hình tự chỉnh với mô hình frontier. Mỗi bên làm đúng sở trường.\nToken là đơn vị tính tiền của AI. Ít token hơn nghĩa là hóa đơn nhẹ hơn.\nCrowdStrike dùng SafeMind. Mô hình lớn điều phối. Mô hình nhỏ viết phát hiện đe dọa.\nMọi phát hiện đều được thử trên dữ liệu tấn công thật và dữ liệu sạch.\nCẩn thận chỗ này. Đây là số do chính các công ty tự báo cáo.\nLại đăng trên blog của NVIDIA. Hãy kiểm chứng trên việc của bạn.\nBạn đang làm AI trong công ty? Việc đầu tiên không phải là chọn mô hình.\nBa bước bạn làm được ngay. Chọn một việc lặp lại thường xuyên. Rồi đo hiện trạng.\nBí quyết mình hứa ở đầu: vòng lặp đánh giá mỗi đêm.\nNếu bạn làm sản phẩm AI, bộ đánh giá mới là tài sản. Không phải mô hình bạn thuê.\nNếu bạn là người dùng, trợ lý bạn dùng sẽ ngày càng đúng việc hơn nhờ vòng lặp này.\nMô hình sẽ thay đổi. Thước đo của bạn thì ở lại.\nNhớ con số ở đầu chứ? Shopify, 37 lên hơn 74. Bạn đầu tư vào mô hình hay vào bộ đánh giá của mình?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Shopify đưa điểm Nemotron",
+                "từ 37 lên hơn 74.",
+                "Vượt cả mô hình frontier."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": 37,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không ai ngồi chờ mô hình thần kỳ.",
+                "Bí quyết nằm ở cuối video."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "% chi phí suy luận biến mất.",
+                "Mà điểm số còn tăng."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": 90,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Sáu vòng huấn luyện.",
+                "Điểm gần gấp đôi."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Ban đầu",
+                    "value": 37
+                  },
+                  {
+                    "label": "Sau 6 vòng",
+                    "value": 74
+                  }
+                ],
+                "unit": "",
+                "title": "Điểm tác vụ của Sidekick"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mô hình frontier chỉ đạt 73.",
+                "Bản được chỉnh đã vượt qua."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": 73,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nemotron là mô hình mở của NVIDIA.",
+                "Mở nghĩa là bạn tự chỉnh nó",
+                "theo dữ liệu riêng của mình."
+              ],
+              "variant": "strike",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhiều đội AI đang ngồi chờ",
+                "bản mô hình tiếp theo."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Như thể mô hình mạnh hơn",
+                "sẽ tự giải quyết mọi thứ."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Sai.",
+                "Đối thủ của bạn cũng mua được.",
+                "Cùng giá. Cùng khả năng."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "NVIDIA Nemotron open models"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cái họ không mua được",
+                "là bộ đánh giá xây từ",
+                "công việc thật của bạn."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bộ đánh giá là bài kiểm tra.",
+                "Nó chấm xem AI làm việc",
+                "của bạn tốt đến đâu."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mô hình tốt hơn ra mỗi vài tháng.",
+                "Mô hình chỉnh một lần sẽ lệch dần",
+                "khỏi công việc thật."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhân viên không ngừng học sau onboarding.",
+                "AI cũng cần phản hồi",
+                "và được sửa lỗi."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Quay lại Shopify.",
+                "Trợ lý thương mại của họ",
+                "tên là Sidekick."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Shopify Sidekick AI commerce assistant"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mỗi đêm, họ lấy mẫu",
+                "các cuộc hội thoại thật",
+                "của Sidekick."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Lỗi của AI thành bài học.",
+                "Chỗ con người sửa cũng vậy."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Rồi chấm bản mô hình mới",
+                "bằng đúng thước đo cũ.",
+                "Thước đo không đổi."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cứ thế lặp lại.",
+                "Sáu vòng.",
+                "37 thành hơn 74."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": 37,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chưa tin?",
+                "Còn ba ví dụ nữa."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Scale AI và Skydance:",
+                "độ chính xác ngang mô hình",
+                "frontier đang chạy thật."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "hbar",
+                "items": [
+                  {
+                    "label": "Nhanh hơn (lần)",
+                    "value": 5
+                  },
+                  {
+                    "label": "Rẻ hơn (lần)",
+                    "value": 40
+                  }
+                ],
+                "unit": "",
+                "title": "Nemotron so với mô hình frontier"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhanh hơn 5 lần.",
+                "Rẻ hơn khoảng 40 lần.",
+                "Trên các memo tín dụng nhà cung cấp."
+              ],
+              "variant": "numeral",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": 5,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "CodeRabbit và Baseten chỉnh",
+                "một mô hình định tuyến",
+                "việc review code."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Thời gian (giờ)",
+                    "value": 3
+                  },
+                  {
+                    "label": "Chi phí (USD)",
+                    "value": 100
+                  }
+                ],
+                "unit": "",
+                "title": "Mức trần của lần thử nghiệm"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Dưới 3 giờ thử nghiệm.",
+                "Dưới 100 đô.",
+                "Cho một mô hình chạy đúng việc."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Harvey và Trajectory chỉnh",
+                "mô hình tra cứu pháp lý",
+                "để tìm án lệ."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "% vụ việc liên quan hơn.",
+                "Lượng token gần như giữ nguyên."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": 30,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Glean ghép mô hình tự chỉnh",
+                "với mô hình frontier.",
+                "Mỗi bên làm đúng sở trường."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Độ trễ giảm (%)",
+                    "value": 50
+                  },
+                  {
+                    "label": "Token ít hơn (%)",
+                    "value": 25
+                  }
+                ],
+                "unit": "",
+                "title": "Glean: mức cải thiện toàn quy trình"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Token là đơn vị tính tiền của AI.",
+                "Ít token hơn nghĩa là hóa đơn nhẹ hơn."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "CrowdStrike dùng SafeMind.",
+                "Mô hình lớn điều phối.",
+                "Mô hình nhỏ viết phát hiện đe dọa."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Nemotron 3 Ultra"
+                  },
+                  {
+                    "label": "Nemotron 3 Super"
+                  }
+                ],
+                "unit": "",
+                "title": ""
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mọi phát hiện đều được thử",
+                "trên dữ liệu tấn công thật",
+                "và dữ liệu sạch."
+              ],
+              "variant": "strike",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cẩn thận chỗ này.",
+                "Đây là số do chính",
+                "các công ty tự báo cáo."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Lại đăng trên blog của NVIDIA.",
+                "Hãy kiểm chứng trên việc của bạn."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đang làm AI trong công ty?",
+                "Việc đầu tiên không phải",
+                "là chọn mô hình."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ba bước bạn làm được ngay.",
+                "Chọn một việc lặp lại thường xuyên.",
+                "Rồi đo hiện trạng."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Chọn tác vụ lặp lại"
+                  },
+                  {
+                    "label": "Định nghĩa thành công"
+                  },
+                  {
+                    "label": "Đo hiện trạng"
+                  }
+                ],
+                "unit": "",
+                "title": ""
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bí quyết mình hứa ở đầu:",
+                "vòng lặp đánh giá mỗi đêm."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn làm sản phẩm AI,",
+                "bộ đánh giá mới là tài sản.",
+                "Không phải mô hình bạn thuê."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn là người dùng,",
+                "trợ lý bạn dùng sẽ ngày càng",
+                "đúng việc hơn nhờ vòng lặp này."
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mô hình sẽ thay đổi.",
+                "Thước đo của bạn thì ở lại."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhớ con số ở đầu chứ?",
+                "Shopify, 37 lên hơn 74.",
+                "Bạn đầu tư vào mô hình",
+                "hay vào bộ đánh giá của mình?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": 37,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Hook: 37 lên 74",
+              "card_start": 0
+            },
+            {
+              "label": "Đừng chờ mô hình mới",
+              "card_start": 6
+            },
+            {
+              "label": "Vòng lặp mỗi đêm của Shopify",
+              "card_start": 13
+            },
+            {
+              "label": "Bằng chứng từ các công ty khác",
+              "card_start": 18
+            },
+            {
+              "label": "Lưu ý và việc cần làm",
+              "card_start": 29
+            },
+            {
+              "label": "Chốt: bí quyết ở cuối",
+              "card_start": 33
+            }
+          ]
+        },
+        "script_path": "output/2026-12-15/2026-12-15-morning-what-should-companies-invest-in-when-ai/video/script.json",
+        "script_msg_id": 1766,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
     }
   }
 }
