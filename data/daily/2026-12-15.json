@@ -2,7 +2,7 @@
   "date": "2026-12-15",
   "posts": {
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
       "style": "mono-centered",
