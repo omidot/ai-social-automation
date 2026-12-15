@@ -1,0 +1,736 @@
+{
+  "date": "2026-12-15",
+  "posts": {
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+      "style": "mono-centered",
+      "topic_key": "deepseek-releases-ai-upgrade-trained-on-nvidia-hua",
+      "text_fb": "Nvidia và Huawei cùng nằm trong một đợt huấn luyện của DeepSeek. Bloomberg đưa tin hãng này vừa tung bản nâng cấp AI, được huấn luyện trên cả chip Nvidia lẫn chip Huawei.\n\nĐọc lướt thì đây chỉ là tin về một bản cập nhật. Mình đọc nó khác. Đây là tin về nút thắt.\n\nSuốt thời gian dài, cả ngành mặc định một điều: muốn làm AI mạnh thì phải có chip Nvidia. Ai nắm chip thì nắm nhịp chơi. Giờ một hãng AI lớn của Trung Quốc cho thấy họ không còn đặt hết trứng vào một giỏ.\n\nMình cần nói rõ: bài gốc không cho biết bản mới mạnh hơn bao nhiêu, cũng không so sánh hiệu năng hai loại chip. Nên mình sẽ không đoán số. Cái mình tin là hướng đi. Khi có hai con đường để huấn luyện, quyền mặc cả của người bán chip yếu đi.\n\nVới bạn, bài học rất thực tế. Nếu bạn đang xây sản phẩm trên một mô hình hay một nhà cung cấp duy nhất, bạn đang đứng trên một điểm chết. Chip, giá, chính sách xuất khẩu, mọi thứ đều có thể đổi trong một đêm.\n\nNgười thắng sắp tới không phải người có công cụ đắt nhất. Là người đổi được công cụ mà không phải làm lại từ đầu.\n\nBài học cho tuần này: viết ra những chỗ trong công việc của bạn đang phụ thuộc vào đúng một bên. Rồi tìm phương án thứ hai cho từng chỗ.\n\nBạn nghĩ chip Huawei sẽ thành lựa chọn thật sự, hay chỉ là phương án dự phòng khi Nvidia bị chặn?\n\nNguồn: Bloomberg",
+      "text_ig": "Nvidia và Huawei cùng huấn luyện một bản nâng cấp AI của DeepSeek. Nút thắt chip đang lỏng dần. Bài học cho bạn: đừng phụ thuộc vào một nhà cung cấp duy nhất. Bạn đã có phương án hai chưa?",
+      "hashtags": [
+        "#AI",
+        "#DeepSeek",
+        "#Nvidia",
+        "#Huawei",
+        "#ChipAI",
+        "#TriTueNhanTao",
+        "#CongNghe",
+        "#XuHuongAI",
+        "#AHitOfficial",
+        "#TuDuyAI"
+      ],
+      "images": [
+        "assets/posts/2026-12-15/evening/01.jpg",
+        "assets/posts/2026-12-15/evening/02.jpg",
+        "assets/posts/2026-12-15/evening/03.jpg",
+        "assets/posts/2026-12-15/evening/04.jpg",
+        "assets/posts/2026-12-15/evening/05.jpg",
+        "assets/posts/2026-12-15/evening/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-15/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-15/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-15/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-15/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-15/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-15/evening/06.jpg"
+      ],
+      "risk": true,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
+        },
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYzRwR0pySWdydi1fLWlxa1RuaGYzcjFLNUN2NkY4U2Z3QVdBbzRkYnk4LVlNcm9UMDVVZDlZZGp0ck1DWlV6NGpjU1VQTUpWaWY2YUl3SGxkWUVpSm0yUmJYRThOQU5ZbjZsU0IybUE4azVIeG1BQllmUFlvTUkyYUVVekZtcE5PN2lwVHhmcWM5eU83eUxIeHB0VlpoNEhyRXdWclEwTVZGOHFtSGc?oc=5"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xb3gtaVk5aFNqLVJnaVd3eFlRUHBmQU1LM1ZobE1BSWhJOGgtNkNDcU1RaFYwZ3hBd0lEQS1ISWNwazIwcXRDUy1EMFRzTTN6dmNITHQ4ZWpULXpPMmFPTVRrZVJUdUw0cHBSM0p4QQ?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOclRmTlpUOS00aHNGam1tSkk3Qm5YYzFRcU9weW51TGtscXNXQ2dmWndiNXVUTU10dmhoYkNIZ3F1dzRGZk84eFIyQTJJajAwUUIwdVBzai1qR19vclRwSFhKb25aSWNSVFBmc2Vjb004RTV4UDBMWXYxTzVWUlZUa1MxX2ExYkFjVjdzTkw2TXZqVjg0VEc5bXpzSUdBOTFtNEZqS284cXphNno0eHFJSHRCdGZ6NDZVRm5nUnVXZ05tZERBMncxYXJ1M3M?oc=5"
+        },
+        {
+          "name": "Caixin Global",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGlYSDh6VmNrMmtFa2cyRUw4QTVqQzNicGYtVXhFVlZGekFqOFFWNFVWRkluMTByTW9ERGUyeXdud1ByeVpfWVktWFU2NkFkX2hjUmxHYk55UmRxTjRacnhSMmhmR3pqcjFMamVVRGRvNTFXb29oZ1hHMnZUNzZDY2VqM1ZGNXM3b0RTdlhES1ZTOEgtTk45TEhFRVVQWjctWi1DaW5NcFZ5QzFtN0FBaWVBbw?oc=5"
+        }
+      ],
+      "angle": "xu-huong",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
+        "extra_sources": [
+          {
+            "name": "WSJ",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
+          },
+          {
+            "name": "marketscreener.com",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYzRwR0pySWdydi1fLWlxa1RuaGYzcjFLNUN2NkY4U2Z3QVdBbzRkYnk4LVlNcm9UMDVVZDlZZGp0ck1DWlV6NGpjU1VQTUpWaWY2YUl3SGxkWUVpSm0yUmJYRThOQU5ZbjZsU0IybUE4azVIeG1BQllmUFlvTUkyYUVVekZtcE5PN2lwVHhmcWM5eU83eUxIeHB0VlpoNEhyRXdWclEwTVZGOHFtSGc?oc=5"
+          },
+          {
+            "name": "Quartz",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xb3gtaVk5aFNqLVJnaVd3eFlRUHBmQU1LM1ZobE1BSWhJOGgtNkNDcU1RaFYwZ3hBd0lEQS1ISWNwazIwcXRDUy1EMFRzTTN6dmNITHQ4ZWpULXpPMmFPTVRrZVJUdUw0cHBSM0p4QQ?oc=5"
+          },
+          {
+            "name": "TradingView",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOclRmTlpUOS00aHNGam1tSkk3Qm5YYzFRcU9weW51TGtscXNXQ2dmWndiNXVUTU10dmhoYkNIZ3F1dzRGZk84eFIyQTJJajAwUUIwdVBzai1qR19vclRwSFhKb25aSWNSVFBmc2Vjb004RTV4UDBMWXYxTzVWUlZUa1MxX2ExYkFjVjdzTkw2TXZqVjg0VEc5bXpzSUdBOTFtNEZqS284cXphNno0eHFJSHRCdGZ6NDZVRm5nUnVXZ05tZERBMncxYXJ1M3M?oc=5"
+          },
+          {
+            "name": "Caixin Global",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGlYSDh6VmNrMmtFa2cyRUw4QTVqQzNicGYtVXhFVlZGekFqOFFWNFVWRkluMTByTW9ERGUyeXdud1ByeVpfWVktWFU2NkFkX2hjUmxHYk55UmRxTjRacnhSMmhmR3pqcjFMamVVRGRvNTFXb29oZ1hHMnZUNzZDY2VqM1ZGNXM3b0RTdlhES1ZTOEgtTk45TEhFRVVQWjctWi1DaW5NcFZ5QzFtN0FBaWVBbw?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "DeepSeek huấn luyện AI trên cả chip Nvidia lẫn Huawei",
+          "description": "Theo Bloomberg, DeepSeek vừa tung bản nâng cấp AI được huấn luyện trên cả chip Nvidia lẫn chip Huawei. Bài gốc không nói bản mới mạnh hơn bao nhiêu, nên mình không đoán số. Cái đáng bàn là quyền mặc cả của người bán chip đang đổi chiều, và việc bạn đang phụ thuộc vào một bên duy nhất. Theo dõi A Hít Official để xem AI đổi cuộc chơi thế nào.",
+          "hashtags": [
+            "#DeepSeek",
+            "#Nvidia",
+            "#Huawei",
+            "#AI",
+            "#TinAI",
+            "#ChipAI",
+            "#TriTueNhanTao",
+            "#XuHuong",
+            "#CongNghe",
+            "#AHitOfficial"
+          ],
+          "keywords": [
+            "DeepSeek",
+            "Nvidia",
+            "Huawei",
+            "chip AI",
+            "huấn luyện AI",
+            "AI Trung Quốc",
+            "Bloomberg",
+            "xu hướng AI"
+          ],
+          "tiktok_caption": "DeepSeek huấn luyện AI trên cả chip Nvidia lẫn Huawei. Nút thắt đang bị gỡ? #DeepSeek #Nvidia #Huawei #AI"
+        },
+        "spoken_text": "DeepSeek tung bản nâng cấp AI. Huấn luyện trên chip Nvidia lẫn chip Huawei.\nMột mô hình. Hai hãng chip. Theo Bloomberg.\nĐọc lướt thì đây là tin cập nhật. Mình đọc khác.\nChi tiết đáng giá nhất không nằm ở bản nâng cấp. Mình nói ở cuối.\nTrước hết, huấn luyện là gì?\nLà giai đoạn dạy AI học. Nó cần rất nhiều chip mạnh chạy liên tục để làm việc đó.\nDeepSeek là hãng AI Trung Quốc. Họ vừa có bản nâng cấp mới.\nSuốt thời gian dài, cả ngành tin một điều.\nMuốn làm AI mạnh, phải có chip Nvidia.\nAi nắm chip, người đó nắm nhịp chơi.\nNhịp chơi nghĩa là gì? Ai được mua. Mua bao nhiêu. Và trả giá bao nhiêu.\nGiờ thì khác.\nDeepSeek dùng cả chip Huawei để huấn luyện bản mới. Không còn đặt hết vào Nvidia.\nĐó là điều mình gọi là gỡ nút thắt.\nMình cần nói rõ một điều.\nBài gốc không nói bản mới mạnh hơn bao nhiêu.\nCũng không so sánh hiệu năng hai loại chip.\nNên mình không đoán số. Ai đưa con số ở đây là đang tự bịa.\nCái mình tin là hướng đi.\nKhi chỉ có một con đường, người bán chip ra giá.\nKhi có hai con đường, quyền mặc cả đổi chiều.\nTrước: một lựa chọn, bạn phải chịu mọi điều kiện.\nSau: hai lựa chọn, bạn được quyền bước đi.\nĐây là tin về quyền lực, không phải tin về phần mềm.\nGiờ nói thẳng về bạn.\nBạn đang xây sản phẩm trên một mô hình duy nhất? Hay một nhà cung cấp duy nhất?\nThì bạn đang đứng trên một điểm chết.\nGiá có thể đổi. Chính sách có thể đổi. Trong một đêm.\nNgười thắng sắp tới không có công cụ đắt nhất.\nLà người đổi được công cụ mà không làm lại từ đầu.\nBài học tuần này: viết ra mọi chỗ bạn chỉ phụ thuộc đúng một bên.\nRồi tìm phương án thứ hai cho từng chỗ.\nNhớ chi tiết mình hứa chưa? Không phải bản nâng cấp. Là hai hãng chip cùng một đợt.\nDeepSeek. Nvidia. Huawei. Tua lại câu đầu mà xem.\nChip Huawei sẽ thành lựa chọn thật, hay chỉ là phương án dự phòng khi Nvidia bị chặn? Bạn chọn phe nào?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "DeepSeek tung bản nâng cấp AI.",
+                "Huấn luyện trên chip Nvidia",
+                "lẫn chip Huawei."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một mô hình.",
+                "Hai hãng chip.",
+                "Theo Bloomberg."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Nvidia"
+                  },
+                  {
+                    "label": "Huawei"
+                  }
+                ],
+                "unit": "",
+                "title": "Hai hãng chip trong một đợt huấn luyện"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đọc lướt thì đây là tin cập nhật.",
+                "Mình đọc khác."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chi tiết đáng giá nhất",
+                "không nằm ở bản nâng cấp.",
+                "Mình nói ở cuối."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trước hết, huấn luyện là gì?"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Là giai đoạn dạy AI học.",
+                "Nó cần rất nhiều chip mạnh",
+                "chạy liên tục để làm việc đó."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "DeepSeek là hãng AI Trung Quốc.",
+                "Họ vừa có bản nâng cấp mới."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "DeepSeek AI"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Suốt thời gian dài,",
+                "cả ngành tin một điều."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Muốn làm AI mạnh,",
+                "phải có chip Nvidia."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Nvidia GPU data center AI chip"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ai nắm chip,",
+                "người đó nắm nhịp chơi."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhịp chơi nghĩa là gì?",
+                "Ai được mua. Mua bao nhiêu.",
+                "Và trả giá bao nhiêu."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ thì khác."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "DeepSeek dùng cả chip Huawei",
+                "để huấn luyện bản mới.",
+                "Không còn đặt hết vào Nvidia."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Huawei Ascend AI chip"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đó là điều mình gọi là",
+                "gỡ nút thắt."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình cần nói rõ một điều."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bài gốc không nói",
+                "bản mới mạnh hơn bao nhiêu."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cũng không so sánh",
+                "hiệu năng hai loại chip."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nên mình không đoán số.",
+                "Ai đưa con số ở đây",
+                "là đang tự bịa."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cái mình tin là hướng đi."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khi chỉ có một con đường,",
+                "người bán chip ra giá."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khi có hai con đường,",
+                "quyền mặc cả đổi chiều."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trước: một lựa chọn,",
+                "bạn phải chịu mọi điều kiện."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Sau: hai lựa chọn,",
+                "bạn được quyền bước đi."
+              ],
+              "variant": "invert",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đây là tin về quyền lực,",
+                "không phải tin về phần mềm."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ nói thẳng về bạn."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đang xây sản phẩm",
+                "trên một mô hình duy nhất?",
+                "Hay một nhà cung cấp duy nhất?"
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thì bạn đang đứng",
+                "trên một điểm chết."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giá có thể đổi.",
+                "Chính sách có thể đổi.",
+                "Trong một đêm."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người thắng sắp tới",
+                "không có công cụ đắt nhất."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Là người đổi được công cụ",
+                "mà không làm lại từ đầu."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bài học tuần này:",
+                "viết ra mọi chỗ bạn",
+                "chỉ phụ thuộc đúng một bên."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Rồi tìm phương án thứ hai",
+                "cho từng chỗ."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhớ chi tiết mình hứa chưa?",
+                "Không phải bản nâng cấp.",
+                "Là hai hãng chip cùng một đợt."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "DeepSeek. Nvidia. Huawei.",
+                "Tua lại câu đầu mà xem."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "DeepSeek"
+                  },
+                  {
+                    "label": "Nvidia"
+                  },
+                  {
+                    "label": "Huawei"
+                  }
+                ],
+                "unit": "",
+                "title": "Ba cái tên trong câu mở đầu"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chip Huawei sẽ thành lựa chọn thật,",
+                "hay chỉ là phương án dự phòng",
+                "khi Nvidia bị chặn?",
+                "Bạn chọn phe nào?"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Tin gì đang xảy ra",
+              "card_start": 0
+            },
+            {
+              "label": "Vì sao đây là tin về nút thắt",
+              "card_start": 7
+            },
+            {
+              "label": "Điều bài gốc chưa nói",
+              "card_start": 14
+            },
+            {
+              "label": "Quyền mặc cả đổi chiều",
+              "card_start": 19
+            },
+            {
+              "label": "Ảnh hưởng tới bạn",
+              "card_start": 25
+            },
+            {
+              "label": "Chốt và câu hỏi",
+              "card_start": 31
+            }
+          ]
+        },
+        "script_path": "output/2026-12-15/2026-12-15-evening-deepseek-releases-ai-upgrade-trained-on/video/script.json",
+        "script_msg_id": 1756,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
