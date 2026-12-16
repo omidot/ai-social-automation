@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-16",
+  "posts": {
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "style": "navy-rail",
+      "topic_key": "gemini-decision-2-a-frontier-decision-model",
+      "text_fb": "Hơn 30 tỷ quyết định. Google chấm xong trong đúng một tháng, và không model nào phải viết ra một chữ.\n\nĐó là con số từ Gemini Decisions API. Vừa rồi Google ra mắt Gemini Decision 2, đồng hạng đầu trên Artificial Analysis Decision Index với 79 điểm. Độ trễ chỉ 120-170 mili giây. Giá 0,10 đô cho mỗi triệu token đầu vào, token đầu ra tính 0 đô.\n\nMình thấy cú dịch chuyển nằm ở chỗ khác. Bao lâu nay bạn dùng model sinh văn bản để làm việc của một người chấm điểm. Bắt nó viết cả đoạn giải thích, rồi tự bóc ra chữ \"có\" hay \"không\". Chậm. Đắt. Và mỗi lần chạy lại ra một kiểu.\n\nModel quyết định đảo ngược cách làm. Bạn đưa vào một đầu vào, có thể là văn bản, ảnh, âm thanh, video hay PDF. Kèm theo hàng trăm câu hỏi cố định. Nó trả thẳng xác suất cho từng lựa chọn, trong một lượt gọi. Đầu vào chỉ tính tiền một lần dù bạn hỏi bao nhiêu câu.\n\nGoogle đã dùng nó thật. YouTube chấm chất lượng nội dung cho hệ thống gợi ý. Đội Shopping gộp hơn 10 tiêu chí thành một câu hỏi duy nhất: ưu đãi này có tốt cho người mua không?\n\nNếu bạn đang làm kiểm duyệt, chấm cuộc gọi, lọc hồ sơ hay xếp hạng kết quả tìm kiếm, bạn đang trả tiền cho chữ mà không ai đọc. Đó là cái giá của việc dùng nhầm công cụ.\n\nMột lưu ý cho tỉnh táo: điểm 79 là benchmark do bên thứ ba đo. Dữ liệu của bạn mới là bài thi thật. Hãy lấy 200 mẫu đã gắn nhãn tay và chạy thử trước khi thay hệ thống.\n\nBạn đang dùng model sinh văn bản để chấm hay phân loại thứ gì, và bạn có dám thay nó không?\n\nNguồn: Google DeepMind",
+      "text_ig": "Gemini Decision 2: 79 điểm, 120-170 ms, 0 đô cho token đầu ra. Model không viết chữ nào, chỉ trả xác suất. Nếu bạn dùng LLM để chấm điểm, bạn đang trả tiền cho chữ không ai đọc. Bạn có dám thay không?",
+      "hashtags": [
+        "#AI",
+        "#GoogleDeepMind",
+        "#Gemini",
+        "#GeminiDecision2",
+        "#DecisionModel",
+        "#LLM",
+        "#AIAgent",
+        "#RAG",
+        "#AhitOfficial",
+        "#CongNgheAI",
+        "#TriTueNhanTao",
+        "#AIStudio"
+      ],
+      "images": [
+        "assets/posts/2026-12-16/evening/01.jpg",
+        "assets/posts/2026-12-16/evening/02.jpg",
+        "assets/posts/2026-12-16/evening/03.jpg",
+        "assets/posts/2026-12-16/evening/04.jpg",
+        "assets/posts/2026-12-16/evening/05.jpg",
+        "assets/posts/2026-12-16/evening/06.jpg",
+        "assets/posts/2026-12-16/evening/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/evening/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/evening/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+        },
+        {
+          "name": "blog.google",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkdEWEtyQzVGLTFKMHkwZTlMWk1IZDRSUzlEMUtzaG10eXFFazd5VVNEd3pZbVR0VmI3QTRCVlNUQWxaemZvemQ5MXk3bDJaNDNNOUdTNjhvS0ZtaFdMd3lQNWFHWWllcWpxd3FpNmdzeXZkTGtvNWxvbXNNcXUzVWpEWkFyalRRcklSYXJjME40bjUt?oc=5"
+        },
+        {
+          "name": "富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYUxWSklUT1gxcGp1VHphQWN2TXV5NkJJa2VWc0xRYk5qU01lSUpIZWZxazhaMVcySHJ5MWlEMGN4bkh4Nlg3Rm40YkJQRFpaS096N0VjSFNoR0o2ZFFHbEVVZjlGSmxLamFrcGZoQ0RVdmJwOHZENHpsUjE1cGVDS3JpY2VacjZPdzdUQjBlbUZZc0RlbkdwWUJIOXEwZ0FNT0tlQU1EdVRwVnRjaUE?oc=5"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaEVwTnNZckh0OW1PajM5aGlseHVKTUszTmdTVlZGa1llM2xWSWQ1REFrREdIZ2hsU3ZkMHc4c2RPNnBOTnczSUZDaXdicnpUeUdDal9adTJIeXU0dVBWMVlKWldESF92dzU0WTF3ZC13b25HZTBCQkN2UTlxR0pmVjQwdTUtVVdzSGxmalBvd3VBeW5xUl9BTQ?oc=5"
+        },
+        {
+          "name": "hn",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/"
+        }
+      ],
+      "angle": "xu-huong"
+    }
+  }
+}
