@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "posts": {
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Gemini Decision 2: A frontier decision model",
       "style": "navy-rail",
@@ -72,7 +72,7 @@
       "angle": "xu-huong"
     },
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Dynamic Weird Machine Programming",
       "style": "warm-rail",
