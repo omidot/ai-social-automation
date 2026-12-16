@@ -70,6 +70,788 @@
         }
       ],
       "angle": "xu-huong"
+    },
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Dynamic Weird Machine Programming",
+      "style": "warm-rail",
+      "topic_key": "dynamic-weird-machine-programming",
+      "text_fb": "GPT-6 Cyber đạt thực thi mã từ xa ở mọi lần thử trên lỗ hổng NGINX HTTP/2. Cùng điều kiện đó, exploit truyền thống thất bại liên tục.\n\nCon số này đáng để bạn dừng lại. Lâu nay dân bảo mật có một phản xạ: lỗ hổng heap overflow khó khai thác ổn định thì cho xuống cuối hàng chờ vá. Lý do nghe rất hợp lý. Mỗi bản build, mỗi hệ điều hành, mỗi cấu hình lại đổi đường đi từ lỗi tới chạy mã. Exploit chạy mượt trong lab thường gục trên server thật đang bận.\n\nTheo bài của OpenAI, chính exploit của họ cũng gục như thế. Gặp một byte bất ngờ, nó tự dừng vì biết đi tiếp sẽ làm sập worker. Thay vì mất thêm vài ngày chỉnh tay, họ để mô hình đọc trạng thái sống của mục tiêu rồi tự chỉnh payload theo đó. Họ gọi kỹ thuật này là dynamic weird machine programming.\n\nMình nghĩ bài học nằm ở đây: độ khó từng là lá chắn vì nó tốn tuần, thậm chí tháng công của chuyên gia. Khi mô hình gánh phần việc đó, lá chắn mỏng đi. Thứ tự ưu tiên vá của bạn dựa trên giả định cũ thì cũng lỗi thời theo.\n\nOpenAI khuyên đưa kiểm thử có AI hỗ trợ vào khâu phân loại lỗ hổng, và nâng điểm CVSS khi bằng chứng cho thấy dễ khai thác hơn. Mình đứng về phía đó. Chữ \"khó khai thác\" không còn là lý do để hoãn.\n\nĐội của bạn đang xếp hạng lỗ hổng theo điểm số cũ hay theo khả năng bị khai thác thật?\n\nNguồn: OpenAI Blog",
+      "text_ig": "GPT-6 Cyber khai thác NGINX thành công mọi lần, nơi exploit truyền thống thất bại. \"Khó khai thác\" không còn là lý do để hoãn vá. Đội bạn xếp hạng lỗ hổng thế nào?",
+      "hashtags": [
+        "#AI",
+        "#GPT6Cyber",
+        "#OpenAI",
+        "#NGINX",
+        "#BaoMat",
+        "#CyberSecurity",
+        "#CVSS",
+        "#AHitOfficial",
+        "#TriTueNhanTao",
+        "#LoHong"
+      ],
+      "images": [
+        "assets/posts/2026-12-16/morning/01.jpg",
+        "assets/posts/2026-12-16/morning/02.jpg",
+        "assets/posts/2026-12-16/morning/03.jpg",
+        "assets/posts/2026-12-16/morning/04.jpg",
+        "assets/posts/2026-12-16/morning/05.jpg",
+        "assets/posts/2026-12-16/morning/06.jpg",
+        "assets/posts/2026-12-16/morning/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-16/morning/07.jpg"
+      ],
+      "risk": true,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iRnNZV2pNclVIZWdoc2JOSUswZ29FVlY1ckNNNjA4UjU0V3Q2RnEtQTVna015UlppbmZ1Zm1PNEU1UTFWQXE4Y1JLQXNuTlFBaDRYTVRFZWR4MUE0VEVSOVJwd2FNX0JYUUhZ?oc=5"
+        }
+      ],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "extra_sources": [
+          {
+            "name": "OpenAI",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iRnNZV2pNclVIZWdoc2JOSUswZ29FVlY1ckNNNjA4UjU0V3Q2RnEtQTVna015UlppbmZ1Zm1PNEU1UTFWQXE4Y1JLQXNuTlFBaDRYTVRFZWR4MUE0VEVSOVJwd2FNX0JYUUhZ?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "GPT-6 Cyber hack NGINX thành công mọi lần thử",
+          "description": "OpenAI cho GPT-6 Cyber thử khai thác lỗ hổng NGINX HTTP/2. Kết quả: chạy được mã ở mọi lần thử, trong khi exploit truyền thống thất bại liên tục. Lỗ hổng khó khai thác không còn an toàn như bạn nghĩ, và thứ tự ưu tiên vá có thể phải viết lại. Theo dõi A Hít Official để nắm tin AI theo góc nhìn thẳng thắn.",
+          "hashtags": [
+            "#AI",
+            "#GPT6Cyber",
+            "#OpenAI",
+            "#NGINX",
+            "#BaoMat",
+            "#CyberSecurity",
+            "#LoHong",
+            "#CVSS",
+            "#Exploit",
+            "#AHitOfficial"
+          ],
+          "keywords": [
+            "GPT-6 Cyber",
+            "OpenAI",
+            "NGINX HTTP/2",
+            "dynamic weird machine programming",
+            "exploit AI",
+            "CVSS",
+            "bảo mật AI",
+            "heap overflow"
+          ],
+          "tiktok_caption": "GPT-6 Cyber khai thác NGINX thành công mọi lần thử. Exploit cũ thì gục. Bạn còn hoãn vá lỗi khó khai thác không? #AI #BaoMat #OpenAI #NGINX"
+        },
+        "spoken_text": "GPT-6 Cyber khai thác lỗ hổng NGINX và chạy được mã ở mọi lần thử.\nCùng điều kiện đó, exploit truyền thống thất bại liên tục.\nThứ kỳ lạ nhất nằm ở cuối. Đó là lý do exploit cũ gục.\nMục tiêu là lỗ hổng trong NGINX HTTP/2.\nNgười tìm ra là Ikotas Labs, một hãng nghiên cứu bảo mật Nhật.\nHọ dùng Codex để tìm lỗi, kèm exploit chạy được thật.\nĐây là lỗi heap overflow. Heap là vùng nhớ server dùng tạm.\nVùng nhớ đó đổi liên tục mỗi khi có người gửi request.\nExploit chạy mượt trong lab? Lên server thật đang bận là gục.\nMỗi bản build, mỗi hệ điều hành, mỗi cấu hình lại mở một đường khác.\nTừ bản thử đến exploit ổn định mất vài tuần, có khi vài tháng.\nCó khi bất khả thi, vì không mô hình hóa nổi mục tiêu.\nNên dân bảo mật có phản xạ: khó khai thác thì vá sau.\nBạn có đang xếp hàng chờ vá theo cách nghĩ đó không?\nGần hai năm trước OpenAI làm Aardvark. Bài học: tìm lỗi dễ, kiểm chứng khó.\nChính exploit của OpenAI cũng từng gục như vậy.\nLỗi cho nó một bộ đọc bộ nhớ sống. Nó nhận ra đồ của mình trong heap.\nRồi nó gặp một byte bất ngờ. Script tự dừng lại.\nVì đi tiếp sẽ làm sập worker, tức là tiến trình xử lý của server.\nHọ có thể mất thêm vài ngày chỉnh tay cách sắp xếp heap.\nNhưng họ chọn một đường khác.\nĐể mô hình đọc trạng thái sống của mục tiêu rồi tự chỉnh payload.\nTên kỹ thuật này là dynamic weird machine programming.\nNói đơn giản: kẻ tấn công không cần một exploit cho mọi máy.\nExploit cũ đi một đường cố định. Exploit mới nhìn mục tiêu rồi đổi bài.\nĐây là câu trả lời mình hứa: độ khó từng là lá chắn.\nLá chắn đó được dựng bằng tuần, tháng công của chuyên gia.\nGiờ mô hình gánh phần việc đó. Lá chắn mỏng đi thấy rõ.\nOpenAI tính tác động bằng độ tin cậy nhân số hệ thống nhân tầm quan trọng.\nBa thứ nhân với nhau. Thứ đầu tiên vừa tăng vọt.\nOpenAI khuyên đưa kiểm thử có AI vào khâu phân loại lỗ hổng.\nVà nâng điểm CVSS khi bằng chứng cho thấy dễ khai thác hơn.\nBạn làm bảo mật hay vận hành server? Danh sách vá của bạn có thể đã lỗi thời.\nChữ khó khai thác không còn là lý do để hoãn.\nMình đứng về phía vá sớm. GPT-6 Cyber thành công mọi lần thử.\nBạn xếp hạng vá theo điểm số cũ, hay theo khả năng bị khai thác thật?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "GPT-6 Cyber khai thác lỗ hổng NGINX",
+                "và chạy được mã ở mọi lần thử."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": 6,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cùng điều kiện đó,",
+                "exploit truyền thống thất bại liên tục."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "GPT-6 Cyber",
+                    "value": 100
+                  },
+                  {
+                    "label": "Exploit truyền thống",
+                    "value": 0
+                  }
+                ],
+                "unit": "%",
+                "title": "Tỉ lệ thử thành công"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thứ kỳ lạ nhất nằm ở cuối.",
+                "Đó là lý do exploit cũ gục."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mục tiêu là lỗ hổng",
+                "trong NGINX HTTP/2."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "NGINX HTTP/2 vulnerability"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người tìm ra là Ikotas Labs,",
+                "một hãng nghiên cứu bảo mật Nhật."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ dùng Codex để tìm lỗi,",
+                "kèm exploit chạy được thật."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Ikotas Labs"
+                  },
+                  {
+                    "label": "Codex"
+                  },
+                  {
+                    "label": "NGINX HTTP/2"
+                  }
+                ],
+                "unit": "",
+                "title": "Ai tìm ra lỗ hổng"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đây là lỗi heap overflow.",
+                "Heap là vùng nhớ server dùng tạm."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vùng nhớ đó đổi liên tục",
+                "mỗi khi có người gửi request."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Exploit chạy mượt trong lab?",
+                "Lên server thật đang bận là gục."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mỗi bản build, mỗi hệ điều hành,",
+                "mỗi cấu hình lại mở một đường khác."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Bản build"
+                  },
+                  {
+                    "label": "Hệ điều hành"
+                  },
+                  {
+                    "label": "Cấu hình"
+                  },
+                  {
+                    "label": "Proxy phía trước"
+                  }
+                ],
+                "unit": "",
+                "title": "Thứ làm exploit đổi đường đi"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Từ bản thử đến exploit ổn định",
+                "mất vài tuần, có khi vài tháng."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Có khi bất khả thi,",
+                "vì không mô hình hóa nổi mục tiêu."
+              ],
+              "variant": "strike",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nên dân bảo mật có phản xạ:",
+                "khó khai thác thì vá sau."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn có đang xếp hàng chờ vá",
+                "theo cách nghĩ đó không?"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Gần hai năm trước OpenAI làm Aardvark.",
+                "Bài học: tìm lỗi dễ, kiểm chứng khó."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Aardvark"
+                  },
+                  {
+                    "label": "Codex Security"
+                  },
+                  {
+                    "label": "Daybreak"
+                  }
+                ],
+                "unit": "",
+                "title": "Dòng sản phẩm kiểm chứng lỗ hổng"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chính exploit của OpenAI",
+                "cũng từng gục như vậy."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Lỗi cho nó một bộ đọc bộ nhớ sống.",
+                "Nó nhận ra đồ của mình trong heap."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Rồi nó gặp một byte bất ngờ.",
+                "Script tự dừng lại."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Byte bất ngờ"
+                  },
+                  {
+                    "label": "Tự dừng"
+                  },
+                  {
+                    "label": "Không sập worker"
+                  }
+                ],
+                "unit": "",
+                "title": "Điều xảy ra khi exploit gặp byte lạ"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vì đi tiếp sẽ làm sập worker,",
+                "tức là tiến trình xử lý của server."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ có thể mất thêm vài ngày",
+                "chỉnh tay cách sắp xếp heap."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng họ chọn một đường khác."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Để mô hình đọc trạng thái sống",
+                "của mục tiêu rồi tự chỉnh payload."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tên kỹ thuật này là dynamic",
+                "weird machine programming."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Đọc trạng thái sống"
+                  },
+                  {
+                    "label": "Chỉnh payload"
+                  }
+                ],
+                "unit": "",
+                "title": "Kỹ thuật mới hoạt động ra sao"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nói đơn giản: kẻ tấn công",
+                "không cần một exploit cho mọi máy."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Exploit cũ đi một đường cố định.",
+                "Exploit mới nhìn mục tiêu rồi đổi bài."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đây là câu trả lời mình hứa:",
+                "độ khó từng là lá chắn."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Lá chắn đó được dựng bằng",
+                "tuần, tháng công của chuyên gia."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ mô hình gánh phần việc đó.",
+                "Lá chắn mỏng đi thấy rõ."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "OpenAI tính tác động bằng độ tin cậy",
+                "nhân số hệ thống nhân tầm quan trọng."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Độ tin cậy khai thác"
+                  },
+                  {
+                    "label": "Số hệ thống trên mạng"
+                  },
+                  {
+                    "label": "Tầm quan trọng"
+                  }
+                ],
+                "unit": "",
+                "title": "Ba yếu tố của tác động"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ba thứ nhân với nhau.",
+                "Thứ đầu tiên vừa tăng vọt."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "OpenAI khuyên đưa kiểm thử có AI",
+                "vào khâu phân loại lỗ hổng."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và nâng điểm CVSS khi bằng chứng",
+                "cho thấy dễ khai thác hơn."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "CVSS scoring system FIRST"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn làm bảo mật hay vận hành server?",
+                "Danh sách vá của bạn có thể đã lỗi thời."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chữ khó khai thác",
+                "không còn là lý do để hoãn."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình đứng về phía vá sớm.",
+                "GPT-6 Cyber thành công mọi lần thử."
+              ],
+              "variant": "numeral",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": 6,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn xếp hạng vá theo điểm số cũ,",
+                "hay theo khả năng bị khai thác thật?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú sốc",
+              "card_start": 0
+            },
+            {
+              "label": "Lỗ hổng",
+              "card_start": 3
+            },
+            {
+              "label": "Vì sao khó",
+              "card_start": 6
+            },
+            {
+              "label": "Bước ngoặt",
+              "card_start": 15
+            },
+            {
+              "label": "Lá chắn mỏng đi",
+              "card_start": 25
+            },
+            {
+              "label": "Bạn cần làm gì",
+              "card_start": 30
+            }
+          ]
+        },
+        "script_path": "output/2026-12-16/2026-12-16-morning-dynamic-weird-machine-programming/video/script.json",
+        "script_msg_id": 1787,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
     }
   }
 }
