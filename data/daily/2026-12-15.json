@@ -733,7 +733,7 @@
       }
     },
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "style": "white-rail",
