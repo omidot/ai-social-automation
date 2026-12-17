@@ -778,7 +778,7 @@
       }
     },
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "PerfectTed is making AI everyone’s advantage",
       "style": "white-bar",
