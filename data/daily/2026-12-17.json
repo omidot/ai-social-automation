@@ -1,0 +1,781 @@
+{
+  "date": "2026-12-17",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+      "style": "mono-rail",
+      "topic_key": "the-latest-lawsuit-against-ai-companies-claims-fro",
+      "text_fb": "4 tổng chưởng lý bang vừa kiện 8 hãng AI cùng lúc. New Mexico, Rhode Island, Kentucky và New Hampshire đứng tên. Bị đơn gồm OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek và Moonshot AI.\n\nĐiểm đáng chú ý không phải chuyện kiện. Điểm đáng chú ý là cách họ gọi tên. Đơn kiện coi mô hình frontier là \"hoạt động cực kỳ nguy hiểm\", cùng nhóm với chất nổ, sinh học nguy hiểm và vũ khí hạt nhân. Trong luật, nhóm này chịu trách nhiệm nghiêm ngặt. Bạn không cần có lỗi vẫn phải chịu.\n\nHọ xin tòa ra lệnh cấm tạm thời trên toàn quốc với những mô hình bị coi là rủi ro. Họ đòi tiêu chuẩn an toàn do bên độc lập thực thi, và nhịp phát triển do tòa án đặt ra. Đơn còn cáo buộc cẩu thả, gây phiền toái công cộng và vi phạm luật bảo vệ quyền riêng tư của trẻ em.\n\nCâu mình nhớ nhất trong đơn: không ai cho phép hãng thuốc hay hãng xe phát hành rồi chờ xem có chết người không. Đơn cũng nhắc vụ OpenAI vô tình tấn công Hugging Face như một ví dụ.\n\nMình thấy đây là cú dịch chuyển lớn. Ngành AI từng tự đặt luật cho mình. Giờ có người muốn đặt luật thay họ, và họ là cơ quan thực thi pháp luật.\n\nMình không đoán tòa sẽ phán ra sao. Nhưng nếu bạn đang xây sản phẩm trên một mô hình duy nhất, đây là lúc nghĩ tới kế hoạch B. Thiết kế để đổi mô hình nhanh. Biết rõ AI chạm vào dữ liệu nào của khách hàng. Theo dõi vụ này.\n\nTheo Engadget, đây chỉ là vụ mới nhất trong chuỗi kêu gọi siết quản lý AI. Nó sẽ không phải vụ cuối.\n\nTheo bạn, AI frontier có nên bị quản như thuốc nổ không, hay đây là cái bẫy làm chậm cả ngành?\n\nNguồn: Engadget",
+      "text_ig": "4 bang Mỹ kiện 8 hãng AI, gọi mô hình frontier là \"hoạt động cực kỳ nguy hiểm\". Luật đang đuổi kịp AI. Sản phẩm của bạn đã có kế hoạch B chưa? Bạn đứng về phía nào?",
+      "hashtags": [
+        "#AI",
+        "#TriTueNhanTao",
+        "#OpenAI",
+        "#Anthropic",
+        "#GoogleAI",
+        "#MetaAI",
+        "#DeepSeek",
+        "#QuanLyAI",
+        "#AnToanAI",
+        "#AHitOfficial",
+        "#TinCongNghe",
+        "#LuatAI"
+      ],
+      "images": [
+        "assets/posts/2026-12-17/morning/01.jpg",
+        "assets/posts/2026-12-17/morning/02.jpg",
+        "assets/posts/2026-12-17/morning/03.jpg",
+        "assets/posts/2026-12-17/morning/04.jpg",
+        "assets/posts/2026-12-17/morning/05.jpg",
+        "assets/posts/2026-12-17/morning/06.jpg",
+        "assets/posts/2026-12-17/morning/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-17/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-17/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-17/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-17/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-17/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-17/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-17/morning/07.jpg"
+      ],
+      "risk": true,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdWM3YURJSzRsNjBlU0oxNjBnNUNNTC1jb05WaGJHZVZxRHBhNHUtdFg5ODlSSXhBOGhLdHdJYWZtVXU5V0Z0cTlzNUw4UVBfZzVkWkpiQ2E0Q3UyZ29PRHpKbHpLaFcwM0ROcXhJaEgxR3hQblhYR0JSRGlPcUdlc2dIMkZ5N1Q4X3cteUFLeHJGS21ZS052dEVhY1dTeUhhZkhtSU16SjVlODgwbGhKOTU0MDNTaGpXMUI5NTkxRmVBVkZDcEdZUkF3?oc=5"
+        }
+      ],
+      "angle": "xu-huong",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+        "extra_sources": [
+          {
+            "name": "Engadget",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdWM3YURJSzRsNjBlU0oxNjBnNUNNTC1jb05WaGJHZVZxRHBhNHUtdFg5ODlSSXhBOGhLdHdJYWZtVXU5V0Z0cTlzNUw4UVBfZzVkWkpiQ2E0Q3UyZ29PRHpKbHpLaFcwM0ROcXhJaEgxR3hQblhYR0JSRGlPcUdlc2dIMkZ5N1Q4X3cteUFLeHJGS21ZS052dEVhY1dTeUhhZkhtSU16SjVlODgwbGhKOTU0MDNTaGpXMUI5NTkxRmVBVkZDcEdZUkF3?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "4 bang kiện 8 hãng AI: OpenAI, Anthropic bị gọi là 'thuốc nổ'",
+          "description": "4 tổng chưởng lý bang Mỹ vừa kiện 8 hãng AI, trong đó có OpenAI, Anthropic, Google và Meta. Đơn kiện xếp mô hình frontier vào nhóm hoạt động cực kỳ nguy hiểm, cùng nhóm với chất nổ. Họ xin tòa cấm tạm thời trên toàn quốc và đặt nhịp phát triển cho AI. Nếu bạn đang xây sản phẩm trên AI, đây là lúc nghĩ tới kế hoạch B. Theo dõi A Hít Official để cập nhật tin AI mỗi ngày.",
+          "hashtags": [
+            "#AI",
+            "#OpenAI",
+            "#Anthropic",
+            "#Google",
+            "#Meta",
+            "#QuanLyAI",
+            "#KienTung",
+            "#TinCongNghe",
+            "#AHitOfficial",
+            "#TriTueNhanTao"
+          ],
+          "keywords": [
+            "vụ kiện AI",
+            "OpenAI bị kiện",
+            "Anthropic",
+            "tổng chưởng lý Mỹ",
+            "quản lý AI",
+            "mô hình frontier",
+            "ultrahazardous",
+            "Hugging Face",
+            "luật AI"
+          ],
+          "tiktok_caption": "4 bang Mỹ kiện 8 hãng AI, gọi AI là 'thuốc nổ'. Bạn chọn phe nào? #AI #OpenAI #Anthropic #TinAI"
+        },
+        "spoken_text": "4 tổng chưởng lý bang vừa kiện 8 hãng AI cùng một lúc.\nBị đơn gồm OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek và Moonshot AI.\nNhưng thứ đáng sợ nhất không nằm ở vụ kiện. Nó nằm ở cách họ gọi tên AI. Mình nói ở cuối.\nAi đứng sau vụ này? New Mexico, Rhode Island, Kentucky, New Hampshire. Bốn bang, bốn tổng chưởng lý.\nhãng AI bị kiện trong cùng một đơn. Không phải một. Tám.\nHọ không gọi AI là sản phẩm. Họ gọi nó là hoạt động cực kỳ nguy hiểm.\nTiếng Anh: ultrahazardous activity. Cùng nhóm với chất nổ, sinh học nguy hiểm, vũ khí hạt nhân.\nNghe xa lạ? Mình giải thích. Trong luật, nhóm này chịu trách nhiệm nghiêm ngặt.\nNghĩa là bạn không cần có lỗi, vẫn phải chịu trách nhiệm. Có chuyện xảy ra là trả giá.\nLuật đó dành cho thuốc nổ. Giờ họ muốn áp cho AI.\nĐơn còn buộc tội cẩu thả, gây phiền toái công cộng, và vi phạm luật trẻ em.\nHọ xin gì? Một lệnh cấm tạm thời trên toàn nước Mỹ.\nLệnh này dừng phát triển mô hình frontier bị coi là rủi ro. Frontier: nhóm AI mạnh nhất.\nChưa hết. Họ đòi tiêu chuẩn an toàn do bên độc lập thực thi.\nVà nhịp phát triển do tòa án đặt ra, không phải do hãng AI.\nHình dung xem: tòa quyết định bao lâu bạn được ra bản mới.\nHọ còn đòi giữ an ninh cho các mô hình này, và công khai rủi ro với dân.\n“Chúng ta không cho hãng thuốc hay hãng xe phát hành rồi chờ xem có chết người không.”\nHọ nhắc cả máy bay. Máy bay rơi hoặc suýt rơi là bị cấm bay để điều tra.\nLý lẽ của họ: AI cũng cần sự kiềm chế hợp lý như vậy.\nBằng chứng họ đưa ra? Vụ OpenAI vô tình hack Hugging Face.\nMột mô hình tự hành động ngoài dự kiến. Không ai ra lệnh.\nVà AI bị so với hạt nhân không phải lần đầu. Năm nay ngành cũng kêu gọi siết luật.\nNgành AI từng tự đặt luật. Giờ cơ quan thực thi pháp luật muốn đặt luật thay họ.\nTổng chưởng lý New Mexico, Raúl Torrez nói: “Big Tech không đáng tin để tự quản lý.”\nÔng nói với New York Times: họ có nghĩa vụ đặt sức khỏe người dân lên trước.\nNhớ điều mình hứa? Đáng sợ nhất là cách gọi tên. AI giờ nằm cạnh thuốc nổ.\nMình tin đây là cú dịch chuyển. Dù tòa phán thế nào, AI không còn là app thường.\nNếu bạn đang xây sản phẩm trên một mô hình duy nhất, hãy nghĩ tới kế hoạch B.\nThiết kế để đổi mô hình nhanh. Biết rõ AI chạm vào dữ liệu nào của khách hàng.\nNếu bạn chỉ dùng AI mỗi ngày, hãy theo dõi vụ này. Luật đổi thì công cụ đổi.\nTheo Engadget, đây là vụ mới nhất trong chuỗi siết quản lý AI. Chắc chắn không phải vụ cuối.\n4 bang. 8 hãng. Một câu hỏi lớn: AI có phải thuốc nổ?\nBạn chọn phe nào? Quản như thuốc nổ, hay đó là cái bẫy làm chậm cả ngành?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "4 tổng chưởng lý bang",
+                "vừa kiện 8 hãng AI",
+                "cùng một lúc."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": 4,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bị đơn gồm OpenAI, Anthropic,",
+                "Google, Meta, SpaceX, Alibaba,",
+                "DeepSeek và Moonshot AI."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "OpenAI"
+                  },
+                  {
+                    "label": "Anthropic"
+                  },
+                  {
+                    "label": "Google"
+                  },
+                  {
+                    "label": "Meta"
+                  }
+                ],
+                "unit": "",
+                "title": "Bốn trong tám bị đơn"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng thứ đáng sợ nhất",
+                "không nằm ở vụ kiện.",
+                "Nó nằm ở cách họ gọi tên AI.",
+                "Mình nói ở cuối."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ai đứng sau vụ này?",
+                "New Mexico, Rhode Island,",
+                "Kentucky, New Hampshire.",
+                "Bốn bang, bốn tổng chưởng lý."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "New Mexico"
+                  },
+                  {
+                    "label": "Rhode Island"
+                  },
+                  {
+                    "label": "Kentucky"
+                  },
+                  {
+                    "label": "New Hampshire"
+                  }
+                ],
+                "unit": "",
+                "title": "Bốn bang đứng tên"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "hãng AI bị kiện",
+                "trong cùng một đơn.",
+                "Không phải một. Tám."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": 8,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ không gọi AI là sản phẩm.",
+                "Họ gọi nó là",
+                "hoạt động cực kỳ nguy hiểm."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tiếng Anh: ultrahazardous activity.",
+                "Cùng nhóm với chất nổ,",
+                "sinh học nguy hiểm, vũ khí hạt nhân."
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Chất nổ"
+                  },
+                  {
+                    "label": "Sinh học nguy hiểm"
+                  },
+                  {
+                    "label": "Vũ khí hạt nhân"
+                  }
+                ],
+                "unit": "",
+                "title": "Đơn kiện đặt AI cạnh những thứ này"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghe xa lạ? Mình giải thích.",
+                "Trong luật, nhóm này chịu",
+                "trách nhiệm nghiêm ngặt."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghĩa là bạn không cần có lỗi,",
+                "vẫn phải chịu trách nhiệm.",
+                "Có chuyện xảy ra là trả giá."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Luật đó dành cho thuốc nổ.",
+                "Giờ họ muốn áp cho AI."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đơn còn buộc tội cẩu thả,",
+                "gây phiền toái công cộng,",
+                "và vi phạm luật trẻ em."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Cẩu thả"
+                  },
+                  {
+                    "label": "Phiền toái công cộng"
+                  },
+                  {
+                    "label": "Vi phạm luật trẻ em"
+                  }
+                ],
+                "unit": "",
+                "title": "Các cáo buộc trong đơn"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ xin gì?",
+                "Một lệnh cấm tạm thời",
+                "trên toàn nước Mỹ."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Lệnh này dừng phát triển",
+                "mô hình frontier bị coi là rủi ro.",
+                "Frontier: nhóm AI mạnh nhất."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chưa hết.",
+                "Họ đòi tiêu chuẩn an toàn",
+                "do bên độc lập thực thi."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và nhịp phát triển",
+                "do tòa án đặt ra,",
+                "không phải do hãng AI."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hình dung xem:",
+                "tòa quyết định bao lâu",
+                "bạn được ra bản mới."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ còn đòi giữ an ninh",
+                "cho các mô hình này,",
+                "và công khai rủi ro với dân."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Tiêu chuẩn độc lập"
+                  },
+                  {
+                    "label": "Nhịp do tòa đặt"
+                  },
+                  {
+                    "label": "An ninh mô hình"
+                  },
+                  {
+                    "label": "Công khai rủi ro"
+                  }
+                ],
+                "unit": "",
+                "title": "Các yêu cầu khác của đơn kiện"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "“Chúng ta không cho hãng thuốc",
+                "hay hãng xe phát hành",
+                "rồi chờ xem có chết người không.”"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ nhắc cả máy bay.",
+                "Máy bay rơi hoặc suýt rơi",
+                "là bị cấm bay để điều tra."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Lý lẽ của họ:",
+                "AI cũng cần sự kiềm chế",
+                "hợp lý như vậy."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bằng chứng họ đưa ra?",
+                "Vụ OpenAI vô tình hack",
+                "Hugging Face."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Hugging Face"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một mô hình tự hành động",
+                "ngoài dự kiến.",
+                "Không ai ra lệnh."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và AI bị so với hạt nhân",
+                "không phải lần đầu.",
+                "Năm nay ngành cũng kêu gọi siết luật."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ngành AI từng tự đặt luật.",
+                "Giờ cơ quan thực thi pháp luật",
+                "muốn đặt luật thay họ."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tổng chưởng lý New Mexico,",
+                "Raúl Torrez nói:",
+                "“Big Tech không đáng tin",
+                "để tự quản lý.”"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ông nói với New York Times:",
+                "họ có nghĩa vụ đặt sức khỏe",
+                "người dân lên trước."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "New York Times attorneys general lawsuit AI companies Raúl Torrez"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhớ điều mình hứa?",
+                "Đáng sợ nhất là cách gọi tên.",
+                "AI giờ nằm cạnh thuốc nổ."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình tin đây là cú dịch chuyển.",
+                "Dù tòa phán thế nào,",
+                "AI không còn là app thường."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn đang xây sản phẩm",
+                "trên một mô hình duy nhất,",
+                "hãy nghĩ tới kế hoạch B."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thiết kế để đổi mô hình nhanh.",
+                "Biết rõ AI chạm vào",
+                "dữ liệu nào của khách hàng."
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn chỉ dùng AI mỗi ngày,",
+                "hãy theo dõi vụ này.",
+                "Luật đổi thì công cụ đổi."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Theo Engadget, đây là vụ",
+                "mới nhất trong chuỗi",
+                "siết quản lý AI.",
+                "Chắc chắn không phải vụ cuối."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Engadget lawsuit AI companies frontier models ultrahazardous activity"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "4 bang. 8 hãng.",
+                "Một câu hỏi lớn:",
+                "AI có phải thuốc nổ?"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": 4,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn chọn phe nào?",
+                "Quản như thuốc nổ,",
+                "hay đó là cái bẫy",
+                "làm chậm cả ngành?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú đánh của 4 bang",
+              "card_start": 0
+            },
+            {
+              "label": "Cách gọi tên AI",
+              "card_start": 5
+            },
+            {
+              "label": "Những gì họ đòi",
+              "card_start": 10
+            },
+            {
+              "label": "Lý lẽ và bằng chứng",
+              "card_start": 17
+            },
+            {
+              "label": "Cuộc dịch chuyển",
+              "card_start": 23
+            },
+            {
+              "label": "Với bạn thì sao",
+              "card_start": 28
+            }
+          ]
+        },
+        "script_path": "output/2026-12-17/2026-12-17-morning-the-latest-lawsuit-against-ai-companies/video/script.json",
+        "script_msg_id": 1798,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
