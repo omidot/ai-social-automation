@@ -776,6 +776,816 @@
           "tiktok": null
         }
       }
+    },
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "style": "white-bar",
+      "topic_key": "perfectted-is-making-ai-everyones-advantage",
+      "text_fb": "PerfectTed vừa ghi nhận hơn 84.000 lượt tương tác ChatGPT trong năm 2026 và chuẩn bị cán mốc 100 triệu USD ARR. Con số này không đến từ việc họ ép nhân viên dùng AI, mà đến từ một cú chuyển dịch tư duy tận gốc.\n\nĐa số doanh nghiệp ngoài kia mua tài khoản ChatGPT về rồi bỏ xó. Họ xem AI chỉ là công cụ viết lách phụ trợ. PerfectTed làm ngược lại. Co-founder Marisa Poster dùng ChatGPT như một đối tác phản biện quyết định kinh doanh. Họ thành lập hẳn đội ngũ AI nội bộ để giúp nhân sự nhìn nhận công việc không phải là một danh sách nhiệm vụ cần làm, mà là danh sách bài toán cần giải.\n\nTừ việc biến phác thảo tay của quản lý cung ứng thành bản vẽ kỹ thuật gửi nhà sản xuất, đến việc tích hợp OpenAI API giúp giải phóng 600 giờ cho đội ngũ sự kiện. Thời gian lên chiến dịch tiếp thị của họ rút ngắn từ vài tháng xuống chỉ còn vài tuần.\n\nNếu bạn vẫn đang nghĩ AI là thứ dành riêng cho dân công nghệ, bạn đang tự ngáng đường chính mình. Yếu tố quyết định không nằm ở công cụ mạnh thế nào, mà ở chỗ bạn có dám trao quyền cho nhân sự dùng AI giải quyết bài toán thực tế hay không.\n\nDoanh nghiệp của bạn đã sẵn sàng biến từng nhân sự thành một người giải quyết bài toán bằng AI chưa?\n\nNguồn: OpenAI Blog",
+      "text_ig": "PerfectTed cán mốc 84.000 lượt dùng ChatGPT và giải phóng 600 giờ làm việc bằng cách thay đổi tư duy: biến công việc thành danh sách bài toán cần giải. Bạn đã sẵn sàng áp dụng AI thực chiến chưa?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#OpenAI",
+        "#ChatGPT",
+        "#PerfectTed",
+        "#UngDungAI",
+        "#TietKiemThoiGian",
+        "#AIForBusiness",
+        "#TuDuyCongNghe",
+        "#ChuyenDoiSo",
+        "#AIAutomation"
+      ],
+      "images": [
+        "assets/posts/2026-12-17/evening/01.jpg",
+        "assets/posts/2026-12-17/evening/02.jpg",
+        "assets/posts/2026-12-17/evening/03.jpg",
+        "assets/posts/2026-12-17/evening/04.jpg",
+        "assets/posts/2026-12-17/evening/05.jpg",
+        "assets/posts/2026-12-17/evening/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-17/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-17/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-17/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-17/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-17/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-17/evening/06.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/business/customer-stories/perfectted"
+        }
+      ],
+      "angle": "chuyen-thuc-chien",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://openai.com/business/customer-stories/perfectted",
+        "extra_sources": null,
+        "meta": {
+          "title": "Marisa Poster và bí quyết PerfectTed chạm mốc 100M ARR nhờ ChatGPT",
+          "description": "Cách thương hiệu trà matcha PerfectTed tận dụng OpenAI API và ChatGPT để giải phóng 600 giờ làm việc và đưa quy mô doanh số hướng mốc 100 triệu USD. Đã đến lúc bạn thay đổi tư duy ứng dụng AI từ nhiệm vụ sang giải quyết bài toán thực tế. Đăng ký kênh A Hít Official để cập nhật những chiến lược công nghệ thực chiến mới nhất!",
+          "hashtags": [
+            "#AHitOfficial",
+            "#PerfectTed",
+            "#ChatGPT",
+            "#OpenAI",
+            "#AIInBusiness",
+            "#Automation",
+            "#TriThucCongNghe",
+            "#KinhDoanh2026",
+            "#ThucChienAI"
+          ],
+          "keywords": [
+            "PerfectTed",
+            "Marisa Poster",
+            "ChatGPT",
+            "OpenAI API",
+            "ứng dụng AI doanh nghiệp",
+            "A Hít Official",
+            "tự động hóa công việc",
+            "Codex OpenAI"
+          ],
+          "tiktok_caption": "Marisa Poster đưa PerfectTed chạm mốc 100M ARR nhờ 84.000 tương tác ChatGPT. Bạn đã dùng AI đúng cách chưa? #AHitOfficial #PerfectTed #ChatGPT #OpenAI"
+        },
+        "spoken_text": "Marisa Poster đưa PerfectTed chạm mốc 100 triệu USD nhờ 84.000 lượt dùng ChatGPT.\nNhưng bí quyết thật không nằm ở công cụ. Một quyết định ở phút cuối sẽ làm bạn giật mình.\nHầu hết doanh nghiệp ngoài kia mua tài khoản AI về rồi bỏ xó.\nHọ nghĩ AI chỉ là công cụ viết lách hoặc gõ câu lệnh linh tinh.\nPerfectTed làm ngược lại hoàn toàn.\nVới 90 nhân sự, họ phủ sản phẩm tới 50.000 điểm bán trên 50 quốc gia.\nMọi chuyện bắt đầu khi co-founder Marisa Poster chỉ có 4 ngày chuẩn bị cho một sự kiện.\nBà muốn một gian trưng bày chưa từng tồn tại.\nThay vì thuê đơn vị ngoài, Marisa thu âm giọng nói gửi thẳng vào ChatGPT.\nTừ ý tưởng thô, AI tạo ra thiết kế 3D và file in hoàn chỉnh.\nGian hàng thành công rực rỡ ngay tại văn phòng Shoreditch.\nMarisa không xem AI là phần mềm gõ văn bản.\nBà dùng AI như một đối tác phản biện kinh doanh.\nHọ tuyển James Fewz về làm Head of AI.\nJames buộc mọi nhân sự mới phải giải một bài toán thực tế bằng công nghệ ngay tuần đầu.\nNhân sự không nhìn công việc như một danh sách nhiệm vụ.\nHọ nhìn công việc như một danh sách bài toán cần giải quyết.\n10% nhân sự công ty trở thành những thủ lĩnh tự động hóa nội bộ.\nBạn có đang trao quyền cho nhân viên làm điều này?\nNhìn vào đội tiếp thị của Kelly Shaw.\nTrước đây, một chiến dịch tiếp thị lớn mất hàng tháng trời.\nMột kịch bản chụp ảnh cần tới 100 hình mẫu về góc quay và ánh sáng.\nNhờ ChatGPT dựng bản phác thảo, rào cản sáng tạo bị phá bỏ hoàn toàn.\nThời gian triển khai rút ngắn từ vài tháng xuống chỉ còn vài tuần.\nChưa dừng lại ở đó.\nJames Dyer, quản lý cung ứng, vẽ phác thảo quà tặng bằng tay.\nAI chuyển nét vẽ vụng về đó thành bản vẽ kỹ thuật chuẩn gửi thẳng cho nhà sản xuất.\nNhưng điểm nổ thực sự nằm ở đội sự kiện.\nKỹ sư Fi Varotsi dùng OpenAI API và Codex xây dựng hệ thống tự động.\nAI tự phân tích dữ liệu, đề xuất chọn sự kiện và số lượng sản phẩm gửi đi.\nKết quả: 600 giờ làm việc được trả lại cho đội ngũ.\nĐây chính là câu trả lời cho lời hứa ở đầu video.\nHọ không tự động hóa để sa thải nhân viên.\nHọ giải phóng nhân sự khỏi việc chân tay để chuẩn bị đổ bộ thị trường Mỹ vào tháng 1 năm 2027.\nNếu bạn là người làm sản phẩm hoặc quản lý doanh nghiệp...\nCông cụ AI mạnh đến đâu không quyết định chiến thắng.\nCách bạn thay đổi tư duy của từng nhân sự mới mới là chìa khóa.\nQuay lại con số 84.000 lượt dùng ở ngay đầu video.\nBạn chọn tiếp tục đứng nhìn hay biến từng nhân viên thành người giải toán cùng AI?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Marisa Poster đưa PerfectTed",
+                "chạm mốc 100 triệu USD",
+                "nhờ 84.000 lượt dùng ChatGPT."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Tương tác AI 2026",
+                    "value": 84000
+                  },
+                  {
+                    "label": "Mục tiêu ARR ($)",
+                    "value": 100000000
+                  }
+                ],
+                "unit": "",
+                "title": "Cột mốc kinh doanh 2026"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng bí quyết thật",
+                "không nằm ở công cụ.",
+                "Một quyết định ở phút cuối",
+                "sẽ làm bạn giật mình."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hầu hết doanh nghiệp ngoài kia",
+                "mua tài khoản AI về",
+                "rồi bỏ xó."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ nghĩ AI",
+                "chỉ là công cụ viết lách",
+                "hoặc gõ câu lệnh linh tinh."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "PerfectTed làm ngược lại hoàn toàn."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Với 90 nhân sự,",
+                "họ phủ sản phẩm tới",
+                "50.000 điểm bán",
+                "trên 50 quốc gia."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "hbar",
+                "items": [
+                  {
+                    "label": "Số điểm bán",
+                    "value": 50000
+                  },
+                  {
+                    "label": "Số quốc gia",
+                    "value": 50
+                  }
+                ],
+                "unit": "",
+                "title": "Quy mô phủ sóng toàn cầu"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mọi chuyện bắt đầu khi",
+                "co-founder Marisa Poster",
+                "chỉ có 4 ngày chuẩn bị",
+                "cho một sự kiện."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": 4,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bà muốn một gian trưng bày",
+                "chưa từng tồn tại."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thay vì thuê đơn vị ngoài,",
+                "Marisa thu âm giọng nói",
+                "gửi thẳng vào ChatGPT."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "ChatGPT voice note 3D design display stage PerfectTed"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Từ ý tưởng thô,",
+                "AI tạo ra thiết kế 3D",
+                "và file in hoàn chỉnh."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Gian hàng thành công rực rỡ",
+                "ngay tại văn phòng Shoreditch."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Marisa không xem AI",
+                "là phần mềm gõ văn bản."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bà dùng AI như một",
+                "đối tác phản biện kinh doanh."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ tuyển James Fewz",
+                "về làm Head of AI."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Tools"
+                  },
+                  {
+                    "label": "Training"
+                  },
+                  {
+                    "label": "Governance"
+                  }
+                ],
+                "unit": "",
+                "title": "Mô hình triển khai AI"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "James buộc mọi nhân sự mới",
+                "phải giải một bài toán thực tế",
+                "bằng công nghệ ngay tuần đầu."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhân sự không nhìn công việc",
+                "như một danh sách nhiệm vụ."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ nhìn công việc",
+                "như một danh sách bài toán",
+                "cần giải quyết."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "10% nhân sự công ty",
+                "trở thành những thủ lĩnh",
+                "tự động hóa nội bộ."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "gauge",
+                "items": [
+                  {
+                    "label": "Hiện tại (%)",
+                    "value": 10
+                  },
+                  {
+                    "label": "Mục tiêu (%)",
+                    "value": 100
+                  }
+                ],
+                "unit": "",
+                "title": "Tỷ lệ thủ lĩnh tự động hóa nội bộ"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn có đang trao quyền",
+                "cho nhân viên làm điều này?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhìn vào đội tiếp thị",
+                "của Kelly Shaw."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trước đây,",
+                "một chiến dịch tiếp thị lớn",
+                "mất hàng tháng trời."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một kịch bản chụp ảnh",
+                "cần tới 100 hình mẫu",
+                "về góc quay và ánh sáng."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": 100,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhờ ChatGPT dựng bản phác thảo,",
+                "rào cản sáng tạo",
+                "bị phá bỏ hoàn toàn."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thời gian triển khai",
+                "rút ngắn từ vài tháng",
+                "xuống chỉ còn vài tuần."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Trước AI (12 tuần)",
+                    "value": 12
+                  },
+                  {
+                    "label": "Sau AI (2 tuần)",
+                    "value": 2
+                  }
+                ],
+                "unit": "",
+                "title": "Thời gian triển khai chiến dịch marketing"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chưa dừng lại ở đó."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "James Dyer, quản lý cung ứng,",
+                "vẽ phác thảo quà tặng bằng tay."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "AI chuyển nét vẽ vụng về đó",
+                "thành bản vẽ kỹ thuật chuẩn",
+                "gửi thẳng cho nhà sản xuất."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "OpenAI ChatGPT technical drawing sketches supplier"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng điểm nổ thực sự",
+                "nằm ở đội sự kiện."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kỹ sư Fi Varotsi dùng",
+                "OpenAI API và Codex",
+                "xây dựng hệ thống tự động."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "OpenAI API Codex event automation"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "AI tự phân tích dữ liệu,",
+                "đề xuất chọn sự kiện",
+                "và số lượng sản phẩm gửi đi."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kết quả: 600 giờ làm việc",
+                "được trả lại cho đội ngũ."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": 600,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đây chính là câu trả lời",
+                "cho lời hứa ở đầu video."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ không tự động hóa",
+                "để sa thải nhân viên."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ giải phóng nhân sự",
+                "khỏi việc chân tay",
+                "để chuẩn bị đổ bộ thị trường Mỹ",
+                "vào tháng 1 năm 2027."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "PerfectTed US retail launch January 2027"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn là người làm sản phẩm",
+                "hoặc quản lý doanh nghiệp..."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Công cụ AI mạnh đến đâu",
+                "không quyết định chiến thắng."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cách bạn thay đổi tư duy",
+                "của từng nhân sự mới",
+                "mới là chìa khóa."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Quay lại con số 84.000 lượt dùng",
+                "ở ngay đầu video."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": 84000,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn chọn tiếp tục đứng nhìn",
+                "hay biến từng nhân viên",
+                "thành người giải toán cùng AI?"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú sốc 100 triệu USD",
+              "card_start": 0
+            },
+            {
+              "label": "Gian hàng 3D trong 4 ngày",
+              "card_start": 6
+            },
+            {
+              "label": "Tư duy giải toán",
+              "card_start": 12
+            },
+            {
+              "label": "Rút ngắn chiến dịch",
+              "card_start": 19
+            },
+            {
+              "label": "Bí mật 600 giờ giải phóng",
+              "card_start": 27
+            },
+            {
+              "label": "Bài học thực chiến",
+              "card_start": 34
+            }
+          ]
+        },
+        "script_path": "output/2026-12-17/2026-12-17-evening-perfectted-is-making-ai-everyones-advant/video/script.json",
+        "script_msg_id": 1807,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
     }
   }
 }
