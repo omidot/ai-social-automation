@@ -2,7 +2,7 @@
   "date": "2026-12-17",
   "posts": {
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
       "style": "mono-rail",
