@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-18",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "style": "navy-bar",
+      "topic_key": "fine-tuning-nvidia-nemotron-3-5-decision-for-model",
+      "text_fb": "Một lần chạy xử lý task fix-git: chi phí từ 0,22 đô xuống 0,08 đô. Giảm 65%. Mà agent vẫn giải xong task.\n\nĐó là kết quả NVIDIA mô tả khi dùng Nemotron 3.5 Decision để quyết định lúc nào nên đổi model giữa chừng. Mô hình mạnh bắt đầu task, tìm ra vấn đề. Sau đó mô hình rẻ hơn làm nốt phần còn lại.\n\nCon số tổng thể: trên Terminal-Bench 2.1, chi phí API giảm 44,2% với tỷ lệ giải gần như giữ nguyên. Trên DeepSWE 1.1, giảm 39,0%, đổi lại tỷ lệ giải thấp hơn 2,95 điểm phần trăm. Mình thích việc họ nói rõ cái giá phải trả, vì đó mới là cách đọc một con số đúng.\n\nBài học mình rút ra: phần đắt nhất của một agent là lúc nó còn chưa biết mình đang tìm gì. Khi đã rõ hướng đi, việc còn lại thường là làm theo. Trả giá model mạnh cho cả hai giai đoạn là lãng phí.\n\nCách họ dạy bộ quyết định cũng đáng để ý. Một model lớn đóng vai thầy, xem lại từng lượt chạy và đánh dấu điểm sớm nhất mà model nhỏ có thể tiếp quản. Nemotron chỉ được nhìn lịch sử có sẵn tại thời điểm đó, như khi chạy thật. Độ khớp với thầy tăng từ 76,00% lên 86,95%.\n\nMột lưu ý quan trọng: điểm READY không phải xác suất đúng. Đó là ngưỡng bạn phải tự chỉnh trên khối lượng việc của chính mình.\n\nNếu bạn đang trả tiền API cho agent code mỗi tháng, bạn có đang để model đắt nhất làm cả phần việc mà model rẻ làm được không?\n\nNguồn: Hugging Face",
+      "text_ig": "Một lần chạy: 0,22 đô xuống 0,08 đô, giảm 65%, task vẫn xong. NVIDIA dạy Nemotron 3.5 Decision biết lúc nào nên đổi sang model rẻ. Bạn có đang trả giá model đắt cho cả phần việc dễ không?",
+      "hashtags": [
+        "#AI",
+        "#AIAgents",
+        "#NVIDIA",
+        "#Nemotron",
+        "#LLM",
+        "#CodingAgent",
+        "#TiếtKiệmChiPhí",
+        "#HuggingFace",
+        "#Switchyard",
+        "#AHitOfficial"
+      ],
+      "images": [
+        "assets/posts/2026-12-18/morning/01.jpg",
+        "assets/posts/2026-12-18/morning/02.jpg",
+        "assets/posts/2026-12-18/morning/03.jpg",
+        "assets/posts/2026-12-18/morning/04.jpg",
+        "assets/posts/2026-12-18/morning/05.jpg",
+        "assets/posts/2026-12-18/morning/06.jpg",
+        "assets/posts/2026-12-18/morning/07.jpg",
+        "assets/posts/2026-12-18/morning/08.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/morning/07.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/morning/08.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+        },
+        {
+          "name": "PharmTech.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2hVQjlOVDRpNEdPUUxnVnFwYWxvM1Q4U3ZXUDA5OUJNZnVvWFBiZ1Z2dGR3eFdyYmtmdFBVVVFpZFd2bWJlN0FiUm1FVzVFeXMwUE1YMmFDOWtRVndWbVlJeExQQ25GbFQ5QjhXcG5LTHQyRFlPeEFxRVY5dS1iYXZyelhtMlJORzNIM2x5YkFMS1NZbXNNMWE4bw?oc=5"
+        },
+        {
+          "name": "Báo Dân trí",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRlREVVMtMnR2R2pGLTk4SnlWLUV2dGtxcXQwUXhFd2pPbkpFZlM5RmhfMVVoTHh2d2wza2otYXhMR0wzcTI3MG1QMTlreGhjQ1BueVppaTRyMDZfeXNMQXUzNC02X05CRnBxQmw1SGhzUDV2MlZIYm04el9TaE9BRW9wMmptR0FlVXNoRU04cDdMcVBnWkxzcTNUZklXUjVJLXpiZFRTeXo1M1gxV3FkQW9jaVk?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5STTkyY0lvVnExeEhKZUhJNmJwN1RrM0dBeGJCZ1M5OW55c3l6RFpyb2JmcXVpT2ZjTFFhR0swZmJXR3UtQ1dsZTNqeGpvUEZjRndzX2tpRDUtZWRLYTZrcFdlQXp3LVZSdzFaVEtKUHp0WWxjV2c?oc=5"
+        },
+        {
+          "name": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnhxaUVuLXlac3FLZ09uN25ET0ZWS1FZNzd0a3liSmZwalJvaGpkaGFyX3JmejZqSk0yc1NKRVkwN1g2eENlX19lMEk0emc5ejI2dFhKazc5eUFXMVZBaFpOMEVTUUVkWkg4RnNib3JtRkx4WWhBdnk4aVJ5ZmtmZ2Q2N2Y0eDFJdmVSLWZqcHBLenJaaGJvaHFSeUF6UHlTQlJHeEZoTlZ6MWZpNnlF?oc=5"
+        }
+      ],
+      "angle": "tin-nong"
+    }
+  }
+}
