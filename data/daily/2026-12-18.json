@@ -70,6 +70,67 @@
         }
       ],
       "angle": "tin-nong"
+    },
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "style": "warm-bar",
+      "topic_key": "thinking-machines-launches-its-real-time-ai-model-",
+      "text_fb": "Mira Murati vừa chính thức phát hành bản thử nghiệm Inkling — mô hình AI thời gian thực 410 tỷ tham số từ Thinking Machines Lab. Mô hình này vừa đạt 86,9 điểm speech-to-speech, vượt qua mốc 86,6 của Gemini 4 Live.\n\nNhưng câu chuyện ở đây không chỉ là điểm số. Điểm khác biệt nằm ở cách AI này tương tác với con người. Nếu bạn đang nghĩ AI chỉ là một ô chat gõ văn bản rồi chờ vài giây nhận câu trả lời, bạn đang đi sau thời đại. Inkling hoạt động liên tục, lắng nghe giọng nói, theo dõi màn hình và tự biết khi nào cần ngắt lời người dùng để hướng dẫn.\n\nTrong các demo thực tế, khi người dùng nói ra một ý tưởng, mô hình không dừng lại để xử lý. Nó vừa trò chuyện vừa chuyển việc nặng cho các agent ngầm. Một biểu đồ, một mô hình 3D và cả một trang web được tạo ra đồng thời ngay trong lúc cuộc hội thoại đang diễn ra.\n\nDù vẫn còn hạn chế như độ trễ 0,55 giây hay chỉ quét hình ảnh 1 lần mỗi giây trong bản demo 6 phút, nhưng hướng đi đã quá rõ ràng. Chiến trường AI tiếp theo là sự kết hợp giữa xử lý giọng nói, hình ảnh và khả năng hành động đa nhiệm cùng lúc.\n\nNếu doanh nghiệp hoặc sản phẩm của bạn vẫn đang phụ thuộc vào việc người dùng phải gõ prompt, bạn sắp bị thay thế bởi những trải nghiệm mượt mà hơn nhiều.\n\nBạn nghĩ giao diện giọng nói real-time có sớm thay thế hoàn toàn ô chat truyền thống không?\n\nNguồn: TechCrunch AI",
+      "text_ig": "Mira Murati tung Inkling 410 tỷ tham số, đạt 86,9 điểm voice benchmark. AI real-time không còn chờ bạn gõ prompt, mà chủ động lắng nghe và tạo web, mô hình 3D ngay khi bạn nói. Thời của ô chat text sắp khép lại. Bạn đã sẵn sàng chưa?",
+      "hashtags": [
+        "#ThinkingMachines",
+        "#MiraMurati",
+        "#InklingAI",
+        "#RealTimeAI",
+        "#VoiceAI",
+        "#GeminiLive",
+        "#AIResearch",
+        "#CongNgheAI",
+        "#AHitOfficial"
+      ],
+      "images": [
+        "assets/posts/2026-12-18/evening/01.jpg",
+        "assets/posts/2026-12-18/evening/02.jpg",
+        "assets/posts/2026-12-18/evening/03.jpg",
+        "assets/posts/2026-12-18/evening/04.jpg",
+        "assets/posts/2026-12-18/evening/05.jpg",
+        "assets/posts/2026-12-18/evening/06.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-18/evening/06.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc1NmS0hseXZ6dEVrUUljWUN6Y3dfWVBKS1BUVDdXTGNUWjRLUUx3bkxaQWpzQzc2cmRfT3JMVVN6emtJeXEweGMwZHB5eXpKVHdDSWlfVGQ1Vk5sMHVuVEVtQ09ZeW4xNjdsMjB4R3lzdnN1S2xMSkQ3NmUwaXZNY2xkdnA1WnI2c2dMblc3eVB4cXlhY2xoTWVVcXd6NWZ1YVIyRWh4SjVQc0pWQzktS0ZuMzYtUU9fS2VBaTdxRi1TTlp6elZmY0YxT2h5Zl9YVzk0RHBVNGJzWjJVa2c?oc=5"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5STTkyY0lvVnExeEhKZUhJNmJwN1RrM0dBeGJCZ1M5OW55c3l6RFpyb2JmcXVpT2ZjTFFhR0swZmJXR3UtQ1dsZTNqeGpvUEZjRndzX2tpRDUtZWRLYTZrcFdlQXp3LVZSdzFaVEtKUHp0WWxjV2c?oc=5"
+        },
+        {
+          "name": "AI Insider",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN1FDb1MwbU9kaGppWnd2cUxYaUJfY0ZnT0YzNVZUSUtIYlM0OFVha1luUzB3bjZTWjg0bTVuWkQ2VnFoOW1YY3J1N1VsVVBFaVpWRGhfbEUtWWlIV0R3WEx0VUFLLVRoT3BxbXR5c1ZxUlYySXc3dFhYYUNZbmtUTGpxTl9ESnlrQkJUaVBMMGtMZk9lTTBvd3BHUDlvR04wSnhJM3pBaTBHWlUwLXlBajVXczBxZFI4dWFVXzItNnE4QnA3TTg4cGVGc3pVd25fNldQczc4Ny0?oc=5"
+        },
+        {
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2czNkg0YlU3TnBFNW12aktvb21zV1V3bFJnYW95bEhBM0h2ODR3ZXQ1X2d4VnJJUl9QcGs1MExqal9zVWYtcG5CN3RLaTVqYkZVa2I0SE1rR2lHeFljMVR3VHJXYTZtb1JvdGJpYmxOM2NxSTBWaXlXMmFKMTJwc1dNZm1mZXdPUTNjY0ZlYWg1WkV6SXA0cy1vYktYNW1U?oc=5"
+        }
+      ],
+      "angle": "quan-diem"
     }
   }
 }
