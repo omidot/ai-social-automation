@@ -900,7 +900,7 @@
       }
     },
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
       "style": "white-split",
