@@ -2,7 +2,7 @@
   "date": "2026-12-19",
   "posts": {
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "style": "mono-bar",
