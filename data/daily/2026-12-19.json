@@ -898,6 +898,917 @@
           "tiktok": null
         }
       }
+    },
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "style": "white-split",
+      "topic_key": "beyond-the-bottleneck-rapid-ai-prototyping-with-mo",
+      "text_fb": "99,8% độ chính xác. Nghe như thiên tài. Thực ra mô hình đó chẳng bắt được một bình luận độc hại nào.\n\nĐây là ví dụ Google Research đưa ra khi giới thiệu Model Specializer, một hệ thống agent tự động thử nghiệm, giúp chuyên gia tự điều chỉnh mô hình AI trên dữ liệu của riêng họ. Trong bộ dữ liệu Civil Comments, bình luận độc hại chỉ chiếm dưới 0,2%. Cứ gắn nhãn \"an toàn\" cho tất cả là bạn đã được 99,8%. Điểm cao, giá trị bằng không.\n\nMình muốn nói thẳng một điều. Nhiều bạn nghĩ khó nhất của việc làm AI chuyên ngành là sức mạnh tính toán hoặc viết code. Mình không tin vậy. Khó nhất là phương pháp. Chia dữ liệu sai thì hồ sơ của cùng một bệnh nhân nằm ở cả tập huấn luyện lẫn tập kiểm tra. Chọn sai thước đo thì con số đẹp chỉ là lời nói dối. Và những lỗi này không báo lỗi. Chúng im lặng cho bạn một kết quả trông rất ổn.\n\nHệ thống của Google tự phát hiện mất cân bằng, bỏ accuracy, chọn macro-F1. Nó giữ nguyên các bản ghi của cùng một bệnh nhân với nhau. Với bài tóm tắt Cochrane, nó còn khuyên không nên huấn luyện lại, chỉ cần tối ưu prompt. Biết lúc nào không nên làm cũng là kỹ năng.\n\nCon số cần nhớ: trong mô phỏng với 13 bộ dữ liệu, hệ thống cải thiện ở 76% lượt chạy, trung bình +11,7 điểm phần trăm trên mô hình mở và +7,5 trên mô hình API. Mỗi lượt chạy mất trung bình dưới 1,5 giờ. Đây mới là môi trường mô phỏng, nên đừng vội coi nó là phép màu.\n\nBài học của mình: kiến thức ngành của bạn mới là thứ hiếm. Kỹ năng chạy thử nghiệm đang rẻ đi rất nhanh.\n\nBạn sẽ tin một agent tự quyết định cách đánh giá mô hình của bạn chứ?\n\nNguồn: Google Research",
+      "text_ig": "99,8% chính xác mà mô hình không bắt được bình luận độc hại nào. Google Research cho thấy nút thắt của AI chuyên ngành là phương pháp, không phải máy mạnh. Bạn có tin agent tự chọn thước đo cho mình không?",
+      "hashtags": [
+        "#AI",
+        "#GoogleResearch",
+        "#FineTuning",
+        "#LLM",
+        "#MachineLearning",
+        "#AIAgent",
+        "#DuLieu",
+        "#MedGemma",
+        "#Gemma",
+        "#AHitOfficial",
+        "#CongNgheAI",
+        "#TuDuyAI"
+      ],
+      "images": [
+        "assets/posts/2026-12-19/evening/01.jpg",
+        "assets/posts/2026-12-19/evening/02.jpg",
+        "assets/posts/2026-12-19/evening/03.jpg",
+        "assets/posts/2026-12-19/evening/04.jpg",
+        "assets/posts/2026-12-19/evening/05.jpg",
+        "assets/posts/2026-12-19/evening/06.jpg",
+        "assets/posts/2026-12-19/evening/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-19/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-19/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-19/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-19/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-19/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-19/evening/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-19/evening/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "Google Research",
+          "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+        },
+        {
+          "name": "Google Research",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUllOODlNcmN0Y1pPYzlZeVZYVWtucUtUNWhkOXFBTTU4OXpQbG9uTlRYb0xyT1A2eTBHWmp1akgzMU5UREdJaTVVeFgtSWNBdVE4bmRxajRFb0FGRW9INDl2XzRQOVRnNEU4QVdlVGxUSUVQQm0zdmlCVU5XY0tNeC1hOV9iZEs2d2lPZGRWcXlXYmJueF8zREpvdw?oc=5"
+        },
+        {
+          "name": "International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85Z3lReGt3cDBZM3lSU3dJbHNDSTVzWk1jNWNBdjJ3YkdybGlQT2lhakl4NDdXdkJsY2tfeGVQZV8xcnJuQ0xNN1hHdkpTbHk4blV5cW5XVm5CUUNtbnFNMHY1WW5mRTA?oc=5"
+        },
+        {
+          "name": "Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1YzeUJXd01jOFVNd1F6SXRsSVJ2NHFVNVM0UHFTcUxfa2FSZzRyQWMzZDVjYjdCN0RORVdfcHg3ckF4aG1vMlNsd3ZzcjVkZGpxcWs5ZDMtSVhmLTBSQk9JTURCVHlpWGRMMG8xQmFFV0NuMXRuQ3Z1X2NwUzNLWktXUUlkQWpKdjJPakdJTERyOXNET0Vlc3lqZk9ZRWlqV19hX2xVbGw0bjUzT1hVbllxTHF3cTNKa0VqUVNWMWxDWlE5YllCY2VUSHFFT01WOVRjTEo2cmRmRldsWnJxVUFiN3ZTS0lCRDhjQ3paRzZtUdIB9wFBVV95cUxOamdDdDZkVFF0d0xWZlFCNXVrdmh0RzJWZlR4ZFFWaVpRV05fSE5xcHJwZXNqMF9PZVpOTFItcnNIaS1USWJLMDllVGJaMXowOFhxeGlxMHJkak55RENVRnRYT1pubHVITkJoZnlQTnJUYkVOYk8zeTBYSkpmaWMySlp2b09rZGgzenpnT3lVZmtLNFV3X3lhU3dFNFE0YkdkZGZJVVlXWGZwemtkVG9PRm9EQzB4M0F6Y1ZPSG1kNXFLdjVzaW1aNXdGUXZ1TW5xa0hXc2V3ZW9uRjNvakZzb1l5aFNPeWhkTG9hb0htekFJZUJqU2NR?oc=5"
+        },
+        {
+          "name": "Targeted Onc",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWg5YURCVkJ1emZoMTVnOEkzRXhsTlFfMmdPS19hTzN3OV9NMFhUMXZ6QUxPMTlndjhrRTdmbFVmd1JNRFktVnUxdE83QzdxWHMxQzU0LVlRaDBhcGVFQi00RFZsY1k1UXBHMjRVUVJ0c1J4djY2M2dObTQtQWJDcXRXcjl5SE9ZOHhQUTVfblk?oc=5"
+        },
+        {
+          "name": "International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTU5YSmp2Z1pqZDFSMmtrUnZ6eFE4MWJHeWw4OE54QzF1T0RfMDhhaHRJS1NqVVN6U3ZuTFNJcGx1TENBdHk4U21TeWZHTHhaNVVyQTlUcnZxY091QkFnYWhYTnpZREdMMWV3QXozVC1QSnFOZklyVXhvR2FFY3UyZGlweWVFNFRGbm96SUJGWDlMTTQ?oc=5"
+        }
+      ],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+        "extra_sources": [
+          {
+            "name": "Google Research",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUllOODlNcmN0Y1pPYzlZeVZYVWtucUtUNWhkOXFBTTU4OXpQbG9uTlRYb0xyT1A2eTBHWmp1akgzMU5UREdJaTVVeFgtSWNBdVE4bmRxajRFb0FGRW9INDl2XzRQOVRnNEU4QVdlVGxUSUVQQm0zdmlCVU5XY0tNeC1hOV9iZEs2d2lPZGRWcXlXYmJueF8zREpvdw?oc=5"
+          },
+          {
+            "name": "International Business Times",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85Z3lReGt3cDBZM3lSU3dJbHNDSTVzWk1jNWNBdjJ3YkdybGlQT2lhakl4NDdXdkJsY2tfeGVQZV8xcnJuQ0xNN1hHdkpTbHk4blV5cW5XVm5CUUNtbnFNMHY1WW5mRTA?oc=5"
+          },
+          {
+            "name": "Wccftech",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1YzeUJXd01jOFVNd1F6SXRsSVJ2NHFVNVM0UHFTcUxfa2FSZzRyQWMzZDVjYjdCN0RORVdfcHg3ckF4aG1vMlNsd3ZzcjVkZGpxcWs5ZDMtSVhmLTBSQk9JTURCVHlpWGRMMG8xQmFFV0NuMXRuQ3Z1X2NwUzNLWktXUUlkQWpKdjJPakdJTERyOXNET0Vlc3lqZk9ZRWlqV19hX2xVbGw0bjUzT1hVbllxTHF3cTNKa0VqUVNWMWxDWlE5YllCY2VUSHFFT01WOVRjTEo2cmRmRldsWnJxVUFiN3ZTS0lCRDhjQ3paRzZtUdIB9wFBVV95cUxOamdDdDZkVFF0d0xWZlFCNXVrdmh0RzJWZlR4ZFFWaVpRV05fSE5xcHJwZXNqMF9PZVpOTFItcnNIaS1USWJLMDllVGJaMXowOFhxeGlxMHJkak55RENVRnRYT1pubHVITkJoZnlQTnJUYkVOYk8zeTBYSkpmaWMySlp2b09rZGgzenpnT3lVZmtLNFV3X3lhU3dFNFE0YkdkZGZJVVlXWGZwemtkVG9PRm9EQzB4M0F6Y1ZPSG1kNXFLdjVzaW1aNXdGUXZ1TW5xa0hXc2V3ZW9uRjNvakZzb1l5aFNPeWhkTG9hb0htekFJZUJqU2NR?oc=5"
+          },
+          {
+            "name": "Targeted Onc",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWg5YURCVkJ1emZoMTVnOEkzRXhsTlFfMmdPS19hTzN3OV9NMFhUMXZ6QUxPMTlndjhrRTdmbFVmd1JNRFktVnUxdE83QzdxWHMxQzU0LVlRaDBhcGVFQi00RFZsY1k1UXBHMjRVUVJ0c1J4djY2M2dObTQtQWJDcXRXcjl5SE9ZOHhQUTVfblk?oc=5"
+          },
+          {
+            "name": "International Business Times",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTU5YSmp2Z1pqZDFSMmtrUnZ6eFE4MWJHeWw4OE54QzF1T0RfMDhhaHRJS1NqVVN6U3ZuTFNJcGx1TENBdHk4U21TeWZHTHhaNVVyQTlUcnZxY091QkFnYWhYTnpZREdMMWV3QXozVC1QSnFOZklyVXhvR2FFY3UyZGlweWVFNFRGbm96SUJGWDlMTTQ?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "99,8% chính xác mà bắt được 0 ca độc hại",
+          "description": "Google Research vừa giới thiệu Model Specializer, agent tự động giúp chuyên gia tinh chỉnh AI trên dữ liệu riêng. Nó tự phát hiện dữ liệu lệch, bỏ thước đo gây hiểu lầm và cải thiện 76% lượt chạy trong mô phỏng 13 bộ dữ liệu. Mình phân tích vì sao kiến thức ngành mới là thứ hiếm. Theo dõi A Hít Official để cập nhật AI mỗi ngày.",
+          "hashtags": [
+            "#AI",
+            "#GoogleResearch",
+            "#ModelSpecializer",
+            "#MachineLearning",
+            "#FineTuning",
+            "#Gemma",
+            "#MedGemma",
+            "#AIAgent",
+            "#CongNgheAI",
+            "#AHitOfficial"
+          ],
+          "keywords": [
+            "Model Specializer",
+            "Google Research",
+            "fine-tuning",
+            "AI agent",
+            "macro-F1",
+            "Civil Comments",
+            "MedGemma",
+            "Gemma 3",
+            "tối ưu prompt"
+          ],
+          "tiktok_caption": "99,8% chính xác nhưng bắt được 0 ca độc hại? Google Model Specializer giải thích #AI #GoogleResearch #FineTuning #AIAgent"
+        },
+        "spoken_text": "99,8% độ chính xác. Nhưng mô hình bắt được không bình luận độc hại nào.\nGoogle Research vừa giới thiệu Model Specializer.\nCuối video, mình chỉ ra thứ thực sự đang hiếm.\nĐiểm cao. Giá trị bằng không.\nBình luận độc hại chỉ chiếm dưới 0,2%.\nGắn nhãn 'an toàn' cho tất cả. Bạn đã đạt 99,8%.\nNghe như thiên tài. Thực ra là con số rỗng.\nChuyên gia nào cũng có giả thuyết hay.\nNhưng họ cần kỹ sư máy học. Kỹ sư thì luôn thiếu người.\nDự án chờ cả tuần. Giả thuyết hay bị cất ngăn kéo vì không ai có thời gian thử.\nTự làm thì sao? Còn nguy hiểm hơn.\nChia dữ liệu sai, hồ sơ một bệnh nhân nằm ở cả hai tập.\nMô hình đã 'thấy đề' trước. Điểm cao nhưng là ảo.\nNhững lỗi này không báo lỗi. Chúng im lặng đưa kết quả đẹp.\nMình tin một điều: khó nhất là phương pháp, không phải sức mạnh tính toán.\nModel Specializer là một agent. Tức là AI tự làm nhiều bước mà không cần ai cầm tay.\nNó bàn bài toán với bạn, kiểm tra dữ liệu, rồi chọn cách tinh chỉnh.\nNó chọn giữa hai đường.\nSFT là dạy lại mô hình bằng dữ liệu của bạn. APO chỉ chỉnh câu lệnh.\nChỉ khoảng năm lượt trao đổi. Dưới 1,5 giờ.\nVới Civil Comments, nó thấy dữ liệu lệch nặng.\nNó bỏ accuracy. Chọn macro-F1.\nMacro-F1 chấm công bằng nhóm hiếm và nhóm đông.\nKết quả trên Civil Comments.\nNó giữ hồ sơ cùng bệnh nhân về cùng một phía.\nVới bài tóm tắt Cochrane, nó khuyên đừng huấn luyện lại.\nChỉ cần tối ưu prompt. Biết lúc nào không làm cũng là một kỹ năng.\n13 bộ dữ liệu. 98% làm đúng bài bản.\n% lượt chạy có cải thiện.\nKhông cải thiện thì sao? Nó giữ nguyên bản gốc.\nMức tăng trung bình.\nNó thử trên ba mô hình.\nNhưng đây mới là mô phỏng. Đừng gọi nó là phép màu.\nNếu bạn là bác sĩ, luật sư, hay nhà nghiên cứu chính sách:\nBạn không cần chờ kỹ sư mới được thử giả thuyết.\nGoogle Research công bố bài báo.\nNếu bạn làm sản phẩm AI: lỗi lặng lẽ giết bạn, không phải lỗi code.\nKỹ năng chạy thử nghiệm đang rẻ đi rất nhanh.\nKiến thức ngành của bạn mới là thứ hiếm.\nNhớ con số 99,8% đầu video? Tua lại mà kiểm chứng.\nAgent tự chọn thước đo cho mô hình của bạn. Bạn tin hay tự kiểm?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "99,8% độ chính xác.",
+                "Nhưng mô hình bắt được",
+                "không bình luận độc hại nào."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": 998,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google Research vừa giới thiệu",
+                "Model Specializer."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cuối video, mình chỉ ra",
+                "thứ thực sự đang hiếm."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Điểm cao.",
+                "Giá trị bằng không."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Bình luận độc hại",
+                    "value": 0.2
+                  },
+                  {
+                    "label": "Accuracy khi đoán toàn 'an toàn'",
+                    "value": 99.8
+                  }
+                ],
+                "unit": "%",
+                "title": "Civil Comments: tỉ lệ độc hại và điểm đoán bừa"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bình luận độc hại",
+                "chỉ chiếm dưới 0,2%."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": 2,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Gắn nhãn 'an toàn' cho tất cả.",
+                "Bạn đã đạt 99,8%."
+              ],
+              "variant": "numeral",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": 998,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghe như thiên tài.",
+                "Thực ra là con số rỗng."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chuyên gia nào cũng có giả thuyết hay."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Y học"
+                  },
+                  {
+                    "label": "Khoa học"
+                  },
+                  {
+                    "label": "Pháp luật"
+                  },
+                  {
+                    "label": "Chính sách"
+                  }
+                ],
+                "unit": "",
+                "title": "Các lĩnh vực Google nhắm tới"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng họ cần kỹ sư máy học.",
+                "Kỹ sư thì luôn thiếu người."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Dự án chờ cả tuần.",
+                "Giả thuyết hay bị cất ngăn kéo",
+                "vì không ai có thời gian thử."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tự làm thì sao?",
+                "Còn nguy hiểm hơn."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chia dữ liệu sai,",
+                "hồ sơ một bệnh nhân",
+                "nằm ở cả hai tập."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mô hình đã 'thấy đề' trước.",
+                "Điểm cao nhưng là ảo."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Google Research blog Model Specializer"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Những lỗi này không báo lỗi.",
+                "Chúng im lặng đưa kết quả đẹp."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình tin một điều:",
+                "khó nhất là phương pháp,",
+                "không phải sức mạnh tính toán."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Model Specializer là một agent.",
+                "Tức là AI tự làm nhiều bước",
+                "mà không cần ai cầm tay."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó bàn bài toán với bạn,",
+                "kiểm tra dữ liệu,",
+                "rồi chọn cách tinh chỉnh."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó chọn giữa hai đường."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "SFT: dạy lại mô hình"
+                  },
+                  {
+                    "label": "APO: tối ưu prompt"
+                  }
+                ],
+                "unit": "",
+                "title": "Hai cách nó chọn giữa"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "SFT là dạy lại mô hình",
+                "bằng dữ liệu của bạn.",
+                "APO chỉ chỉnh câu lệnh."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chỉ khoảng năm lượt trao đổi.",
+                "Dưới 1,5 giờ."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Lượt trao đổi",
+                    "value": 5
+                  },
+                  {
+                    "label": "Trung bình (giờ)",
+                    "value": 1.5
+                  },
+                  {
+                    "label": "Nhanh nhất (phút)",
+                    "value": 45
+                  }
+                ],
+                "unit": "",
+                "title": "Thời gian chạy trọn quy trình"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Với Civil Comments,",
+                "nó thấy dữ liệu lệch nặng."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó bỏ accuracy.",
+                "Chọn macro-F1."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": 1,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Macro-F1 chấm công bằng",
+                "nhóm hiếm và nhóm đông."
+              ],
+              "variant": "numeral",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": 1,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kết quả trên Civil Comments."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "hbar",
+                "items": [
+                  {
+                    "label": "Mô hình mở",
+                    "value": 29.37
+                  },
+                  {
+                    "label": "Mô hình API",
+                    "value": 21.65
+                  }
+                ],
+                "unit": "điểm %",
+                "title": "Mức tăng so với mô hình chưa tinh chỉnh"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó giữ hồ sơ cùng bệnh nhân",
+                "về cùng một phía."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Với bài tóm tắt Cochrane,",
+                "nó khuyên đừng huấn luyện lại."
+              ],
+              "variant": "invert",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chỉ cần tối ưu prompt.",
+                "Biết lúc nào không làm",
+                "cũng là một kỹ năng."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "13 bộ dữ liệu.",
+                "98% làm đúng bài bản."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "gauge",
+                "items": [
+                  {
+                    "label": "Làm đúng",
+                    "value": 98
+                  },
+                  {
+                    "label": "Tối đa",
+                    "value": 100
+                  }
+                ],
+                "unit": "%",
+                "title": "Tỉ lệ làm đúng quy trình"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "% lượt chạy có cải thiện."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": 76,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không cải thiện thì sao?",
+                "Nó giữ nguyên bản gốc."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mức tăng trung bình."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "hbar",
+                "items": [
+                  {
+                    "label": "Mô hình mở",
+                    "value": 11.7
+                  },
+                  {
+                    "label": "Mô hình API",
+                    "value": 7.5
+                  }
+                ],
+                "unit": "điểm %",
+                "title": "Điểm phần trăm tăng so với bản gốc"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó thử trên ba mô hình."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Gemini 3.1 Flash Lite"
+                  },
+                  {
+                    "label": "MedGemma 1.5 4B IT"
+                  },
+                  {
+                    "label": "Gemma 3 4B IT"
+                  }
+                ],
+                "unit": "",
+                "title": "Mô hình được tinh chỉnh"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng đây mới là mô phỏng.",
+                "Đừng gọi nó là phép màu."
+              ],
+              "variant": "strike",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn là bác sĩ, luật sư,",
+                "hay nhà nghiên cứu chính sách:"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn không cần chờ kỹ sư",
+                "mới được thử giả thuyết."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google Research công bố bài báo."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Google Research Model Specializer paper"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn làm sản phẩm AI:",
+                "lỗi lặng lẽ giết bạn,",
+                "không phải lỗi code."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kỹ năng chạy thử nghiệm",
+                "đang rẻ đi rất nhanh."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kiến thức ngành của bạn",
+                "mới là thứ hiếm."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhớ con số 99,8% đầu video?",
+                "Tua lại mà kiểm chứng."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": 998,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Agent tự chọn thước đo",
+                "cho mô hình của bạn.",
+                "Bạn tin hay tự kiểm?"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Hook",
+              "card_start": 0
+            },
+            {
+              "label": "Vấn đề thật",
+              "card_start": 7
+            },
+            {
+              "label": "Hệ thống làm gì",
+              "card_start": 14
+            },
+            {
+              "label": "Cách nó xử lý",
+              "card_start": 20
+            },
+            {
+              "label": "Con số",
+              "card_start": 27
+            },
+            {
+              "label": "Ảnh hưởng tới bạn",
+              "card_start": 33
+            }
+          ]
+        },
+        "script_path": "output/2026-12-19/2026-12-19-evening-beyond-the-bottleneck-rapid-ai-prototypi/video/script.json",
+        "script_msg_id": 1848,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
     }
   }
 }
