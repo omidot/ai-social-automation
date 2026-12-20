@@ -865,6 +865,850 @@
           "tiktok": null
         }
       }
+    },
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Khi ai cũng có cùng công cụ AI, thứ gì trở nên đắt giá",
+      "style": "warm-split",
+      "topic_key": "khi-ai-cung-co-cung-cong-cu-ai-thu-gi-tro-nen-at-g",
+      "text_fb": "Cả thế giới đang chạy đua xem ai có công cụ AI mới nhất. Còn bạn thì sao? Bạn đã đổi bao nhiêu công cụ trong năm nay?\n\nMình nói thẳng: cuộc đua này bạn không thắng được. Công cụ nào hay hôm nay, tuần sau đối thủ của bạn cũng dùng được. Cùng một mô hình, cùng một giao diện, cùng một mức giá. Khi ai cũng có thứ giống nhau, thứ đó không còn là lợi thế. Nó chỉ là vé vào cửa.\n\nSố đông nghĩ người dùng công cụ mới nhất sẽ thắng. Sự thật ngược lại. Người thắng là người biết mình đang làm cho ai, và biết cái gì đáng để đăng, cái gì nên xoá. Người thua thì mở thêm một tab AI nữa, tạo thêm một loạt nội dung nữa, rồi giống hệt người bên cạnh.\n\nHãy nhìn feed của bạn. Hàng loạt video na ná nhau, giọng đọc na ná nhau, hình minh hoạ na ná nhau. AI làm cho việc tạo ra nội dung trở nên rẻ. Khi cái gì cũng rẻ, thứ đắt giá là phần AI không làm thay được: gu của bạn, sự hiểu khán giả của bạn, và khả năng phán đoán khi có mười bản nháp trước mặt mà chỉ một bản đáng đăng.\n\nMình tin điều này: AI nhân lên thứ bạn đưa vào. Đưa vào sự mơ hồ, bạn nhận về một đống mơ hồ nhanh hơn. Đưa vào góc nhìn rõ ràng, bạn có một cỗ máy khuếch đại chính mình.\n\nVậy nếu bạn đang làm nội dung, kinh doanh nhỏ hay freelance, đừng hỏi \"tuần này có công cụ nào mới\". Hãy hỏi \"khán giả của mình thực sự cần gì, và mình dám nói gì mà người khác không dám\".\n\nCông cụ ai cũng mua được. Gu và phán đoán thì không.\n\nBạn nghĩ sao: trong năm tới, bạn sẽ đầu tư thời gian vào công cụ mới hay vào việc hiểu khán giả của mình?",
+      "text_ig": "Công cụ AI giờ ai cũng có, và chỉ là vé vào cửa. Thứ đắt giá là gu, hiểu khán giả và khả năng phán đoán. AI nhân lên thứ bạn đưa vào. Bạn đang đầu tư vào công cụ hay vào bản thân?",
+      "hashtags": [
+        "#AI",
+        "#TriTueNhanTao",
+        "#ContentCreator",
+        "#SangTaoNoiDung",
+        "#KinhDoanhOnline",
+        "#MarketingAI",
+        "#XuHuongAI",
+        "#PhanDoan",
+        "#KhanGia",
+        "#AHitOfficial"
+      ],
+      "images": [
+        "assets/posts/2026-12-20/evening/01.jpg",
+        "assets/posts/2026-12-20/evening/02.jpg",
+        "assets/posts/2026-12-20/evening/03.jpg",
+        "assets/posts/2026-12-20/evening/04.jpg",
+        "assets/posts/2026-12-20/evening/05.jpg",
+        "assets/posts/2026-12-20/evening/06.jpg",
+        "assets/posts/2026-12-20/evening/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-20/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-20/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-20/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-20/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-20/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-20/evening/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-20/evening/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [],
+      "angle": "xu-huong",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": null,
+        "extra_sources": null,
+        "meta": {
+          "title": "Ai cũng có công cụ AI giống nhau: thứ gì mới đắt giá?",
+          "description": "Công cụ AI bạn đổi hôm nay, tuần sau đối thủ cũng dùng được. Vậy khi ai cũng có cùng mô hình, cùng giao diện, cùng mức giá, thứ gì mới quyết định người thắng? Mình nói thẳng góc nhìn của mình về gu, sự hiểu khán giả và khả năng phán đoán. Theo dõi kênh A Hít Official để xem thêm góc nhìn về AI mỗi ngày.",
+          "hashtags": [
+            "#AI",
+            "#AHitOfficial",
+            "#CongCuAI",
+            "#XuHuongAI",
+            "#LamNoiDung",
+            "#ContentCreator",
+            "#Freelance",
+            "#KinhDoanhNho",
+            "#TuDuyAI",
+            "#PhanDoan"
+          ],
+          "keywords": [
+            "công cụ AI",
+            "xu hướng AI",
+            "làm nội dung bằng AI",
+            "hiểu khán giả",
+            "gu và phán đoán",
+            "AI cho freelance",
+            "lợi thế cạnh tranh AI",
+            "A Hít Official"
+          ],
+          "tiktok_caption": "Công cụ AI ai cũng có. Vậy thứ gì mới đắt giá? Bạn chọn công cụ mới hay hiểu khán giả? #AI #xuhuongAI #contentcreator #AHit"
+        },
+        "spoken_text": "Công cụ AI bạn mới đổi hôm nay. Tuần sau, đối thủ cũng có.\nCả thế giới đang chạy đua. Bạn đã đổi bao nhiêu công cụ trong năm nay?\nMình nói thẳng: cuộc đua này bạn không thắng được.\nCó một thứ AI không làm thay được. Mình để nó ở cuối video.\nCùng một mô hình. Cùng giao diện. Cùng mức giá.\nKhi ai cũng có thứ giống nhau, nó không còn là lợi thế. Nó chỉ là vé vào cửa.\nCông cụ nào hay hôm nay, tuần sau đối thủ của bạn cũng dùng được.\nVé vào cửa thì ai cũng có. Nó không giúp bạn thắng.\nSố đông nghĩ: ai dùng công cụ mới nhất sẽ thắng.\nSự thật ngược lại.\nNgười thắng biết mình làm cho ai. Biết cái gì đáng đăng. Biết cái gì nên xoá.\nNgười thua mở thêm một tab AI. Tạo thêm một loạt nội dung.\nRồi giống hệt người bên cạnh.\nCùng công cụ, cùng cách làm, cùng kết quả.\nHỏi thật bạn: tuần này bạn mở thêm bao nhiêu tab AI?\nHãy nhìn feed của bạn.\nVideo na ná nhau. Giọng đọc na ná nhau. Hình minh hoạ na ná nhau.\nBa video liền nhau, giống nhau. Bạn có dừng lại không?\nAI làm việc tạo nội dung trở nên rẻ.\nKhi cái gì cũng rẻ, thứ gì trở nên đắt?\nPhần AI không làm thay được.\nHình dung thế này. Bạn có mười bản nháp trước mặt.\nChỉ một bản đáng đăng. Chín bản còn lại thì sao?\nAI không chọn hộ bạn. Người chọn là bạn.\nChọn đúng, bạn nổi bật. Chọn sai, bạn giống mọi người.\nKhoảnh khắc đó máy hết việc. Bạn mới là người bắt đầu.\nĐó là lý do mình tin điều này.\nAI nhân lên thứ bạn đưa vào.\nĐưa vào sự mơ hồ, bạn nhận về một đống mơ hồ nhanh hơn.\nĐưa vào góc nhìn rõ ràng, bạn có một cỗ máy khuếch đại chính mình.\nNếu bạn đang làm nội dung, kinh doanh nhỏ hay freelance, nghe kỹ đoạn này.\nĐừng hỏi: tuần này có công cụ nào mới?\nHãy hỏi: khán giả của mình thực sự cần gì?\nVà hỏi tiếp: mình dám nói gì mà người khác không dám?\nCâu trả lời đó, AI không viết hộ bạn được.\nMình hứa ở đầu video: thứ AI không làm thay được. Gu. Hiểu khán giả. Phán đoán.\nCông cụ ai cũng mua được. Gu và phán đoán thì không.\nNgười làm nội dung: bớt đổi tool, dành thời gian hiểu khán giả.\nKinh doanh nhỏ, freelance: khách chọn bạn vì góc nhìn, không vì app bạn dùng.\nTua lại đầu video đi. Công cụ bạn đổi hôm nay, tuần sau ai cũng có.\nBạn đầu tư vào công cụ mới hay vào hiểu khán giả? Chọn phe đi.",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Công cụ AI bạn mới đổi hôm nay.",
+                "Tuần sau, đối thủ cũng có."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cả thế giới đang chạy đua.",
+                "Bạn đã đổi bao nhiêu công cụ",
+                "trong năm nay?"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình nói thẳng:",
+                "cuộc đua này bạn không thắng được."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Có một thứ AI không làm thay được.",
+                "Mình để nó ở cuối video."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cùng một mô hình.",
+                "Cùng giao diện. Cùng mức giá."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Mô hình"
+                  },
+                  {
+                    "label": "Giao diện"
+                  },
+                  {
+                    "label": "Mức giá"
+                  }
+                ],
+                "unit": "",
+                "title": "Thứ ai cũng có như nhau"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khi ai cũng có thứ giống nhau,",
+                "nó không còn là lợi thế.",
+                "Nó chỉ là vé vào cửa."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Công cụ nào hay hôm nay,",
+                "tuần sau đối thủ của bạn",
+                "cũng dùng được."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vé vào cửa thì ai cũng có.",
+                "Nó không giúp bạn thắng."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Số đông nghĩ: ai dùng công cụ",
+                "mới nhất sẽ thắng."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Sự thật ngược lại."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người thắng biết mình làm cho ai.",
+                "Biết cái gì đáng đăng.",
+                "Biết cái gì nên xoá."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Làm cho ai"
+                  },
+                  {
+                    "label": "Đáng đăng"
+                  },
+                  {
+                    "label": "Nên xoá"
+                  }
+                ],
+                "unit": "",
+                "title": "Người thắng biết gì"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người thua mở thêm một tab AI.",
+                "Tạo thêm một loạt nội dung."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Rồi giống hệt người bên cạnh."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cùng công cụ, cùng cách làm,",
+                "cùng kết quả."
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hỏi thật bạn:",
+                "tuần này bạn mở thêm",
+                "bao nhiêu tab AI?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy nhìn feed của bạn."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Video na ná nhau.",
+                "Giọng đọc na ná nhau.",
+                "Hình minh hoạ na ná nhau."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Video"
+                  },
+                  {
+                    "label": "Giọng đọc"
+                  },
+                  {
+                    "label": "Hình minh hoạ"
+                  }
+                ],
+                "unit": "",
+                "title": "Thứ đang na ná nhau trên feed"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ba video liền nhau, giống nhau.",
+                "Bạn có dừng lại không?"
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "AI làm việc tạo nội dung",
+                "trở nên rẻ."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khi cái gì cũng rẻ,",
+                "thứ gì trở nên đắt?"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Phần AI không làm thay được."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hình dung thế này.",
+                "Bạn có mười bản nháp trước mặt."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chỉ một bản đáng đăng.",
+                "Chín bản còn lại thì sao?"
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Bản nháp",
+                    "value": 10
+                  },
+                  {
+                    "label": "Đáng đăng",
+                    "value": 1
+                  }
+                ],
+                "unit": "bản",
+                "title": "Bản nháp so với bản đáng đăng"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "AI không chọn hộ bạn.",
+                "Người chọn là bạn."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chọn đúng, bạn nổi bật.",
+                "Chọn sai, bạn giống mọi người."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khoảnh khắc đó máy hết việc.",
+                "Bạn mới là người bắt đầu."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đó là lý do mình tin điều này."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "AI nhân lên thứ bạn đưa vào."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đưa vào sự mơ hồ,",
+                "bạn nhận về một đống mơ hồ",
+                "nhanh hơn."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Đưa vào mơ hồ"
+                  },
+                  {
+                    "label": "Nhận về mơ hồ"
+                  }
+                ],
+                "unit": "",
+                "title": "Đưa vào gì, nhận về nấy"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đưa vào góc nhìn rõ ràng,",
+                "bạn có một cỗ máy",
+                "khuếch đại chính mình."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn đang làm nội dung,",
+                "kinh doanh nhỏ hay freelance,",
+                "nghe kỹ đoạn này."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Làm nội dung"
+                  },
+                  {
+                    "label": "Kinh doanh nhỏ"
+                  },
+                  {
+                    "label": "Freelance"
+                  }
+                ],
+                "unit": "",
+                "title": "Dành cho ai"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đừng hỏi: tuần này có",
+                "công cụ nào mới?"
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy hỏi: khán giả của mình",
+                "thực sự cần gì?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và hỏi tiếp: mình dám nói gì",
+                "mà người khác không dám?"
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Câu trả lời đó,",
+                "AI không viết hộ bạn được."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình hứa ở đầu video:",
+                "thứ AI không làm thay được.",
+                "Gu. Hiểu khán giả. Phán đoán."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Gu"
+                  },
+                  {
+                    "label": "Hiểu khán giả"
+                  },
+                  {
+                    "label": "Phán đoán"
+                  }
+                ],
+                "unit": "",
+                "title": "Thứ đắt giá khi ai cũng có AI"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Công cụ ai cũng mua được.",
+                "Gu và phán đoán thì không."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người làm nội dung: bớt đổi tool,",
+                "dành thời gian hiểu khán giả."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kinh doanh nhỏ, freelance:",
+                "khách chọn bạn vì góc nhìn,",
+                "không vì app bạn dùng."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tua lại đầu video đi.",
+                "Công cụ bạn đổi hôm nay,",
+                "tuần sau ai cũng có."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đầu tư vào công cụ mới",
+                "hay vào hiểu khán giả?",
+                "Chọn phe đi."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Công cụ ai cũng có",
+              "card_start": 0
+            },
+            {
+              "label": "Vé vào cửa",
+              "card_start": 6
+            },
+            {
+              "label": "Cái feed giống nhau",
+              "card_start": 14
+            },
+            {
+              "label": "Mười bản nháp",
+              "card_start": 21
+            },
+            {
+              "label": "Niềm tin của mình",
+              "card_start": 26
+            },
+            {
+              "label": "Bạn nên làm gì",
+              "card_start": 30
+            }
+          ]
+        },
+        "script_path": "output/2026-12-20/2026-12-20-evening-khi-ai-cung-co-cung-cong-cu-ai-thu-gi-tr/video/script.json",
+        "script_msg_id": 1868,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
     }
   }
 }
