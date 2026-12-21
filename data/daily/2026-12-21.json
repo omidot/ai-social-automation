@@ -1,0 +1,765 @@
+{
+  "date": "2026-12-21",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "style": "mono-split",
+      "topic_key": "openai-claims-to-have-solved-another-prestigious-m",
+      "text_fb": "900 trang bản thảo. Một bài toán đã đứng đó khoảng 60 năm. Và một câu tuyên bố chưa ai kiểm tra.\n\nOpenAI nói đã giải giả thuyết Birch và Swinnerton-Dyer, một trong bảy bài toán Millennium. Lời giải đi kèm chứng minh viết bằng Lean và một mô hình nội bộ không được nêu tên. Họ đăng tin khá nhẹ nhàng, không thông cáo báo chí, không bài giải thích chi tiết.\n\nMình không quan tâm lắm chuyện ai giải trước. Mình quan tâm chuyện ai là người kiểm tra.\n\nViện Toán Clay yêu cầu lời giải phải được công bố và chịu soi xét ít nhất hai năm. Nó phải được cộng đồng toán học toàn cầu chấp nhận chung. Chủ tịch viện còn nói luật được soạn từ thời chưa có AI, nên chưa rõ lời giải nhờ AI có được nhận thưởng 1 triệu đô hay không.\n\nĐây là bài toán Millennium thứ ba được tuyên bố giải với sự trợ giúp của mô hình AI tiên phong chưa phát hành, trong gần ba tháng. Tháng 9 là Navier-Stokes. Tháng 11 là Riemann, qua Levent Alpöge bên Anthropic với sự giúp của Claude. Theo tác giả bài gốc, các kết quả trước có vẻ đứng vững.\n\nNhưng nhìn kỹ nhịp này: phòng lab tạo ra kết quả nhanh, còn gánh nặng kiểm chứng đổ lên cộng đồng khoa học. Đó là lý do nhiều nhà toán học gọi cả làn sóng này là rác.\n\nNếu bạn dùng AI trong công việc, bài học y hệt. AI đưa ra 900 trang không có nghĩa là bạn được bỏ qua bước đọc. Người sinh ra kết quả càng nhanh, người kiểm tra càng quan trọng.\n\nVậy bạn tin ai hơn: phòng lab tuyên bố, hay cộng đồng mất hai năm để gật đầu?\n\nNguồn: The Verge AI",
+      "text_ig": "OpenAI tuyên bố giải bài toán 60 năm tuổi, kèm 900 trang bản thảo. Chưa ai kiểm tra. AI sinh kết quả càng nhanh, người kiểm chứng càng đáng giá. Bạn tin ai: phòng lab hay cộng đồng?",
+      "hashtags": [
+        "#AI",
+        "#OpenAI",
+        "#Anthropic",
+        "#Claude",
+        "#ToanHoc",
+        "#MillenniumPrize",
+        "#TriTueNhanTao",
+        "#AHitOfficial",
+        "#CongNghe",
+        "#KiemChung"
+      ],
+      "images": [
+        "assets/posts/2026-12-21/morning/01.jpg",
+        "assets/posts/2026-12-21/morning/02.jpg",
+        "assets/posts/2026-12-21/morning/03.jpg",
+        "assets/posts/2026-12-21/morning/04.jpg",
+        "assets/posts/2026-12-21/morning/05.jpg",
+        "assets/posts/2026-12-21/morning/06.jpg",
+        "assets/posts/2026-12-21/morning/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/morning/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmw2azVnU3VLV0xLbURjaE9VUUJTZDEwN1UwaHNFNktENW5NazBGb3k2VXJ1bWtONlJXdktpc1dFeXF0S3VURE1GYVljdzB3Q0l6XzN6VWtCQk9MTUlNN1ZyMFRaLTdsQ2pfbzBSeUZKcldTNGp3a0RwaEk4UFN6X3E0ZEFfYjREdU00Zjk1ZV9rS2pHT3ppTEVlVlViY1RORjU3ZnhJLXhneXhjbWZwVmEzeXQ3RU44TXc?oc=5"
+        },
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV0FpeUNOTF9FanNnYkxFU0xhNXhsTXVfbzZPOW13TWJqVHlJaTVtZnZPVGwyMzdsOWo5VHNhQkpBbU1LZnF5RnJEWGs2UlpiYUVGbi1lSXdETUxib2Mzc01pOVdTRWc5ckxlMy1FS24ya3RjR0NYNEpfaFJRdWUzRklPYzNXdEhnbnJmamcyaS1CSDhsVFZPejcweWdrZ9IBowFBVV95cUxQZVd5TFotOUtFQ2lPazNHeDI1SVNjbFFPOXdRdHdLcnVLamVtakpPNWVVcWlfWHhNMmlYZS02V2VoUTFjSk4zT3BNY0xWUjljY2stRHlGaVpZRVFkSllOLVBTTWZzOFRRYnppNjNsT3RTdklFZEdXMk5VU3JMWUhtTlpwamtaaFE5b2t0MGk0dy10X203enRMLUJXRFV1VGg2c0Rn?oc=5"
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTltUGFKRW5zUDl4Wk9hUlpHZEV3SWs2Z3pZVm9HMmJSVjQyUTVKRWx5TWNoNXhEUl91VU5qOEF1Z0h2Q1FKRVpPQmlrWElHYUdNYmR2ZjJDMzBLaUtXZTNUYjI0c3dpcjdxSTdhU0N2dTUxRlNBZmw4YjhWOTBRdA?oc=5"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMWtkWW5FNUlpRnc2MUs1SFlVWktVblZ4ZmhVRlBMWDVoQTBCWlBDY04wVUY3bUtuU0tFbFNDeXZpZzdSdnRfRkpnZTBZZ1VuVVdSbFZZNlZ4emhmUDVtc2QxbEZKcGd2THNveEZ4WGo0ZE16U0VNWm9wX0VxU0wzaTE4LUlYS0ljX3hkZjFKcUp1a3NoMXZkOTF1YzI3Qnd5Zk40VjNVWXYtcDRmaFBQSEh2QUsyNlVMdWZiSEdrTVRpWmNZQmtaVkk3NDNGTkJCeVBwTGM5ZEZ0aTVYZmRmUUdtenpaZ3Jkdnk5YXhnbF9TVlRtU3l6VFloYWVjOEV4MDQw0gGIAkFVX3lxTE9GelRFbVZldkFKOGFBZExXM3ktQk0ycGt6bFBoaDRJUG1qbUtQVjlfUzFkYlZZR2pzdGhaU0t1YjdBOWpMUnRRbDBNSDA0akNsZVEwZmo1TVhoUFJtNFNydWZ6Mk5yRy1Scy10Qm13bXEtQlRPT3dWRDJnLUdUZUw4Xy1SVGZkOTZGMWExMHd4cFFYTnRQSTlJU043SHhfY29LU0RCYkxSQnhhcXVqMTVEeFpCYXJjOGVkQVc0UFRSNWNOZHEyeXkwb1B2OWRwX0dFZkF3YmlUazFYQnMyZVFhVXZKTUgtNGo1OHJ4Y1AxeldfS2FKMXFNb3l0Nl82MlR0UEtnSWZvaA?oc=5"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNR0hfbjhPcTJSblRXTE9OTE9HZl9MOFpMN0hMQVVlVEVUcWkzTmkzcFNmSEhpLVE1c1RZV1ZJa2xjd3I1NmtZcHQwTE5wb1BhUXMxcGFhdGtYWEEyYkV4T3R6SWVCMlZCcjFGRGJsQVRrbXE5MmdLRmdXcmZZT2k4TWNPNXY5UEtoOFJfUERFa2l3NmhNZVFfY3FSbG14eEpSSDRIV0szRWp5N0hrRE9lYVg1a1V6WUhyMU5ubDdoRjQ5YjQwNVQ2WWU0OU5fUG5RUGNvNi00eWZiOFZxS2RZMXdWLS1HZlJmNmFjRElza2V2eVJMUjMzOURnQXBvNmQ3ZUV2N2ZfVFd1TEh00gGSAkFVX3lxTE9nV1lvNHpEZjhKSGNMTE5YdHlhM3M5ZDVpbm96OGRHRk5rdzMyVmV6X2ZwN1ktRnpqc3U4dHEtMW9VN2FVX0tBNU93b2pKX3pIV09ibk91enZ0V2VBeGNQQVZGRU90RFNpU0NRYnhqTDRhbktTYzRFaHNxZE1ua1AyUWRtWXdkNFN6Mi1IdHVTeHRudkVzdjJhdzdNQlN2WF9PNks1QWVkNzVpT0w5N2tJTWRqZENVMmpQZ0U0dnVnenZhbE1ESHIwRTZWNkhqOVV5Q3JjbUpTWG5RX0NsRE1QZmhSUU8zSmpSdklidFN1azhUaVBWeElRbDFNa25FRTJBcWhWU3hIMjRsTjQ2TUJnU0E?oc=5"
+        }
+      ],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "extra_sources": [
+          {
+            "name": "The Verge",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmw2azVnU3VLV0xLbURjaE9VUUJTZDEwN1UwaHNFNktENW5NazBGb3k2VXJ1bWtONlJXdktpc1dFeXF0S3VURE1GYVljdzB3Q0l6XzN6VWtCQk9MTUlNN1ZyMFRaLTdsQ2pfbzBSeUZKcldTNGp3a0RwaEk4UFN6X3E0ZEFfYjREdU00Zjk1ZV9rS2pHT3ppTEVlVlViY1RORjU3ZnhJLXhneXhjbWZwVmEzeXQ3RU44TXc?oc=5"
+          },
+          {
+            "name": "ABC News - Breaking News, Latest News and Videos",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV0FpeUNOTF9FanNnYkxFU0xhNXhsTXVfbzZPOW13TWJqVHlJaTVtZnZPVGwyMzdsOWo5VHNhQkpBbU1LZnF5RnJEWGs2UlpiYUVGbi1lSXdETUxib2Mzc01pOVdTRWc5ckxlMy1FS24ya3RjR0NYNEpfaFJRdWUzRklPYzNXdEhnbnJmamcyaS1CSDhsVFZPejcweWdrZ9IBowFBVV95cUxQZVd5TFotOUtFQ2lPazNHeDI1SVNjbFFPOXdRdHdLcnVLamVtakpPNWVVcWlfWHhNMmlYZS02V2VoUTFjSk4zT3BNY0xWUjljY2stRHlGaVpZRVFkSllOLVBTTWZzOFRRYnppNjNsT3RTdklFZEdXMk5VU3JMWUhtTlpwamtaaFE5b2t0MGk0dy10X203enRMLUJXRFV1VGg2c0Rn?oc=5"
+          },
+          {
+            "name": "Axios",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTltUGFKRW5zUDl4Wk9hUlpHZEV3SWs2Z3pZVm9HMmJSVjQyUTVKRWx5TWNoNXhEUl91VU5qOEF1Z0h2Q1FKRVpPQmlrWElHYUdNYmR2ZjJDMzBLaUtXZTNUYjI0c3dpcjdxSTdhU0N2dTUxRlNBZmw4YjhWOTBRdA?oc=5"
+          },
+          {
+            "name": "The Economic Times",
+            "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMWtkWW5FNUlpRnc2MUs1SFlVWktVblZ4ZmhVRlBMWDVoQTBCWlBDY04wVUY3bUtuU0tFbFNDeXZpZzdSdnRfRkpnZTBZZ1VuVVdSbFZZNlZ4emhmUDVtc2QxbEZKcGd2THNveEZ4WGo0ZE16U0VNWm9wX0VxU0wzaTE4LUlYS0ljX3hkZjFKcUp1a3NoMXZkOTF1YzI3Qnd5Zk40VjNVWXYtcDRmaFBQSEh2QUsyNlVMdWZiSEdrTVRpWmNZQmtaVkk3NDNGTkJCeVBwTGM5ZEZ0aTVYZmRmUUdtenpaZ3Jkdnk5YXhnbF9TVlRtU3l6VFloYWVjOEV4MDQw0gGIAkFVX3lxTE9GelRFbVZldkFKOGFBZExXM3ktQk0ycGt6bFBoaDRJUG1qbUtQVjlfUzFkYlZZR2pzdGhaU0t1YjdBOWpMUnRRbDBNSDA0akNsZVEwZmo1TVhoUFJtNFNydWZ6Mk5yRy1Scy10Qm13bXEtQlRPT3dWRDJnLUdUZUw4Xy1SVGZkOTZGMWExMHd4cFFYTnRQSTlJU043SHhfY29LU0RCYkxSQnhhcXVqMTVEeFpCYXJjOGVkQVc0UFRSNWNOZHEyeXkwb1B2OWRwX0dFZkF3YmlUazFYQnMyZVFhVXZKTUgtNGo1OHJ4Y1AxeldfS2FKMXFNb3l0Nl82MlR0UEtnSWZvaA?oc=5"
+          },
+          {
+            "name": "The Economic Times",
+            "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNR0hfbjhPcTJSblRXTE9OTE9HZl9MOFpMN0hMQVVlVEVUcWkzTmkzcFNmSEhpLVE1c1RZV1ZJa2xjd3I1NmtZcHQwTE5wb1BhUXMxcGFhdGtYWEEyYkV4T3R6SWVCMlZCcjFGRGJsQVRrbXE5MmdLRmdXcmZZT2k4TWNPNXY5UEtoOFJfUERFa2l3NmhNZVFfY3FSbG14eEpSSDRIV0szRWp5N0hrRE9lYVg1a1V6WUhyMU5ubDdoRjQ5YjQwNVQ2WWU0OU5fUG5RUGNvNi00eWZiOFZxS2RZMXdWLS1HZlJmNmFjRElza2V2eVJMUjMzOURnQXBvNmQ3ZUV2N2ZfVFd1TEh00gGSAkFVX3lxTE9nV1lvNHpEZjhKSGNMTE5YdHlhM3M5ZDVpbm96OGRHRk5rdzMyVmV6X2ZwN1ktRnpqc3U4dHEtMW9VN2FVX0tBNU93b2pKX3pIV09ibk91enZ0V2VBeGNQQVZGRU90RFNpU0NRYnhqTDRhbktTYzRFaHNxZE1ua1AyUWRtWXdkNFN6Mi1IdHVTeHRudkVzdjJhdzdNQlN2WF9PNks1QWVkNzVpT0w5N2tJTWRqZENVMmpQZ0U0dnVnenZhbE1ESHIwRTZWNkhqOVV5Q3JjbUpTWG5RX0NsRE1QZmhSUU8zSmpSdklidFN1azhUaVBWeElRbDFNa25FRTJBcWhWU3hIMjRsTjQ2TUJnU0E?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "OpenAI tuyên bố giải bài toán 60 năm: 900 trang, chưa ai kiểm",
+          "description": "OpenAI nói đã giải giả thuyết Birch và Swinnerton-Dyer, bài toán Millennium đứng đó khoảng 60 năm, kèm bản thảo 900 trang và chứng minh viết bằng Lean. Nhưng chưa ai kiểm chứng độc lập, và luật của Viện Clay đòi ít nhất hai năm soi xét. Thứ đáng nói không phải ai giải trước, mà là ai kiểm tra. Theo dõi A Hít Official để xem AI đang đổi cuộc chơi thế nào.",
+          "hashtags": [
+            "#AI",
+            "#OpenAI",
+            "#Anthropic",
+            "#ToanHoc",
+            "#MillenniumPrize",
+            "#BirchSwinnertonDyer",
+            "#GiaThuyetRiemann",
+            "#Claude",
+            "#TinAI",
+            "#AHitOfficial"
+          ],
+          "keywords": [
+            "OpenAI",
+            "Birch và Swinnerton-Dyer",
+            "bài toán Millennium",
+            "giả thuyết Riemann",
+            "Anthropic",
+            "AI giải toán",
+            "Viện Toán Clay",
+            "Lean"
+          ],
+          "tiktok_caption": "900 trang, 60 năm, chưa ai kiểm chứng. OpenAI nói đã giải bài toán Millennium #AI #OpenAI #ToanHoc #AHitOfficial"
+        },
+        "spoken_text": "900 trang bản thảo. OpenAI nói đã giải một bài toán đứng đó khoảng 60 năm.\nChưa nhà toán học nào kiểm tra xong lời giải này. Chưa ai kiểm chứng độc lập.\nThứ kỳ lạ nhất nằm ở cuối. Không phải bản thảo dày cộp. Giữ lại xem đến hết nhé.\nBài toán Millennium là gì? Bảy bài khó nhất toán học. Mỗi bài có thưởng một triệu đô.\nBài này tên Birch và Swinnerton-Dyer. Nói đơn giản: nó hỏi về nghiệm của một loại phương trình đường cong.\nnăm chưa ai giải nổi. Nhiều nhà toán học giỏi nhất thế giới đã thử và bó tay.\nNgười báo tin là Dan Roberts, nhà khoa học của OpenAI. Đăng trên X, giọng rất xuề xòa.\nKhông thông cáo báo chí. Không bài giải thích chi tiết. Cứ thế ném bản thảo ra đó.\nBản thảo ghi công một mô hình. Mô hình nội bộ, không nêu tên. Bạn không thể tự thử nó.\nKèm theo là chứng minh viết bằng Lean. Đó là ngôn ngữ lập trình để máy tự kiểm tra lập luận.\nNghĩa là máy kiểm được kết quả mà không cần ai đọc từng lập luận. Nghe an toàn? Đừng vội tin.\nVà đây chưa phải lần đầu. Ba bài toán Millennium bị tuyên bố giải với mô hình AI chưa phát hành.\nTháng chín: OpenAI tuyên bố đã giải Navier-Stokes, bài toán về dòng chảy chất lỏng.\nTháng mười một: Levent Alpöge, nhà toán học bên Anthropic, tuyên bố giải giả thuyết Riemann.\nnăm: Riemann ra đời từ 1859. Nó nói về cách các số nguyên tố phân bố trên trục số.\nGiới toán nhận xét: hai kết quả trước hiện có vẻ đứng vững. Nên lần này không thể bỏ qua.\nGiải xong thì có tiền chứ? Viện Toán Clay trả một triệu đô cho mỗi bài toán được công nhận.\nnăm soi xét tối thiểu. Lời giải phải được công bố rồi chịu kiểm tra ít nhất hai năm.\nNó còn phải được cộng đồng toán học toàn cầu chấp nhận chung. Tự xưng đã giải thì chưa đủ.\nChủ tịch Viện Clay, Martin Bridson, nói với BBC News: luật được soạn từ thời chưa có AI.\nVậy AI giải được thì có lấy thưởng không? Chính ông ấy cũng nói: chưa rõ.\nHơn 25 năm qua, mới một bài được công nhận: giả thuyết Poincaré. Nó nói về các không gian ba chiều.\nNgười giải là Grigori Perelman. Ông từ chối luôn một triệu đô. Tiền chưa bao giờ là thứ quyết định.\nGiờ là thứ kỳ lạ nhất mình hứa lúc đầu: lab nói xong trong vài tháng.\nCòn cộng đồng khoa học phải mất ít nhất hai năm mới dám gật đầu.\nPhòng lab tạo kết quả cực nhanh. Gánh nặng kiểm chứng đổ hết lên vai người khác.\nNhiều nhà toán học gọi làn sóng này là rác. Họ phàn nàn vì thiếu minh bạch về cách làm, ghi công và chi phí.\nTuần này Anthropic cũng tung hàng loạt khám phá trong sinh học. Cùng một cách công bố.\nMình tin một điều: người kiểm tra quan trọng hơn người tạo ra kết quả.\nNếu bạn làm sản phẩm AI: đừng giao 900 trang rồi bỏ đi. Hãy cho người dùng cách kiểm lại.\nNếu bạn dùng AI đi làm: AI đưa ra 900 trang không có nghĩa bạn được bỏ bước đọc.\n900 trang. 60 năm. Hai năm kiểm chứng. Tua lại đầu mà đếm xem.\nBạn tin ai hơn? Phòng lab tuyên bố nhanh, hay cộng đồng mất hai năm?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "900 trang bản thảo.",
+                "OpenAI nói đã giải một bài toán",
+                "đứng đó khoảng 60 năm."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": 900,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chưa nhà toán học nào",
+                "kiểm tra xong lời giải này.",
+                "Chưa ai kiểm chứng độc lập."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thứ kỳ lạ nhất nằm ở cuối.",
+                "Không phải bản thảo dày cộp.",
+                "Giữ lại xem đến hết nhé."
+              ],
+              "variant": "strike",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bài toán Millennium là gì?",
+                "Bảy bài khó nhất toán học.",
+                "Mỗi bài có thưởng một triệu đô."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Số bài toán",
+                    "value": 7
+                  },
+                  {
+                    "label": "Thưởng mỗi bài (triệu đô)",
+                    "value": 1
+                  }
+                ],
+                "unit": "",
+                "title": "Bài toán Millennium của Clay"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bài này tên Birch và Swinnerton-Dyer.",
+                "Nói đơn giản: nó hỏi về nghiệm",
+                "của một loại phương trình đường cong."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "năm chưa ai giải nổi.",
+                "Nhiều nhà toán học giỏi nhất thế giới",
+                "đã thử và bó tay."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": 60,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người báo tin là Dan Roberts,",
+                "nhà khoa học của OpenAI.",
+                "Đăng trên X, giọng rất xuề xòa."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Dan Roberts OpenAI X millennial update mathematics"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không thông cáo báo chí.",
+                "Không bài giải thích chi tiết.",
+                "Cứ thế ném bản thảo ra đó."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bản thảo ghi công một mô hình.",
+                "Mô hình nội bộ, không nêu tên.",
+                "Bạn không thể tự thử nó."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Số trang bản thảo",
+                    "value": 900
+                  },
+                  {
+                    "label": "Mô hình được nêu tên",
+                    "value": 0
+                  }
+                ],
+                "unit": "",
+                "title": "Hồ sơ lời giải của OpenAI"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kèm theo là chứng minh viết bằng Lean.",
+                "Đó là ngôn ngữ lập trình",
+                "để máy tự kiểm tra lập luận."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghĩa là máy kiểm được kết quả",
+                "mà không cần ai đọc từng lập luận.",
+                "Nghe an toàn? Đừng vội tin."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và đây chưa phải lần đầu.",
+                "Ba bài toán Millennium bị tuyên bố giải",
+                "với mô hình AI chưa phát hành."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Navier-Stokes"
+                  },
+                  {
+                    "label": "Riemann"
+                  },
+                  {
+                    "label": "Birch–Swinnerton-Dyer"
+                  }
+                ],
+                "unit": "",
+                "title": "Ba bài toán, gần ba tháng"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tháng chín: OpenAI tuyên bố",
+                "đã giải Navier-Stokes,",
+                "bài toán về dòng chảy chất lỏng."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tháng mười một: Levent Alpöge,",
+                "nhà toán học bên Anthropic,",
+                "tuyên bố giải giả thuyết Riemann."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Levent Alpöge Anthropic Riemann hypothesis Claude"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "năm: Riemann ra đời từ 1859.",
+                "Nó nói về cách các số nguyên tố",
+                "phân bố trên trục số."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": 1859,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giới toán nhận xét: hai kết quả trước",
+                "hiện có vẻ đứng vững.",
+                "Nên lần này không thể bỏ qua."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giải xong thì có tiền chứ?",
+                "Viện Toán Clay trả một triệu đô",
+                "cho mỗi bài toán được công nhận."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "năm soi xét tối thiểu.",
+                "Lời giải phải được công bố",
+                "rồi chịu kiểm tra ít nhất hai năm."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": 2,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó còn phải được cộng đồng",
+                "toán học toàn cầu chấp nhận chung.",
+                "Tự xưng đã giải thì chưa đủ."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chủ tịch Viện Clay, Martin Bridson,",
+                "nói với BBC News: luật được soạn",
+                "từ thời chưa có AI."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Martin Bridson Clay Mathematics Institute AI Millennium Prize BBC"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vậy AI giải được thì có lấy thưởng không?",
+                "Chính ông ấy cũng nói:",
+                "chưa rõ."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hơn 25 năm qua, mới một bài",
+                "được công nhận: giả thuyết Poincaré.",
+                "Nó nói về các không gian ba chiều."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Đã giải chính thức",
+                    "value": 1
+                  },
+                  {
+                    "label": "Vẫn còn mở",
+                    "value": 6
+                  }
+                ],
+                "unit": "",
+                "title": "Bảy bài toán Millennium"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người giải là Grigori Perelman.",
+                "Ông từ chối luôn một triệu đô.",
+                "Tiền chưa bao giờ là thứ quyết định."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ là thứ kỳ lạ nhất",
+                "mình hứa lúc đầu:",
+                "lab nói xong trong vài tháng."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn cộng đồng khoa học",
+                "phải mất ít nhất hai năm",
+                "mới dám gật đầu."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Phòng lab tạo kết quả cực nhanh.",
+                "Gánh nặng kiểm chứng đổ hết",
+                "lên vai người khác."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhiều nhà toán học gọi làn sóng này",
+                "là rác. Họ phàn nàn vì thiếu minh bạch",
+                "về cách làm, ghi công và chi phí."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tuần này Anthropic cũng tung",
+                "hàng loạt khám phá trong sinh học.",
+                "Cùng một cách công bố."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Anthropic Claude biology discoveries"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình tin một điều:",
+                "người kiểm tra quan trọng hơn",
+                "người tạo ra kết quả."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn làm sản phẩm AI:",
+                "đừng giao 900 trang rồi bỏ đi.",
+                "Hãy cho người dùng cách kiểm lại."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": 900,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn dùng AI đi làm:",
+                "AI đưa ra 900 trang",
+                "không có nghĩa bạn được bỏ bước đọc."
+              ],
+              "variant": "numeral",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": 900,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "900 trang. 60 năm.",
+                "Hai năm kiểm chứng.",
+                "Tua lại đầu mà đếm xem."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": 900,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn tin ai hơn?",
+                "Phòng lab tuyên bố nhanh,",
+                "hay cộng đồng mất hai năm?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Hook",
+              "card_start": 0
+            },
+            {
+              "label": "Bài toán 60 năm",
+              "card_start": 3
+            },
+            {
+              "label": "Ba bài toán trong ba tháng",
+              "card_start": 11
+            },
+            {
+              "label": "Tiền thưởng và luật chơi",
+              "card_start": 17
+            },
+            {
+              "label": "Thứ kỳ lạ nhất",
+              "card_start": 24
+            },
+            {
+              "label": "Bài học cho bạn",
+              "card_start": 28
+            }
+          ]
+        },
+        "script_path": "output/2026-12-21/2026-12-21-morning-openai-claims-to-have-solved-another-pre/video/script.json",
+        "script_msg_id": null,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
