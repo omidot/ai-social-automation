@@ -2,7 +2,7 @@
   "date": "2026-12-21",
   "posts": {
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "style": "mono-split",
