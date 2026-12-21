@@ -760,6 +760,840 @@
           "tiktok": null
         }
       }
+    },
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Hà Nội khởi công Tổ hợp công nghệ cao và Trung tâm dữ liệu AI 7.600 tỷ đồng",
+      "style": "white-magazine",
+      "topic_key": "ha-noi-khoi-cong-to-hop-cong-nghe-cao-va-trung-tam",
+      "text_fb": "7.600 tỷ đồng. Hà Nội khởi công Tổ hợp công nghệ cao và Trung tâm dữ liệu AI, theo VietnamPlus.\n\nBạn có thể lướt qua vì nghĩ đây là chuyện của nhà đầu tư và kỹ sư. Mình nghĩ khác. Cuộc chơi AI đang lan từ màn hình xuống mặt đất: đất, điện, máy chủ, đường truyền.\n\nTrước đây, nói tới AI là nói tới app nào hay, prompt nào xịn. Giờ có thêm một câu hỏi nặng ký hơn: máy chạy ở đâu?\n\nNhưng đừng vội ăn mừng. Khởi công chưa phải vận hành. Một trung tâm dữ liệu không tự làm bạn giỏi hơn. Nó cũng không tự biến một doanh nghiệp lộn xộn thành doanh nghiệp dùng AI tốt. Hạ tầng là con đường. Đi đâu trên con đường đó là việc của bạn.\n\nMình tin thế này: người hưởng lợi từ hạ tầng mới là người đã có sẵn việc thật để đặt lên nó. Một quy trình rõ ràng. Một bộ dữ liệu sạch. Một bài toán đáng giải.\n\nNếu bạn đang làm văn phòng, hãy chọn một việc lặp lại mỗi tuần và tập giao cho AI. Nếu bạn đang kinh doanh, hãy gom dữ liệu khách hàng, đơn hàng, câu hỏi thường gặp về một chỗ, đúng quy định bảo mật. Nếu bạn đang học công nghệ, đừng chỉ học cách gọi mô hình. Hãy hiểu cả dữ liệu và hệ thống phía sau.\n\nBê tông cần thời gian. Khoảng thời gian đó là của bạn. Dùng nó hoặc phí nó.\n\nTheo bạn, thứ đang cản người Việt dùng AI hiệu quả là hạ tầng hay kỹ năng?\n\nNguồn: Vietnam+ (VietnamPlus)",
+      "text_ig": "7.600 tỷ đồng cho dự án tổ hợp công nghệ cao và trung tâm dữ liệu AI tại Hà Nội. Hạ tầng là con đường. Kỹ năng quyết định bạn đi được bao xa. Bạn đã chuẩn bị gì?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#AI",
+        "#TriTueNhanTao",
+        "#TrungTamDuLieu",
+        "#DataCenter",
+        "#HaTangAI",
+        "#HaNoi",
+        "#CongNgheCao",
+        "#ChuyenDoiSo",
+        "#KyNangAI",
+        "#UngDungAI"
+      ],
+      "images": [
+        "assets/posts/2026-12-21/evening/01.jpg",
+        "assets/posts/2026-12-21/evening/02.jpg",
+        "assets/posts/2026-12-21/evening/03.jpg",
+        "assets/posts/2026-12-21/evening/04.jpg",
+        "assets/posts/2026-12-21/evening/05.jpg",
+        "assets/posts/2026-12-21/evening/06.jpg",
+        "assets/posts/2026-12-21/evening/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/evening/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-21/evening/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "Vietnam+ (VietnamPlus)",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWml6bWVvU0VfMjFMaWROaENBcHVTV29GOFliMnltbDN2WlFqREd0Z3k1c2xnT1ZzVnRrTnFLMnY5b1dmcjVRa2pUSVBVMHlLTnR4T3B2VG1KdU1FV044SGIxaENLTVNqel82VExiQURYeDJDVU4yYm5BdVZ0VHVqRzA3UlNSYWZHYjBCU2Y2Ql9ScWtOaEhPRC1YalNySXRubGt0WU5scGUtQ3BJQ3prVGFoeURWRGJH?oc=5"
+        },
+        {
+          "name": "Báo Dân trí",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdWNxbjRMOHdpV3hYRWMzMTNVVUF1UWZMOEd5blRtZmUzYUxoS2RyemE4cWxhTGE0M1BkRVB2bXliazdlT2Y1RW44UWNxbXZxc2xaZ0tvZ09iNzljMHl1WVpJenllYXp6SWtLTHJXT0ZpSUFfaTJHX2plZTdZdlpENjBmQ1FMWWppdVF6NVRuUThsZFJXbk1wM3dxc1hVdWViTl9QYTg2V0g4ZWVNUldSRTB0YzlWc2RCZ0RfZFNqdi12aXM?oc=5"
+        },
+        {
+          "name": "Thời báo Tài chính Việt Nam",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTnVCRW5IbmVWUUQ4Xzg1VVNmbTIzTFBLSW12elZfM3VzLWVIajhuRUtlUEUwWEFmQUl3Rm5Ia3Nhc1kxWkFDMDdTUUUtQU02OUdVYlNlLWdFTUpXZkZLT1J6VWdWeVBRNkhtY3FRRThSV1djWnhfS1U1c3ZuUUJYQXdXSWJOdVBiV0t6dkszYWFlLTE0R29wU0RPWW4ybXI5WTJzQXpwc2ZHMVFRY0hma2lXM0xwVDlqM0wyY1phbFFwbUU?oc=5"
+        },
+        {
+          "name": "Mekong ASEAN",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVXRQSXJ6WXc4bkFXV0VTU01wSFcxNTlIUXNUOXg2OVJwVlREREI3anc2VU94WEhZa3dQM2RQUE1sQkh4bWttaU5qQllVTDdTOFhlcU1DMGlXeVhvTy1kM01yN2I3OEdYaWU0dU44V2lyMmxubjVtOFZKWlN4cHlVUmlSU0g5R2t1d0J5UnVmZ295NU1IU3M1OGtvUmp1bFFGVGtFS1dPYzJZZw?oc=5"
+        },
+        {
+          "name": "Bloomberg Businessweek Vietnam",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEVhWkV1Y3Job3p6azdjTWRGM3BDbllMSzNyeF9nZXJoRi1RbWd3aDVIdE5iMUpydXAtalF6OWZiQml6ZWljd3hMUGNFTE03cF9QaTB0cmxhSkFadVhnM3h5M29uQzFPbFdKNDNKRmVqOVczbkZWVEZvTm84WUZlakItVThldw?oc=5"
+        },
+        {
+          "name": "Báo Tin tức và Dân tộc - TTXVN",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZlYybml6TU1VQWhfMEJUbDlFY201alhEUWFCb2N3S0d0UzB4OC1XSGp1bm40M3F2UlRxUGtxYV9mRnBDZXgxWjJ2aUl5ejZweHprOGNaZVFyUDFpRDlLbjFRN2xTVGFiakRqVmEzQW1mTTNUZ0doNjFBek1oTmJYYTM0SEZEbVk4WmZqV3h5VktnQVFvZ19LZlJpZTRscGs?oc=5"
+        }
+      ],
+      "angle": "xu-huong",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWml6bWVvU0VfMjFMaWROaENBcHVTV29GOFliMnltbDN2WlFqREd0Z3k1c2xnT1ZzVnRrTnFLMnY5b1dmcjVRa2pUSVBVMHlLTnR4T3B2VG1KdU1FV044SGIxaENLTVNqel82VExiQURYeDJDVU4yYm5BdVZ0VHVqRzA3UlNSYWZHYjBCU2Y2Ql9ScWtOaEhPRC1YalNySXRubGt0WU5scGUtQ3BJQ3prVGFoeURWRGJH?oc=5",
+        "extra_sources": [
+          {
+            "name": "Báo Dân trí",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdWNxbjRMOHdpV3hYRWMzMTNVVUF1UWZMOEd5blRtZmUzYUxoS2RyemE4cWxhTGE0M1BkRVB2bXliazdlT2Y1RW44UWNxbXZxc2xaZ0tvZ09iNzljMHl1WVpJenllYXp6SWtLTHJXT0ZpSUFfaTJHX2plZTdZdlpENjBmQ1FMWWppdVF6NVRuUThsZFJXbk1wM3dxc1hVdWViTl9QYTg2V0g4ZWVNUldSRTB0YzlWc2RCZ0RfZFNqdi12aXM?oc=5"
+          },
+          {
+            "name": "Thời báo Tài chính Việt Nam",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTnVCRW5IbmVWUUQ4Xzg1VVNmbTIzTFBLSW12elZfM3VzLWVIajhuRUtlUEUwWEFmQUl3Rm5Ia3Nhc1kxWkFDMDdTUUUtQU02OUdVYlNlLWdFTUpXZkZLT1J6VWdWeVBRNkhtY3FRRThSV1djWnhfS1U1c3ZuUUJYQXdXSWJOdVBiV0t6dkszYWFlLTE0R29wU0RPWW4ybXI5WTJzQXpwc2ZHMVFRY0hma2lXM0xwVDlqM0wyY1phbFFwbUU?oc=5"
+          },
+          {
+            "name": "Mekong ASEAN",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVXRQSXJ6WXc4bkFXV0VTU01wSFcxNTlIUXNUOXg2OVJwVlREREI3anc2VU94WEhZa3dQM2RQUE1sQkh4bWttaU5qQllVTDdTOFhlcU1DMGlXeVhvTy1kM01yN2I3OEdYaWU0dU44V2lyMmxubjVtOFZKWlN4cHlVUmlSU0g5R2t1d0J5UnVmZ295NU1IU3M1OGtvUmp1bFFGVGtFS1dPYzJZZw?oc=5"
+          },
+          {
+            "name": "Bloomberg Businessweek Vietnam",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEVhWkV1Y3Job3p6azdjTWRGM3BDbllMSzNyeF9nZXJoRi1RbWd3aDVIdE5iMUpydXAtalF6OWZiQml6ZWljd3hMUGNFTE03cF9QaTB0cmxhSkFadVhnM3h5M29uQzFPbFdKNDNKRmVqOVczbkZWVEZvTm84WUZlakItVThldw?oc=5"
+          },
+          {
+            "name": "Báo Tin tức và Dân tộc - TTXVN",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZlYybml6TU1VQWhfMEJUbDlFY201alhEUWFCb2N3S0d0UzB4OC1XSGp1bm40M3F2UlRxUGtxYV9mRnBDZXgxWjJ2aUl5ejZweHprOGNaZVFyUDFpRDlLbjFRN2xTVGFiakRqVmEzQW1mTTNUZ0doNjFBek1oTmJYYTM0SEZEbVk4WmZqV3h5VktnQVFvZ19LZlJpZTRscGs?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "7.600 tỷ: Hà Nội xây trung tâm dữ liệu AI, bạn được gì?",
+          "description": "Hà Nội khởi công Tổ hợp công nghệ cao và Trung tâm dữ liệu AI 7.600 tỷ đồng, theo VietnamPlus. Khởi công chưa phải vận hành, và hạ tầng mới không tự làm bạn giỏi hơn. Video này nói rõ bạn nên chuẩn bị gì ngay từ bây giờ. Theo dõi A Hít Official để hiểu AI theo cách dùng được.",
+          "hashtags": [
+            "#AHitOfficial",
+            "#AI",
+            "#TriTueNhanTao",
+            "#HaNoi",
+            "#TrungTamDuLieu",
+            "#CongNgheCao",
+            "#HaTangSo",
+            "#KyNangAI",
+            "#XuHuongAI",
+            "#CongNghe"
+          ],
+          "keywords": [
+            "trung tâm dữ liệu AI",
+            "Hà Nội khởi công 7.600 tỷ",
+            "tổ hợp công nghệ cao Hà Nội",
+            "hạ tầng AI Việt Nam",
+            "trí tuệ nhân tạo",
+            "kỹ năng dùng AI",
+            "AI cho dân văn phòng"
+          ],
+          "tiktok_caption": "7.600 tỷ cho công nghệ cao và dữ liệu AI ở Hà Nội. Bạn thiếu hạ tầng hay kỹ năng? #AI #HaNoi #TrungTamDuLieu #KyNangAI"
+        },
+        "spoken_text": "7.600 tỷ đồng. Hà Nội vừa khởi công một dự án cho thời AI.\nTên dự án: Tổ hợp công nghệ cao và Trung tâm dữ liệu AI.\nCuối video, mình nói một thứ mà 7.600 tỷ không mua được. Thứ đó nằm ở bạn.\nBạn định lướt qua? Vì đây là chuyện nhà đầu tư? Chuyện của mấy kỹ sư?\nMình nghĩ ngược lại. Thứ được khởi công hôm nay có thể chạm vào việc bạn làm.\nBấy lâu, bạn gặp AI ở đâu? Trong điện thoại. Trong một ô chat.\nNhẹ tênh. Bấm là chạy. Nên bạn dễ tưởng AI sống ở đâu đó trên mây.\nKhông có đám mây nào cả. Chỉ có máy thật, đặt ở một nơi thật.\nTrung tâm dữ liệu là gì? Hiểu đơn giản: một nhà máy chứa máy tính chạy ngày đêm.\nBạn gõ một câu hỏi. Ở đâu đó, máy chủ nhận lấy, tính toán, rồi trả lời bạn.\nMuốn vậy, phải có đủ thứ. Đất để xây. Điện để chạy. Làm mát. Đường truyền.\nVậy nên cuộc đua AI không chỉ là đua phần mềm. Nó là đua bê tông nữa.\nNghe đến đây, dễ phấn khích. Khoan. Khởi công chưa phải vận hành.\nHôm nay là vạch xuất phát. Chưa phải ngày bạn dùng được thứ gì từ đó.\nVà một tiêu đề đẹp chưa trả lời được bốn câu. Mình sẽ theo dõi cả bốn.\nMột: bao giờ chạy thật? Hai: sức tính toán bao nhiêu? Tức là gánh được bao nhiêu việc.\nBa: ai được dùng? Bốn: dùng với giá nào? Công ty nhỏ có chen vào nổi?\nCon số to làm bạn chú ý. Bốn câu trả lời kia mới cho biết nó đáng gì.\nGiờ tới phần khó nghe. Hạ tầng mới không chia đều lợi ích.\nMở một con đường lớn, người có hàng để chở đi được trước.\nNgười tay không đứng nhìn xe chạy. Đường đẹp đến mấy cũng vậy.\nVới AI, hàng để chở là gì? Quy trình rõ. Dữ liệu sạch. Một bài toán đáng giải.\nDữ liệu sạch nghĩa là đúng, đủ, không trùng lặp, tìm phát ra ngay.\nCông việc đang rối, thêm AI chỉ rối nhanh hơn. Máy mạnh không dọn hộ bạn.\nBạn làm văn phòng? Chọn một việc lặp lại mỗi tuần. Tập giao nó cho AI.\nLàm xong, tự tay kiểm lại. Sai ở đâu, sửa câu lệnh đó. Đấy mới là học.\nBạn đang kinh doanh? Gom khách hàng, đơn hàng, câu hỏi về một chỗ. Giữ đúng bảo mật.\nBạn học công nghệ? Đừng chỉ học cách gọi mô hình. Tức là gửi lệnh cho AI.\nHãy hiểu dữ liệu đi đâu. Hệ thống phía sau chạy ra sao. Đó là phần khó thay thế.\nBạn làm sản phẩm AI? Hỏi ngay: máy của mình chạy ở đâu, tốn bao nhiêu?\nCòn lời hứa đầu video. Thứ 7.600 tỷ không mua được: bạn biết việc nào đáng giao AI.\nKhông ai xây hộ bạn thứ đó. Máy chủ thì mua được. Thói quen thì phải tự luyện.\nBê tông cần thời gian. Khoảng thời gian đó là của bạn. Dùng nó, hoặc phí nó.\n7.600 tỷ đã khởi công. Cái đang cản bạn: hạ tầng hay kỹ năng? Chọn một.",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "7.600 tỷ đồng.",
+                "Hà Nội vừa khởi công",
+                "một dự án cho thời AI."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": 7600,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tên dự án: Tổ hợp công nghệ cao",
+                "và Trung tâm dữ liệu AI."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Hà Nội khởi công Tổ hợp công nghệ cao Trung tâm dữ liệu AI VietnamPlus"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cuối video, mình nói một thứ",
+                "mà 7.600 tỷ không mua được.",
+                "Thứ đó nằm ở bạn."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": 7600,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn định lướt qua?",
+                "Vì đây là chuyện nhà đầu tư?",
+                "Chuyện của mấy kỹ sư?"
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình nghĩ ngược lại.",
+                "Thứ được khởi công hôm nay",
+                "có thể chạm vào việc bạn làm."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bấy lâu, bạn gặp AI ở đâu?",
+                "Trong điện thoại.",
+                "Trong một ô chat."
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Ứng dụng"
+                  },
+                  {
+                    "label": "Ô chat"
+                  },
+                  {
+                    "label": "Câu lệnh"
+                  }
+                ],
+                "unit": "",
+                "title": "AI bạn nhìn thấy"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhẹ tênh. Bấm là chạy.",
+                "Nên bạn dễ tưởng",
+                "AI sống ở đâu đó trên mây."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không có đám mây nào cả.",
+                "Chỉ có máy thật,",
+                "đặt ở một nơi thật."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trung tâm dữ liệu là gì?",
+                "Hiểu đơn giản: một nhà máy",
+                "chứa máy tính chạy ngày đêm."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn gõ một câu hỏi.",
+                "Ở đâu đó, máy chủ nhận lấy,",
+                "tính toán, rồi trả lời bạn."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Muốn vậy, phải có đủ thứ.",
+                "Đất để xây. Điện để chạy.",
+                "Làm mát. Đường truyền."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Đất"
+                  },
+                  {
+                    "label": "Điện"
+                  },
+                  {
+                    "label": "Làm mát"
+                  },
+                  {
+                    "label": "Đường truyền"
+                  }
+                ],
+                "unit": "",
+                "title": "Một trung tâm dữ liệu cần gì"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vậy nên cuộc đua AI",
+                "không chỉ là đua phần mềm.",
+                "Nó là đua bê tông nữa."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghe đến đây, dễ phấn khích.",
+                "Khoan.",
+                "Khởi công chưa phải vận hành."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hôm nay là vạch xuất phát.",
+                "Chưa phải ngày bạn",
+                "dùng được thứ gì từ đó."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Khởi công: bắt đầu xây"
+                  },
+                  {
+                    "label": "Vận hành: bắt đầu chạy"
+                  }
+                ],
+                "unit": "",
+                "title": "Hai mốc khác nhau"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và một tiêu đề đẹp",
+                "chưa trả lời được bốn câu.",
+                "Mình sẽ theo dõi cả bốn."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một: bao giờ chạy thật?",
+                "Hai: sức tính toán bao nhiêu?",
+                "Tức là gánh được bao nhiêu việc."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Bao giờ chạy?"
+                  },
+                  {
+                    "label": "Mạnh cỡ nào?"
+                  },
+                  {
+                    "label": "Ai được dùng?"
+                  },
+                  {
+                    "label": "Giá bao nhiêu?"
+                  }
+                ],
+                "unit": "",
+                "title": "Câu hỏi cần theo dõi"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ba: ai được dùng?",
+                "Bốn: dùng với giá nào?",
+                "Công ty nhỏ có chen vào nổi?"
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Con số to làm bạn chú ý.",
+                "Bốn câu trả lời kia",
+                "mới cho biết nó đáng gì."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ tới phần khó nghe.",
+                "Hạ tầng mới",
+                "không chia đều lợi ích."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mở một con đường lớn,",
+                "người có hàng để chở",
+                "đi được trước."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người tay không",
+                "đứng nhìn xe chạy.",
+                "Đường đẹp đến mấy cũng vậy."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Với AI, hàng để chở là gì?",
+                "Quy trình rõ. Dữ liệu sạch.",
+                "Một bài toán đáng giải."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Quy trình rõ"
+                  },
+                  {
+                    "label": "Dữ liệu sạch"
+                  },
+                  {
+                    "label": "Bài toán đáng giải"
+                  }
+                ],
+                "unit": "",
+                "title": "Thứ bạn phải có sẵn"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Dữ liệu sạch nghĩa là",
+                "đúng, đủ, không trùng lặp,",
+                "tìm phát ra ngay."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Công việc đang rối,",
+                "thêm AI chỉ rối nhanh hơn.",
+                "Máy mạnh không dọn hộ bạn."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn làm văn phòng?",
+                "Chọn một việc lặp lại mỗi tuần.",
+                "Tập giao nó cho AI."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Soạn email"
+                  },
+                  {
+                    "label": "Tóm tắt họp"
+                  },
+                  {
+                    "label": "Làm báo cáo"
+                  }
+                ],
+                "unit": "",
+                "title": "Việc để thử trước"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Làm xong, tự tay kiểm lại.",
+                "Sai ở đâu, sửa câu lệnh đó.",
+                "Đấy mới là học."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đang kinh doanh?",
+                "Gom khách hàng, đơn hàng, câu hỏi",
+                "về một chỗ. Giữ đúng bảo mật."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Khách hàng"
+                  },
+                  {
+                    "label": "Đơn hàng"
+                  },
+                  {
+                    "label": "Câu hỏi thường gặp"
+                  }
+                ],
+                "unit": "",
+                "title": "Dữ liệu cần gom"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn học công nghệ?",
+                "Đừng chỉ học cách gọi mô hình.",
+                "Tức là gửi lệnh cho AI."
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy hiểu dữ liệu đi đâu.",
+                "Hệ thống phía sau chạy ra sao.",
+                "Đó là phần khó thay thế."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn làm sản phẩm AI?",
+                "Hỏi ngay: máy của mình",
+                "chạy ở đâu, tốn bao nhiêu?"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "trung tâm dữ liệu AI máy chủ"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn lời hứa đầu video.",
+                "Thứ 7.600 tỷ không mua được:",
+                "bạn biết việc nào đáng giao AI."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": 7600,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không ai xây hộ bạn thứ đó.",
+                "Máy chủ thì mua được.",
+                "Thói quen thì phải tự luyện."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bê tông cần thời gian.",
+                "Khoảng thời gian đó là của bạn.",
+                "Dùng nó, hoặc phí nó."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "7.600 tỷ đã khởi công.",
+                "Cái đang cản bạn: hạ tầng",
+                "hay kỹ năng? Chọn một."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Hạ tầng"
+                  },
+                  {
+                    "label": "Kỹ năng"
+                  }
+                ],
+                "unit": "",
+                "title": "Bạn chọn phe nào?"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú mở màn",
+              "card_start": 0
+            },
+            {
+              "label": "Xuống mặt đất",
+              "card_start": 6
+            },
+            {
+              "label": "Đừng vội mừng",
+              "card_start": 12
+            },
+            {
+              "label": "Ai hưởng lợi",
+              "card_start": 18
+            },
+            {
+              "label": "Việc của bạn",
+              "card_start": 24
+            },
+            {
+              "label": "Chốt",
+              "card_start": 30
+            }
+          ]
+        },
+        "script_path": "output/2026-12-21/2026-12-21-evening-ha-noi-khoi-cong-to-hop-cong-nghe-cao-va/video/script.json",
+        "script_msg_id": null,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
     }
   }
 }
