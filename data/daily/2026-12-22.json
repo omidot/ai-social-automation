@@ -1007,7 +1007,7 @@
       }
     },
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Bringing real-time security oversight to AI agents",
       "style": "warm-magazine",
