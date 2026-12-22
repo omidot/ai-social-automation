@@ -1005,6 +1005,962 @@
           "tiktok": null
         }
       }
+    },
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Bringing real-time security oversight to AI agents",
+      "style": "warm-magazine",
+      "topic_key": "bringing-real-time-security-oversight-to-ai-agents",
+      "text_fb": "Google không để AI một mình canh AI. Bạn cũng đừng.\n\nHình dung thế này. Bạn giao việc cho một AI agent. Nó đọc web, mở file, chạy lệnh. Rồi nó gặp một trang có dòng chỉ dẫn độc được giấu kỹ. Bạn không thấy. Nó thấy. Và nó có thể dùng chính quyền bạn cấp để tuồn dữ liệu ra ngoài.\n\nĐó là chỗ cuộc chơi đổi. Với chatbot, bạn lo nó nói sai. Với agent, bạn phải lo nó làm sai.\n\nGoogle DeepMind vừa chia sẻ đánh giá ban đầu về một agent giám sát an ninh. Nó soi hành động trước khi hành động đó xảy ra. Việc thường thì cho qua. Mối nguy phát hiện được thì chặn. Việc rủi ro cao thì dừng, hoặc chờ người duyệt.\n\nĐiểm đáng học nhất: phần lớn quyết định nằm trong code. AI chỉ được gọi khi cần.\n\nTheo Google, khi bị tấn công trực diện trong thử nghiệm, cách lai này để lọt ít hơn 4 lần so với bộ giám sát thuần AI. Gần 99% hành động trong quy trình nội bộ vẫn chạy mà không bị ngắt.\n\nMình tin thế này: viết thêm vào prompt câu \"hãy cẩn thận\" không phải là bảo mật. Đó là cầu may. Thứ quyết định là agent được phép làm gì, và ai chặn nó lúc nó sắp làm bậy.\n\nNếu bạn đang để agent tự chạy, hãy giới hạn quyền của nó. Bắt nó xin phép trước khi xóa hay gửi dữ liệu. Và nhớ: chính Google cũng nói không lớp bảo vệ nào chặn được mọi cuộc tấn công.\n\nBạn đang cho agent của mình tự làm tới đâu?\n\nNguồn: Google DeepMind",
+      "text_ig": "Chatbot nói sai, bạn sửa. Agent làm sai, dữ liệu có thể đã đi mất. Google chọn để code giữ phần lớn quyết định, AI chỉ hỗ trợ khi cần. Agent của bạn đang được tự làm tới đâu?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#AI",
+        "#AIAgent",
+        "#GoogleDeepMind",
+        "#Gemini",
+        "#Antigravity",
+        "#BaoMatAI",
+        "#PromptInjection",
+        "#AnToanThongTin",
+        "#TuDongHoa",
+        "#CongNghe"
+      ],
+      "images": [
+        "assets/posts/2026-12-22/evening/01.jpg",
+        "assets/posts/2026-12-22/evening/02.jpg",
+        "assets/posts/2026-12-22/evening/03.jpg",
+        "assets/posts/2026-12-22/evening/04.jpg",
+        "assets/posts/2026-12-22/evening/05.jpg",
+        "assets/posts/2026-12-22/evening/06.jpg",
+        "assets/posts/2026-12-22/evening/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/evening/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/evening/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        }
+      ],
+      "angle": "xu-huong",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "extra_sources": null,
+        "meta": {
+          "title": "Google bớt giao cho AI, đòn tấn công lọt ít hơn 4 lần",
+          "description": "AI agent chạy lệnh, đọc web, mở file, và có thể bị dụ bằng những dòng lệnh giấu kín. Google DeepMind chia sẻ cách kết hợp code, công cụ bảo mật và AI để soi hành động trước khi nó xảy ra. Nhưng chính Google cũng nói không lớp bảo vệ nào chặn được mọi cuộc tấn công. Theo dõi A Hít Official để hiểu AI qua những bài học dùng được.",
+          "hashtags": [
+            "#AI",
+            "#AIAgent",
+            "#GoogleDeepMind",
+            "#BaoMatAI",
+            "#PromptInjection",
+            "#Gemini",
+            "#Antigravity",
+            "#AnToanThongTin",
+            "#CongNghe",
+            "#AHitOfficial"
+          ],
+          "keywords": [
+            "AI agent",
+            "bảo mật AI",
+            "Google DeepMind",
+            "prompt injection",
+            "Google Antigravity",
+            "Gemini",
+            "giám sát AI agent",
+            "an toàn AI"
+          ],
+          "tiktok_caption": "Google bớt giao cho AI, đòn lọt ít hơn 4 lần. Bạn chọn agent nhanh hay chắc? #AI #AIAgent #BaoMatAI #GoogleDeepMind"
+        },
+        "spoken_text": "Google DeepMind bớt giao việc cho AI. Đòn tấn công lọt ít hơn. Tới 4 lần.\nSo với bộ giám sát thuần AI. Nghe ngược đời? Cuối video còn một điều nữa. Chính Google tự thừa nhận.\nBắt đầu từ AI agent. Nghĩa là AI tự làm việc. Không chỉ trả lời bạn.\nNó chạy lệnh. Đọc nội dung bên ngoài. Mở file của bạn. Hết bước này sang bước khác.\nChatbot sai thì nói sai. Agent sai thì làm sai.\nMột bên làm bạn bực. Bên kia làm bạn mất dữ liệu.\nHình dung thế này. Bạn bảo agent đọc một trang web. Trong trang có lệnh giấu kín.\nBạn lướt qua, chẳng thấy gì. Agent đọc được. Và có thể làm theo.\nTrò này tên là prompt injection. Nói dễ hiểu: nhét lệnh lạ vào nội dung thường.\nTrang web. Tài liệu. Kho mã nguồn. Chỗ nào cũng gài được.\nMục tiêu của kẻ tấn công? Mượn chính quyền bạn đã cấp. Tuồn dữ liệu ra ngoài. Hoặc chạy mã trái phép.\nKhông cần phá cửa. Bạn đã đưa chìa khoá rồi.\nVậy đặt luật cứng là xong? Không. Việc mở quá, luật không bao hết.\nThế cho một AI khác canh? Kẻ canh cũng bị lừa được. Việc dài còn mất ngữ cảnh.\nGoogle DeepMind chọn đường thứ ba. Một agent giám sát an ninh. Đánh giá ban đầu vừa được chia sẻ.\nNó không chỉ đọc câu hỏi. Hay soi câu trả lời. Nó soi hành động. Trước khi hành động xảy ra.\nViệc thường? Cho qua, im lặng. Phát hiện mối nguy? Chặn. Việc rủi ro cao? Dừng, hoặc hỏi.\nVí dụ rủi ro cao: gửi dữ liệu tới trang lạ. Hay xoá phần việc chưa lưu.\nĐây mới là phần hay. Đa phần quyết định nằm trong code. AI chỉ được gọi khi cần.\nVì sao? Code khó bị lời ngon ngọt dụ. Đáng tin hơn, khó lách hơn.\nNó còn hỏi Open Source Insights. Công cụ Google soi mã nguồn mở. Để chặn mã độc đã biết.\nNó lần theo gốc của dữ liệu. File này từ đâu tới? Nhờ vậy bắt được đòn nhiều bước.\nCả lỗi ngớ ngẩn cũng canh. Lỡ tay xoá file dự án. Hay chạy lệnh khó quay đầu.\nGiờ tới con số. Đối thủ là một agent chuyên tấn công. Nó đánh thẳng vào hệ thống.\nĐòn lọt ít hơn 4 lần. So với chỉ dùng AI canh.\nBài học? Thêm AI chưa chắc thêm an toàn. Đặt AI đúng chỗ mới quan trọng.\nBên thứ ba cũng thử: Gray Swan AI. Một đơn vị đánh giá bên ngoài. Agent chạy Gemini 3.8 Flash.\nThêm lớp canh vào bảo vệ sẵn có. Đòn thành công giảm gần 3 lần.\nBài khó hơn: cả bầy agent. Chúng hợp sức soạn lệnh giấu. Kiểu tự tấn công để tìm lỗ hổng.\nĐòn thành công giảm một nửa. Tốt. Nhưng nửa còn lại vẫn lọt.\nCòn phiền không? Gần 99% hành động đi thẳng. Đo trên quy trình nội bộ Google.\nĐây là chỗ nhiều lớp bảo vệ chết. Hỏi liên tục, bạn bấm đồng ý bừa. Hỏi đúng lúc, bạn mới đọc.\nNó đã canh hàng chục triệu hành động. Của lập trình viên nội bộ Google. Không chỉ nằm trong phòng thí nghiệm.\nNgười dùng cá nhân cũng bắt đầu có. Google Antigravity, trong chế độ Auto. Và chạy code trong app Gemini.\nNhưng đừng hiểu là đã phủ hết. Antigravity mới bắt đầu từ việc chính. Như chạy lệnh và mở link web.\nVà đây chỉ là một lớp. Google còn cách ly môi trường chạy. Chống rò dữ liệu, giới hạn quyền.\nĐiều mình hứa ở đầu đây. Google tự nói: không lớp nào chặn được mọi đòn.\nÍt hơn 4 lần. Không phải bằng 0. Hai chuyện khác hẳn nhau.\nMình tin thế này. Dặn AI \"cẩn thận\" không phải bảo mật. Đó là cầu may.\nBạn đang làm sản phẩm AI? Đừng giao hết cho một mô hình. Việc rõ luật, để code quyết.\nBạn chỉ dùng agent? Cấp quyền vừa đủ cho việc đó. Đừng mở toang cả máy.\nXoá file. Gửi dữ liệu. Hai việc này, bắt nó xin phép. Và đọc kỹ trước khi bấm.\nGoogle DeepMind bớt giao cho AI. Để đòn lọt ít hơn 4 lần. Còn bạn đang giao bao nhiêu?\nChọn phe đi. Agent tự chạy cho nhanh? Hay dừng lại hỏi cho chắc?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Google DeepMind bớt giao việc cho AI.",
+                "Đòn tấn công lọt ít hơn.",
+                "Tới 4 lần."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Chỉ AI canh",
+                    "value": 4
+                  },
+                  {
+                    "label": "Cách lai",
+                    "value": 1
+                  }
+                ],
+                "unit": "phần",
+                "title": "Đòn tấn công lọt, tính tương đối"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "So với bộ giám sát thuần AI.",
+                "Nghe ngược đời?",
+                "Cuối video còn một điều nữa.",
+                "Chính Google tự thừa nhận."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bắt đầu từ AI agent.",
+                "Nghĩa là AI tự làm việc.",
+                "Không chỉ trả lời bạn."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó chạy lệnh.",
+                "Đọc nội dung bên ngoài.",
+                "Mở file của bạn.",
+                "Hết bước này sang bước khác."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Chạy lệnh"
+                  },
+                  {
+                    "label": "Đọc web"
+                  },
+                  {
+                    "label": "Mở file"
+                  }
+                ],
+                "unit": "",
+                "title": "Agent được chạm vào gì"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chatbot sai thì nói sai.",
+                "Agent sai thì làm sai."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một bên làm bạn bực.",
+                "Bên kia làm bạn mất dữ liệu."
+              ],
+              "variant": "strike",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hình dung thế này.",
+                "Bạn bảo agent đọc một trang web.",
+                "Trong trang có lệnh giấu kín."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn lướt qua, chẳng thấy gì.",
+                "Agent đọc được.",
+                "Và có thể làm theo."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trò này tên là prompt injection.",
+                "Nói dễ hiểu:",
+                "nhét lệnh lạ vào nội dung thường."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trang web.",
+                "Tài liệu.",
+                "Kho mã nguồn.",
+                "Chỗ nào cũng gài được."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Trang web"
+                  },
+                  {
+                    "label": "Tài liệu"
+                  },
+                  {
+                    "label": "Kho mã"
+                  }
+                ],
+                "unit": "",
+                "title": "Nơi lệnh độc có thể ẩn"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mục tiêu của kẻ tấn công?",
+                "Mượn chính quyền bạn đã cấp.",
+                "Tuồn dữ liệu ra ngoài.",
+                "Hoặc chạy mã trái phép."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không cần phá cửa.",
+                "Bạn đã đưa chìa khoá rồi."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vậy đặt luật cứng là xong?",
+                "Không.",
+                "Việc mở quá, luật không bao hết."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thế cho một AI khác canh?",
+                "Kẻ canh cũng bị lừa được.",
+                "Việc dài còn mất ngữ cảnh."
+              ],
+              "variant": "strike",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google DeepMind chọn đường thứ ba.",
+                "Một agent giám sát an ninh.",
+                "Đánh giá ban đầu vừa được chia sẻ."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Google DeepMind real-time security oversight AI agents blog"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó không chỉ đọc câu hỏi.",
+                "Hay soi câu trả lời.",
+                "Nó soi hành động.",
+                "Trước khi hành động xảy ra."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Việc thường? Cho qua, im lặng.",
+                "Phát hiện mối nguy? Chặn.",
+                "Việc rủi ro cao? Dừng, hoặc hỏi."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Cho qua"
+                  },
+                  {
+                    "label": "Chặn"
+                  },
+                  {
+                    "label": "Dừng / hỏi"
+                  }
+                ],
+                "unit": "",
+                "title": "Ba cách xử lý một hành động"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ví dụ rủi ro cao:",
+                "gửi dữ liệu tới trang lạ.",
+                "Hay xoá phần việc chưa lưu."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đây mới là phần hay.",
+                "Đa phần quyết định nằm trong code.",
+                "AI chỉ được gọi khi cần."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vì sao?",
+                "Code khó bị lời ngon ngọt dụ.",
+                "Đáng tin hơn, khó lách hơn."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó còn hỏi Open Source Insights.",
+                "Công cụ Google soi mã nguồn mở.",
+                "Để chặn mã độc đã biết."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Google Open Source Insights deps.dev"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó lần theo gốc của dữ liệu.",
+                "File này từ đâu tới?",
+                "Nhờ vậy bắt được đòn nhiều bước."
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cả lỗi ngớ ngẩn cũng canh.",
+                "Lỡ tay xoá file dự án.",
+                "Hay chạy lệnh khó quay đầu."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ tới con số.",
+                "Đối thủ là một agent chuyên tấn công.",
+                "Nó đánh thẳng vào hệ thống."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đòn lọt ít hơn 4 lần.",
+                "So với chỉ dùng AI canh."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": 4,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bài học?",
+                "Thêm AI chưa chắc thêm an toàn.",
+                "Đặt AI đúng chỗ mới quan trọng."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bên thứ ba cũng thử: Gray Swan AI.",
+                "Một đơn vị đánh giá bên ngoài.",
+                "Agent chạy Gemini 3.8 Flash."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Gray Swan AI security evaluations"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thêm lớp canh vào bảo vệ sẵn có.",
+                "Đòn thành công giảm gần 3 lần."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bài khó hơn: cả bầy agent.",
+                "Chúng hợp sức soạn lệnh giấu.",
+                "Kiểu tự tấn công để tìm lỗ hổng."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đòn thành công giảm một nửa.",
+                "Tốt.",
+                "Nhưng nửa còn lại vẫn lọt."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Trước",
+                    "value": 2
+                  },
+                  {
+                    "label": "Có giám sát",
+                    "value": 1
+                  }
+                ],
+                "unit": "phần",
+                "title": "Thử bầy agent tấn công, tương đối"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn phiền không?",
+                "Gần 99% hành động đi thẳng.",
+                "Đo trên quy trình nội bộ Google."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "gauge",
+                "items": [
+                  {
+                    "label": "Không bị ngắt",
+                    "value": 99
+                  },
+                  {
+                    "label": "Tổng",
+                    "value": 100
+                  }
+                ],
+                "unit": "%",
+                "title": "Gần 99% chạy không bị ngắt"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đây là chỗ nhiều lớp bảo vệ chết.",
+                "Hỏi liên tục, bạn bấm đồng ý bừa.",
+                "Hỏi đúng lúc, bạn mới đọc."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó đã canh hàng chục triệu hành động.",
+                "Của lập trình viên nội bộ Google.",
+                "Không chỉ nằm trong phòng thí nghiệm."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người dùng cá nhân cũng bắt đầu có.",
+                "Google Antigravity, trong chế độ Auto.",
+                "Và chạy code trong app Gemini."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Google Antigravity Auto mode"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng đừng hiểu là đã phủ hết.",
+                "Antigravity mới bắt đầu từ việc chính.",
+                "Như chạy lệnh và mở link web."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và đây chỉ là một lớp.",
+                "Google còn cách ly môi trường chạy.",
+                "Chống rò dữ liệu, giới hạn quyền."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Cách ly"
+                  },
+                  {
+                    "label": "Chống rò dữ liệu"
+                  },
+                  {
+                    "label": "Phân quyền"
+                  },
+                  {
+                    "label": "AI giám sát"
+                  }
+                ],
+                "unit": "",
+                "title": "Các lớp phòng thủ khác"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Điều mình hứa ở đầu đây.",
+                "Google tự nói:",
+                "không lớp nào chặn được mọi đòn."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ít hơn 4 lần.",
+                "Không phải bằng 0.",
+                "Hai chuyện khác hẳn nhau."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": 4,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình tin thế này.",
+                "Dặn AI \"cẩn thận\" không phải bảo mật.",
+                "Đó là cầu may."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đang làm sản phẩm AI?",
+                "Đừng giao hết cho một mô hình.",
+                "Việc rõ luật, để code quyết."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn chỉ dùng agent?",
+                "Cấp quyền vừa đủ cho việc đó.",
+                "Đừng mở toang cả máy."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Xoá file. Gửi dữ liệu.",
+                "Hai việc này, bắt nó xin phép.",
+                "Và đọc kỹ trước khi bấm."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Xoá file"
+                  },
+                  {
+                    "label": "Gửi dữ liệu"
+                  }
+                ],
+                "unit": "",
+                "title": "Việc nên bắt agent xin phép"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google DeepMind bớt giao cho AI.",
+                "Để đòn lọt ít hơn 4 lần.",
+                "Còn bạn đang giao bao nhiêu?"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": 4,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chọn phe đi.",
+                "Agent tự chạy cho nhanh?",
+                "Hay dừng lại hỏi cho chắc?"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú ngược đời",
+              "card_start": 0
+            },
+            {
+              "label": "Cái bẫy",
+              "card_start": 6
+            },
+            {
+              "label": "Cách Google canh",
+              "card_start": 14
+            },
+            {
+              "label": "Con số",
+              "card_start": 23
+            },
+            {
+              "label": "Phần khó nghe",
+              "card_start": 32
+            },
+            {
+              "label": "Việc của bạn",
+              "card_start": 39
+            }
+          ]
+        },
+        "script_path": "output/2026-12-22/2026-12-22-evening-bringing-real-time-security-oversight-to/video/script.json",
+        "script_msg_id": 1909,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
     }
   }
 }
