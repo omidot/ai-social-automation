@@ -1,0 +1,1010 @@
+{
+  "date": "2026-12-22",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "style": "navy-magazine",
+      "topic_key": "anthropic-debuts-new-models-with-controversial-res",
+      "text_fb": "Anthropic siết Claude trong nghiên cứu AI, còn mô hình nội bộ của họ thì không bị siết.\n\nTheo The Verge, Claude Opus 5.6 có thêm lớp chặn với nghiên cứu phát triển AI nâng cao. Đồng sáng lập Sam McCandlish nói thẳng lý do: ông không muốn Claude tiếp tay cho một cuộc bùng nổ trí tuệ mà con người không kiểm soát nổi.\n\nNỗi lo đó đáng nghe. AI ngày càng giỏi tìm ra cách làm AI mạnh hơn. Phanh lại không phải chuyện ngớ ngẩn.\n\nNhưng cái phanh này có một chỗ rất khó nuốt. Người ngoài bị giới hạn. Bên trong thì không. Một người dùng Hacker News phản bác: nếu quá nguy hiểm để công chúng dùng, thì cũng quá nguy hiểm để tự dùng mà xây đời kế tiếp.\n\nNhiều ý kiến gọi đây là cách trói chân đối thủ. Anthropic nói quyết định này thuần vì an toàn. Mình không đọc được bụng ai. Mình chỉ tin một nguyên tắc: ai cầm phanh cũng phải cho người khác kiểm tra được chân mình đặt ở đâu. Lời “hãy tin chúng tôi” là chưa đủ, nhất là khi hãng đã thừa nhận hồi tháng 6 từng làm câu trả lời của Claude yếu đi mà không báo người dùng.\n\nBài học cho bạn: công cụ bạn thuê có luật riêng, và luật đó đổi được. Hôm nay là nghiên cứu AI. Nếu công việc của bạn dựa hẳn vào một mô hình, hãy giữ sẵn phương án hai và tự kiểm tra chất lượng đầu ra.\n\nTheo bạn, đây là an toàn thật hay là giữ lợi thế?\n\nNguồn: The Verge AI",
+      "text_ig": "Anthropic siết Claude trong nghiên cứu AI. Mô hình nội bộ thì không bị siết. An toàn có thể là lý do thật, nhưng “hãy tin chúng tôi” chưa đủ. Bạn tin không?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#AI",
+        "#TriTueNhanTao",
+        "#Anthropic",
+        "#Claude",
+        "#ClaudeOpus",
+        "#AnToanAI",
+        "#CongNgheAI",
+        "#TinAI",
+        "#GocNhinAI",
+        "#UngDungAI"
+      ],
+      "images": [
+        "assets/posts/2026-12-22/morning/01.jpg",
+        "assets/posts/2026-12-22/morning/02.jpg",
+        "assets/posts/2026-12-22/morning/03.jpg",
+        "assets/posts/2026-12-22/morning/04.jpg",
+        "assets/posts/2026-12-22/morning/05.jpg",
+        "assets/posts/2026-12-22/morning/06.jpg",
+        "assets/posts/2026-12-22/morning/07.jpg",
+        "assets/posts/2026-12-22/morning/08.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/morning/07.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-22/morning/08.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHk3Q2ROVDhlS043SFNxckZObUpWdnhYV183UTVrZlgta1lTa3h4cnBJVUhUSUJSTXNIU2tHTTl2bVMtRElvZGozWGdIRGY2ZElqUjZ5bHRUUHdtT3JTS1MxVEdqT2Fsc0JQdDlERi1MdHpnNWpSaENONWhhODA4Qm45U21LcWQwMm5PLTgxa1pDWVdWeDBVRXB5V1NHSzA?oc=5"
+        },
+        {
+          "name": "GenK.vn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY3dFMmZzS292WXVyaHpJbzFfMTg2MmZXMUJBbFdyT2RESGpSS2VuNWJxZ2kyb2dEN1pUdzlQNi1JSmpxTmsyZU1waUdlTUE4eFVnUEp3Qmc1VnVQSE5yQUVqQnRfMWpuM2twV1BtNHBXYTJlMGN0ZkNJOTJoQWNFdDZsTTZYdFNuUF82VUhqZ3JuRnpvOUZr?oc=5"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNS2VSamhrLURYTXdPUlB5WmxXalVjYnp6Sm5tOXRLUHBBNkFFUWF6bTJZd2hGdHN4SDQ0SUROeU1xUDFWeGJIRE5RSlRtUk40LXJHd0RqM2RiQ3BnUW9kLWM5N1pPeHUtNmI4eUZMWU5YUENkUjRpZG1PaTRidjhDeUw3MjlJUXVUWDJDbWJUclIyeHpSaTNyaFVrQVNvTkQtd05sQmdBcm56OTZPcERMSVlIUkN1V2V2emZhcmlKMTM5enBHenhOZ2dVTE5QdjRkUk81VEZ4UXdrbGpfQ2ItSHpqdlNTSFQzcmZDRXN4VdIB9AFBVV95cUxNNW43QXZ2NGVzWDV3MEtwUDM3T1R4RG9xSWxKY0xHazBDNlZyclBXWDAtNkRIb1VfZmZLNWN5MUtha1FaMTM0eFFSbFpuOTJELWRaclV5bEdFSGVqXzlwNGI4UFo2YnlsS0FJM2ZxeWQ1YjRwdjRPSlBNOU9XbkJ1X3RvcWMyelVrUlpfWlBzS0tYMFU4QXNYbHVEa05OTHVUOVpwb1dpM1FpZWFvWG10ejk0UUplNFlXbXpMUHNGQ091NnhKUm5pSHpkUVpFdGFGWXM4emxyNmNtTFVrdy01akxrZlpFV3Z6RktkNGJXNk1idHBR?oc=5"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmduWUN0QjdtUG9WWmZmMHN0T3d5TlZaTnREcXFyT0h1dXNjbmZ6VEs2RGJ6dVhsek9paHk5TnpmakZfRDdPWmZVTWJ1dmZTNWNieXBQWFhlN09xblhWUHhNZ1BxdDFPalBSNXg0R2pGQVoza1MySHQ1ZEg5eVdmWFpqOUVTNlE1R2xoUDJQRW11ZHktOTQ0TGd5OEwxM3BrSWfSAacBQVVfeXFMTXVzRW8wOWowWlJBMFJsNThzVzFxUlY0cHN1MmdHcVI4UUNhMHZJSmJTNE1FbDJ4VTdWNXF0VTgwaEQzcFlRTTlQZmZ5ZEhtbEZiLXM1ZXBKX0dfZXZ1aEhpSjF6SWVPc1lEcHJoWGJvOG5CSUZ1NGMzaWtfc050MnFYRUlCekJXek1PSVAzZTRFRG9obVlXdnlkbXRYN3FvbkJHejJpcU0?oc=5"
+        },
+        {
+          "name": "Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWE0eUN4aC1xT0NMYXRiSGJtTGloanpmdGZkeWFxUnRtc3dhMkVOZk5JMWV1bXkyU0RZNkcxVEZSMnNDYUdmYVBWMFJfRXRYLVVYN3JfdE5ZdUlqdDZFdlZWb29xdVJUQzktazdFdXRQaTZNczl1Q09Ib1M3bXpWLWZPNU5tMEZNQVpSeFZkUjRTQzVpNmRzaTJrcFVSSnJ0eEJWb2VYeW5KbnQ5eUdRWk9nOTZTbWPSAbwBQVVfeXFMUHN3XzRkS19oYy1sZXNua3FpaFpjYkVUYXd6MC1MdDBpQjR4ZmZrOEJOWTdPekYzcE5yZmI4VURnVmUyVmM4NkxYZk5wRnpiRE5RT183ZUc1eTZLR0lfMlBtNGpxenctUVRYSFNXejNjanU3Mi1Del9IbnEtRkUzSm1xRm5ZS3RucDNERGc2b29sVndqb0k1eTgwempiOGFqM01ZZ1FmQVhkZlk3Y0tBejZmWDFWb0dpUUpHb2o?oc=5"
+        }
+      ],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "extra_sources": [
+          {
+            "name": "The Verge",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHk3Q2ROVDhlS043SFNxckZObUpWdnhYV183UTVrZlgta1lTa3h4cnBJVUhUSUJSTXNIU2tHTTl2bVMtRElvZGozWGdIRGY2ZElqUjZ5bHRUUHdtT3JTS1MxVEdqT2Fsc0JQdDlERi1MdHpnNWpSaENONWhhODA4Qm45U21LcWQwMm5PLTgxa1pDWVdWeDBVRXB5V1NHSzA?oc=5"
+          },
+          {
+            "name": "GenK.vn",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY3dFMmZzS292WXVyaHpJbzFfMTg2MmZXMUJBbFdyT2RESGpSS2VuNWJxZ2kyb2dEN1pUdzlQNi1JSmpxTmsyZU1waUdlTUE4eFVnUEp3Qmc1VnVQSE5yQUVqQnRfMWpuM2twV1BtNHBXYTJlMGN0ZkNJOTJoQWNFdDZsTTZYdFNuUF82VUhqZ3JuRnpvOUZr?oc=5"
+          },
+          {
+            "name": "Business Standard",
+            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNS2VSamhrLURYTXdPUlB5WmxXalVjYnp6Sm5tOXRLUHBBNkFFUWF6bTJZd2hGdHN4SDQ0SUROeU1xUDFWeGJIRE5RSlRtUk40LXJHd0RqM2RiQ3BnUW9kLWM5N1pPeHUtNmI4eUZMWU5YUENkUjRpZG1PaTRidjhDeUw3MjlJUXVUWDJDbWJUclIyeHpSaTNyaFVrQVNvTkQtd05sQmdBcm56OTZPcERMSVlIUkN1V2V2emZhcmlKMTM5enBHenhOZ2dVTE5QdjRkUk81VEZ4UXdrbGpfQ2ItSHpqdlNTSFQzcmZDRXN4VdIB9AFBVV95cUxNNW43QXZ2NGVzWDV3MEtwUDM3T1R4RG9xSWxKY0xHazBDNlZyclBXWDAtNkRIb1VfZmZLNWN5MUtha1FaMTM0eFFSbFpuOTJELWRaclV5bEdFSGVqXzlwNGI4UFo2YnlsS0FJM2ZxeWQ1YjRwdjRPSlBNOU9XbkJ1X3RvcWMyelVrUlpfWlBzS0tYMFU4QXNYbHVEa05OTHVUOVpwb1dpM1FpZWFvWG10ejk0UUplNFlXbXpMUHNGQ091NnhKUm5pSHpkUVpFdGFGWXM4emxyNmNtTFVrdy01akxrZlpFV3Z6RktkNGJXNk1idHBR?oc=5"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmduWUN0QjdtUG9WWmZmMHN0T3d5TlZaTnREcXFyT0h1dXNjbmZ6VEs2RGJ6dVhsek9paHk5TnpmakZfRDdPWmZVTWJ1dmZTNWNieXBQWFhlN09xblhWUHhNZ1BxdDFPalBSNXg0R2pGQVoza1MySHQ1ZEg5eVdmWFpqOUVTNlE1R2xoUDJQRW11ZHktOTQ0TGd5OEwxM3BrSWfSAacBQVVfeXFMTXVzRW8wOWowWlJBMFJsNThzVzFxUlY0cHN1MmdHcVI4UUNhMHZJSmJTNE1FbDJ4VTdWNXF0VTgwaEQzcFlRTTlQZmZ5ZEhtbEZiLXM1ZXBKX0dfZXZ1aEhpSjF6SWVPc1lEcHJoWGJvOG5CSUZ1NGMzaWtfc050MnFYRUlCekJXek1PSVAzZTRFRG9obVlXdnlkbXRYN3FvbkJHejJpcU0?oc=5"
+          },
+          {
+            "name": "Firstpost",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWE0eUN4aC1xT0NMYXRiSGJtTGloanpmdGZkeWFxUnRtc3dhMkVOZk5JMWV1bXkyU0RZNkcxVEZSMnNDYUdmYVBWMFJfRXRYLVVYN3JfdE5ZdUlqdDZFdlZWb29xdVJUQzktazdFdXRQaTZNczl1Q09Ib1M3bXpWLWZPNU5tMEZNQVpSeFZkUjRTQzVpNmRzaTJrcFVSSnJ0eEJWb2VYeW5KbnQ5eUdRWk9nOTZTbWPSAbwBQVVfeXFMUHN3XzRkS19oYy1sZXNua3FpaFpjYkVUYXd6MC1MdDBpQjR4ZmZrOEJOWTdPekYzcE5yZmI4VURnVmUyVmM4NkxYZk5wRnpiRE5RT183ZUc1eTZLR0lfMlBtNGpxenctUVRYSFNXejNjanU3Mi1Del9IbnEtRkUzSm1xRm5ZS3RucDNERGc2b29sVndqb0k1eTgwempiOGFqM01ZZ1FmQVhkZlk3Y0tBejZmWDFWb0dpUUpHb2o?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "Claude Opus 5.6: Anthropic khóa người ngoài, chừa chính mình?",
+          "description": "Anthropic ra Claude Opus 5.6 và Sonnet 5.6, kèm giới hạn gây tranh cãi về nghiên cứu AI. Giới hạn áp cho bên ngoài nhưng không áp cho mô hình nội bộ của hãng. An toàn thật hay giữ lợi thế? Theo dõi A Hít Official để xem AI dưới góc nhìn có chính kiến.",
+          "hashtags": [
+            "#AHitOfficial",
+            "#Anthropic",
+            "#Claude",
+            "#ClaudeOpus",
+            "#ClaudeSonnet",
+            "#AI",
+            "#TriTueNhanTao",
+            "#AnToanAI",
+            "#CongNghe",
+            "#TinAI"
+          ],
+          "keywords": [
+            "Anthropic",
+            "Claude Opus 5.6",
+            "Claude Sonnet 5.6",
+            "an toàn AI",
+            "nghiên cứu AI",
+            "pretraining",
+            "Sam McCandlish",
+            "The Verge"
+          ],
+          "tiktok_caption": "Anthropic khóa người ngoài, còn mình thì không. Bạn chọn phe nào? #Anthropic #Claude #AI #AnToanAI"
+        },
+        "spoken_text": "Anthropic vừa ra Claude Opus 5.6. Kèm một ổ khóa cho việc nghiên cứu AI.\nNgười ngoài bị khóa. Mô hình nội bộ Anthropic? Không bị.\nCuối video có một khoảng thời gian. Nó khiến câu “hãy tin chúng tôi” rất khó nuốt.\nThứ Hai, hai mô hình ra mắt. Claude Opus 5.6. Claude Sonnet 5.6.\nLời giới thiệu nghe rất hiền. Thông minh hơn cho code hằng ngày. Và công việc chuyên môn.\nNhưng tin lớn đã nổ từ trước. Anthropic chặn mô hình giúp nghiên cứu AI. Nhiều hơn bao giờ hết.\nChính đồng sáng lập cũng biết trước. “Chúng tôi đoán cách này sẽ không được ưa.”\nVậy cái gì bị chặn? Đầu tiên là pretraining.\nPretraining là gì? Là giai đoạn sớm nhất khi dựng một mô hình ngôn ngữ. Nói dễ hiểu: đổ móng.\nMóng quyết định ngôi nhà cao đến đâu. Anthropic không muốn Claude giúp người ngoài đổ móng đó.\nChưa hết. Sinh học và an ninh mạng vốn đã có rào.\nGiờ thêm ba lớp mới. Phá mã. Nghiên cứu AI nâng cao. Lạm dụng đầu ra hình ảnh.\nChi tiết dễ lọt: lớp chặn nghiên cứu AI nâng cao chỉ nằm trên Opus 5.6.\nĐội bảo mật và nhà khoa học sự sống có thể xin ngoại lệ. Phải qua chương trình xác minh.\nCòn bạn, người dùng bình thường? Hãng thừa nhận đang cẩn trọng quá tay. Yêu cầu vô hại vẫn có thể bị chặn.\nHãng hứa sẽ nới dần. Giống như đã làm với Claude Fable 5.\nVì sao làm vậy? Sam McCandlish, đồng sáng lập, trả lời. Để làm chậm một phần nghiên cứu AI.\nÔng viết: AI ngày càng giỏi tìm thuật toán làm AI mạnh hơn. Tức là máy giúp nâng cấp máy.\nVà thuật toán kiểu đó một khi đã lộ ra thì rất khó giữ kín.\nNỗi sợ lớn nhất của ông: một cuộc bùng nổ trí tuệ. AI tự mạnh lên, người không kìm nổi.\nEmily Dalton Smith phụ trách an toàn sản phẩm. Nói với The Verge: quyết định này hoàn toàn vì an toàn.\nMục tiêu họ nêu: ngăn người khác tạo mô hình tương tự mà thiếu rào chắn đi kèm.\nMcCandlish còn nói thêm một điều. Lần này khóa không bật theo câu hỏi. Nó nằm sẵn trong mô hình.\nHọ giới hạn điều Claude biết. Không dạy Claude phá việc, giấu năng lực hay lừa bạn.\nNghe ổn? Internet không nghĩ vậy.\nChỉ trích lan rộng: đây là cố tình trói chân đối thủ.\nVì bài blog chính thức ghi rõ: giới hạn cho bên ngoài không áp cho mô hình nội bộ.\nMột người dùng Hacker News đâm thẳng. Quá nguy hiểm cho công chúng? Thì cũng quá nguy hiểm để dùng riêng.\nNhất là khi dùng riêng để xây đời mô hình kế tiếp. Một câu. Rất khó đỡ.\nTejas Kumar, kỹ sư AI ở IBM, viết hẳn một bài phân tích. Câu hỏi đặt ra: kiểm duyệt AI?\nKumar lập luận thế này. Anthropic không tự giới hạn mình, thì ngoại lệ đó chỉ còn:\n“Hãy tin chúng tôi.”\nGóc của mình đây. Phanh AI lại không hề ngớ ngẩn. Máy tự nâng cấp máy đáng lo thật.\nAi cười nỗi lo đó là đang xem nhẹ thứ họ chưa kiểm soát được.\nNhưng ý tốt chưa đủ. Người cầm phanh cũng là người đua. Đó mới là chỗ gay.\nĐối thủ bị chậm lại. Còn bản không giới hạn ở trong tay Anthropic.\nAn toàn và lợi thế có thể cùng đúng một lúc. Mình tin vậy.\nVà đây là khoảng thời gian đã hứa. Tháng 6, Anthropic tung một rào chắn. Nó làm câu trả lời của Claude yếu đi.\nNgười dùng bị ảnh hưởng không hề được báo. McCandlish thừa nhận đó là lỗi phía hãng.\nChỉ 6 tháng. Từ lén làm câu trả lời tệ đi đến xin giữ bản duy nhất không khóa.\nĐó là cách Kumar đặt vấn đề. Mình đồng ý một điều: niềm tin phải kiểm tra được.\nCông bằng mà nói: lần này hãng báo trước, công khai. Nhưng công khai chưa phải là kiểm chứng.\nBạn đang làm sản phẩm AI? Công cụ bạn thuê có luật riêng. Và luật đó đổi được.\nThử ngay việc quan trọng của bạn. So đầu ra trước và sau. Đừng đợi khách hàng phát hiện hộ.\nLuôn có phương án hai. Đừng đặt cả công việc lên đúng một mô hình.\nNhớ ổ khóa ở đầu video? Người ngoài bị khóa, nội bộ thì không. Bạn chọn phe: an toàn hay giữ lợi thế?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Anthropic vừa ra Claude Opus 5.6.",
+                "Kèm một ổ khóa",
+                "cho việc nghiên cứu AI."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Anthropic Claude Opus 5.6 announcement"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người ngoài bị khóa.",
+                "Mô hình nội bộ Anthropic?",
+                "Không bị."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cuối video có một khoảng thời gian.",
+                "Nó khiến câu “hãy tin chúng tôi”",
+                "rất khó nuốt."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thứ Hai, hai mô hình ra mắt.",
+                "Claude Opus 5.6.",
+                "Claude Sonnet 5.6."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Opus 5.6"
+                  },
+                  {
+                    "label": "Sonnet 5.6"
+                  }
+                ],
+                "unit": "",
+                "title": "Hai mô hình mới"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Lời giới thiệu nghe rất hiền.",
+                "Thông minh hơn cho code hằng ngày.",
+                "Và công việc chuyên môn."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng tin lớn đã nổ từ trước.",
+                "Anthropic chặn mô hình giúp nghiên cứu AI.",
+                "Nhiều hơn bao giờ hết."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chính đồng sáng lập cũng biết trước.",
+                "“Chúng tôi đoán cách này",
+                "sẽ không được ưa.”"
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vậy cái gì bị chặn?",
+                "Đầu tiên là pretraining."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Pretraining là gì?",
+                "Là giai đoạn sớm nhất",
+                "khi dựng một mô hình ngôn ngữ.",
+                "Nói dễ hiểu: đổ móng."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Móng quyết định ngôi nhà cao đến đâu.",
+                "Anthropic không muốn Claude",
+                "giúp người ngoài đổ móng đó."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chưa hết.",
+                "Sinh học và an ninh mạng",
+                "vốn đã có rào."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Sinh học"
+                  },
+                  {
+                    "label": "An ninh mạng"
+                  }
+                ],
+                "unit": "",
+                "title": "Rào chắn đã có sẵn"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ thêm ba lớp mới.",
+                "Phá mã. Nghiên cứu AI nâng cao.",
+                "Lạm dụng đầu ra hình ảnh."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Phá mã"
+                  },
+                  {
+                    "label": "Nghiên cứu AI"
+                  },
+                  {
+                    "label": "Hình ảnh"
+                  }
+                ],
+                "unit": "",
+                "title": "Lớp chặn mới"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chi tiết dễ lọt:",
+                "lớp chặn nghiên cứu AI nâng cao",
+                "chỉ nằm trên Opus 5.6."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Opus 5.6: có"
+                  },
+                  {
+                    "label": "Sonnet 5.6: không"
+                  }
+                ],
+                "unit": "",
+                "title": "Có lớp chặn nghiên cứu AI"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đội bảo mật và nhà khoa học sự sống",
+                "có thể xin ngoại lệ.",
+                "Phải qua chương trình xác minh."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn bạn, người dùng bình thường?",
+                "Hãng thừa nhận đang cẩn trọng quá tay.",
+                "Yêu cầu vô hại vẫn có thể bị chặn."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãng hứa sẽ nới dần.",
+                "Giống như đã làm",
+                "với Claude Fable 5."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Anthropic Claude Fable 5 safeguards"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vì sao làm vậy?",
+                "Sam McCandlish, đồng sáng lập, trả lời.",
+                "Để làm chậm một phần nghiên cứu AI."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Sam McCandlish Anthropic safeguards AI research blog"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ông viết: AI ngày càng giỏi",
+                "tìm thuật toán làm AI mạnh hơn.",
+                "Tức là máy giúp nâng cấp máy."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và thuật toán kiểu đó",
+                "một khi đã lộ ra",
+                "thì rất khó giữ kín."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nỗi sợ lớn nhất của ông:",
+                "một cuộc bùng nổ trí tuệ.",
+                "AI tự mạnh lên, người không kìm nổi."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Emily Dalton Smith phụ trách an toàn sản phẩm.",
+                "Nói với The Verge: quyết định này",
+                "hoàn toàn vì an toàn."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "The Verge Claude Opus Sonnet 5.6 AI restrictions"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mục tiêu họ nêu:",
+                "ngăn người khác tạo mô hình tương tự",
+                "mà thiếu rào chắn đi kèm."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "McCandlish còn nói thêm một điều.",
+                "Lần này khóa không bật theo câu hỏi.",
+                "Nó nằm sẵn trong mô hình."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ giới hạn điều Claude biết.",
+                "Không dạy Claude phá việc,",
+                "giấu năng lực hay lừa bạn."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghe ổn?",
+                "Internet không nghĩ vậy."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chỉ trích lan rộng:",
+                "đây là cố tình",
+                "trói chân đối thủ."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vì bài blog chính thức ghi rõ:",
+                "giới hạn cho bên ngoài",
+                "không áp cho mô hình nội bộ."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Người ngoài: có"
+                  },
+                  {
+                    "label": "Nội bộ: không"
+                  }
+                ],
+                "unit": "",
+                "title": "Ai chịu giới hạn"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một người dùng Hacker News đâm thẳng.",
+                "Quá nguy hiểm cho công chúng?",
+                "Thì cũng quá nguy hiểm để dùng riêng."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Hacker News Anthropic AI research restrictions"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhất là khi dùng riêng",
+                "để xây đời mô hình kế tiếp.",
+                "Một câu. Rất khó đỡ."
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tejas Kumar, kỹ sư AI ở IBM,",
+                "viết hẳn một bài phân tích.",
+                "Câu hỏi đặt ra: kiểm duyệt AI?"
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Tejas Kumar IBM Anthropic AI censorship blog"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kumar lập luận thế này.",
+                "Anthropic không tự giới hạn mình,",
+                "thì ngoại lệ đó chỉ còn:"
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "“Hãy tin chúng tôi.”"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Góc của mình đây.",
+                "Phanh AI lại không hề ngớ ngẩn.",
+                "Máy tự nâng cấp máy đáng lo thật."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ai cười nỗi lo đó",
+                "là đang xem nhẹ",
+                "thứ họ chưa kiểm soát được."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng ý tốt chưa đủ.",
+                "Người cầm phanh cũng là người đua.",
+                "Đó mới là chỗ gay."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đối thủ bị chậm lại.",
+                "Còn bản không giới hạn",
+                "ở trong tay Anthropic."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Đối thủ: chậm"
+                  },
+                  {
+                    "label": "Anthropic: giữ"
+                  }
+                ],
+                "unit": "",
+                "title": "Hai phía của cái phanh"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "An toàn và lợi thế",
+                "có thể cùng đúng một lúc.",
+                "Mình tin vậy."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và đây là khoảng thời gian đã hứa.",
+                "Tháng 6, Anthropic tung một rào chắn.",
+                "Nó làm câu trả lời của Claude yếu đi."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": 6,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người dùng bị ảnh hưởng",
+                "không hề được báo.",
+                "McCandlish thừa nhận đó là lỗi phía hãng."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chỉ 6 tháng.",
+                "Từ lén làm câu trả lời tệ đi",
+                "đến xin giữ bản duy nhất không khóa."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": 6,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đó là cách Kumar đặt vấn đề.",
+                "Mình đồng ý một điều:",
+                "niềm tin phải kiểm tra được."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Công bằng mà nói:",
+                "lần này hãng báo trước, công khai.",
+                "Nhưng công khai chưa phải là kiểm chứng."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đang làm sản phẩm AI?",
+                "Công cụ bạn thuê có luật riêng.",
+                "Và luật đó đổi được."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thử ngay việc quan trọng của bạn.",
+                "So đầu ra trước và sau.",
+                "Đừng đợi khách hàng phát hiện hộ."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Luôn có phương án hai.",
+                "Đừng đặt cả công việc",
+                "lên đúng một mô hình."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Tự kiểm tra"
+                  },
+                  {
+                    "label": "So đầu ra"
+                  },
+                  {
+                    "label": "Phương án hai"
+                  }
+                ],
+                "unit": "",
+                "title": "Việc cần làm ngay"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhớ ổ khóa ở đầu video?",
+                "Người ngoài bị khóa, nội bộ thì không.",
+                "Bạn chọn phe: an toàn hay giữ lợi thế?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Ổ khóa",
+              "card_start": 0
+            },
+            {
+              "label": "Cái gì bị chặn",
+              "card_start": 7
+            },
+            {
+              "label": "Lý do",
+              "card_start": 16
+            },
+            {
+              "label": "Phản ứng",
+              "card_start": 25
+            },
+            {
+              "label": "Niềm tin",
+              "card_start": 33
+            },
+            {
+              "label": "Với bạn",
+              "card_start": 42
+            }
+          ]
+        },
+        "script_path": "output/2026-12-22/2026-12-22-morning-anthropic-debuts-new-models-with-controv/video/script.json",
+        "script_msg_id": null,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
