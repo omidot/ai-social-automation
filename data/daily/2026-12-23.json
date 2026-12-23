@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "posts": {
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "An update on OpenAI’s approach to safety cases",
       "style": "mono-magazine",
