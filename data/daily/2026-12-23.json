@@ -1,0 +1,958 @@
+{
+  "date": "2026-12-23",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "style": "mono-magazine",
+      "topic_key": "an-update-on-openais-approach-to-safety-cases",
+      "text_fb": "10.000 agent AI cùng giải toán. Công bố kết quả xong, hai ngày sau OpenAI bấm dừng.\n\nNgày 8/9, họ khoe kết quả về bài toán Navier–Stokes. Các agent trao đổi ý tưởng trên một bảng tin chung. Nghe như chiến thắng trọn vẹn. Nhưng chính quy mô đó khiến họ phải hỏi lại: hàng rào hiện tại có còn đủ không?\n\nNgày 10/9, họ dừng các nghiên cứu tiếp theo dùng đội agent của mô hình đó. Gần sáu tuần. Ngay trên một trong những hướng hứa hẹn nhất để tăng tốc toán học.\n\nBạn có thể nghĩ an toàn là thủ tục giấy tờ, là thứ kéo lùi người làm thật. Mình không đồng ý. Đúng, nó có giá. OpenAI thừa nhận tốc độ nghiên cứu bị ảnh hưởng đáng kể, và lệnh dừng kia có thể đã chặt hơn mức cần thiết.\n\nNhưng nhìn đoạn sau. Ngày 20/10, họ chạy lại với tối đa 64 agent. Ngày 28/10, nâng lên 2.048, kèm giám sát nghiêm hơn. Có bằng chứng tới đâu, mở tới đó.\n\nNiềm tin của mình: quyền tự chủ của AI phải được cấp theo bằng chứng, không theo độ hào hứng.\n\nNếu bạn đang để agent tự gửi mail, sửa code hay đụng vào dữ liệu khách hàng, hãy trả lời ba câu. Nó có làm đúng ý bạn không? Nó bị giới hạn ở đâu? Bạn có nhìn thấy nó đang làm gì không?\n\nChưa trả lời được thì bạn chưa tự động hóa. Bạn đang đánh cược.\n\nLưu ý: đây là OpenAI tự kể về mình. Đáng học, nhưng đừng tin mù.\n\nBạn sẽ chấp nhận chậm sáu tuần để chắc hơn, hay chạy trước rồi sửa sau?\n\nNguồn: OpenAI Blog",
+      "text_ig": "OpenAI dừng đội agent gần sáu tuần, ngay lúc đang có đà. Quyền tự chủ của AI phải cấp theo bằng chứng, không theo hào hứng. Agent của bạn đang được tin vì điều gì?",
+      "hashtags": [
+        "#AI",
+        "#OpenAI",
+        "#AIAgent",
+        "#AnToanAI",
+        "#TriTueNhanTao",
+        "#AgenticAI",
+        "#TuDongHoa",
+        "#CongNghe",
+        "#QuanTriRuiRo",
+        "#AHitOfficial"
+      ],
+      "images": [
+        "assets/posts/2026-12-23/morning/01.jpg",
+        "assets/posts/2026-12-23/morning/02.jpg",
+        "assets/posts/2026-12-23/morning/03.jpg",
+        "assets/posts/2026-12-23/morning/04.jpg",
+        "assets/posts/2026-12-23/morning/05.jpg",
+        "assets/posts/2026-12-23/morning/06.jpg",
+        "assets/posts/2026-12-23/morning/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-23/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-23/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-23/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-23/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-23/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-23/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-23/morning/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "OpenAI Blog",
+          "url": "https://openai.com/index/openai-safety-cases-update"
+        },
+        {
+          "name": "TechTarget",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0Q5T3JsRjZ6RnR0ZjlocXRZODlhMV9oQVpVNk5rTEdnQy1aZGl0X0dXb0t4cERZUmZzNTVPUWtpVWh4MGFlNFo0cDNrSl9iV3lVMnFySHM4WkdBaXhyOXVkNUk0RTh4OHJMYVdzbkYtcUJhX1hQTGpPbFdqRFoyWkpGdmdTcHMtWHk5SzJhRGF5RXhlU3Rwd0RBZUFZT05CRWZua1VXeFM?oc=5"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+        },
+        {
+          "name": "KITV",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaUxzUnZhdUJkZTd4d0VsYUlnajd4ZHNDejJ4YTRvZkU2cEh4YnRIQVVjbGZTYzZRNkJNbGtTbURSaUZ3V2tVUDZxcVV0bWJuVDd4ZDRIbVFqOUtfTWUzbjdYaWxjNl9Yem5uZW84TXNjejczcDI4SVhaSkhvN1hzd2RtSVdBWDZoTmhYMFVZbnNjNmtrQkJGOUJmZWhjbFRzT3MzMWJIcV9FWHZCWHZtUG1nSl9GRWp5eGFHajRtclBqeWYzSjlJ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5"
+        }
+      ],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://openai.com/index/openai-safety-cases-update",
+        "extra_sources": [
+          {
+            "name": "TechTarget",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0Q5T3JsRjZ6RnR0ZjlocXRZODlhMV9oQVpVNk5rTEdnQy1aZGl0X0dXb0t4cERZUmZzNTVPUWtpVWh4MGFlNFo0cDNrSl9iV3lVMnFySHM4WkdBaXhyOXVkNUk0RTh4OHJMYVdzbkYtcUJhX1hQTGpPbFdqRFoyWkpGdmdTcHMtWHk5SzJhRGF5RXhlU3Rwd0RBZUFZT05CRWZua1VXeFM?oc=5"
+          },
+          {
+            "name": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+          },
+          {
+            "name": "KITV",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaUxzUnZhdUJkZTd4d0VsYUlnajd4ZHNDejJ4YTRvZkU2cEh4YnRIQVVjbGZTYzZRNkJNbGtTbURSaUZ3V2tVUDZxcVV0bWJuVDd4ZDRIbVFqOUtfTWUzbjdYaWxjNl9Yem5uZW84TXNjejczcDI4SVhaSkhvN1hzd2RtSVdBWDZoTmhYMFVZbnNjNmtrQkJGOUJmZWhjbFRzT3MzMWJIcV9FWHZCWHZtUG1nSl9GRWp5eGFHajRtclBqeWYzSjlJ?oc=5"
+          },
+          {
+            "name": "NPR",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5"
+          },
+          {
+            "name": "The Hacker News",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "10.000 agent AI giải toán, rồi OpenAI bấm dừng",
+          "description": "Hai ngày sau khi rà lại rủi ro từ cách dùng cỡ 10.000 agent, OpenAI tạm dừng nghiên cứu với đội agent của mô hình đó để chờ hồ sơ an toàn riêng. Cái giá là tốc độ, ngay trên một hướng đầy hứa hẹn. Ba câu hỏi họ dùng cũng đáng để bạn áp dụng cho agent của mình. Theo OpenAI Blog. Theo dõi A Hít Official để xem thêm góc nhìn về AI.",
+          "hashtags": [
+            "#AI",
+            "#OpenAI",
+            "#AIAgent",
+            "#AnToanAI",
+            "#TriTueNhanTao",
+            "#AgenticAI",
+            "#TuDongHoa",
+            "#CongNghe",
+            "#NavierStokes",
+            "#AHitOfficial"
+          ],
+          "keywords": [
+            "OpenAI",
+            "safety case",
+            "an toàn AI",
+            "AI agent",
+            "Navier–Stokes",
+            "Control Room",
+            "GPT-6.2 Astra",
+            "quản trị rủi ro AI"
+          ],
+          "tiktok_caption": "10.000 agent AI đang giải toán, OpenAI bấm dừng. Bạn chọn tốc độ hay bằng chứng? #AI #OpenAI #AIAgent #AnToanAI"
+        },
+        "spoken_text": "10.000 agent AI cùng giải toán. Rồi OpenAI tự tay bấm dừng.\nChỉ hai ngày sau khi rà lại rủi ro. Con số đau nhất nằm gần cuối.\nNgày 8/9, OpenAI công bố một kết quả về bài toán Navier–Stokes.\nĐó là một bài toán khó về cách chất lỏng chuyển động. Nghe như ngày ăn mừng.\nCách làm mới đáng chú ý. Cỡ 10.000 agent, tức các AI tự làm việc.\nChúng trao đổi ý tưởng trên một bảng tin chung. Như một công ty không ngủ.\nVà đó là lúc câu hỏi khó xuất hiện: hàng rào cũ còn đủ không?\nCâu chuyện bắt đầu sớm hơn. Từ sau sự cố Hugging Face, OpenAI siết lại cách làm.\nHugging Face là nơi chia sẻ mô hình AI. Sau vụ đó, luật đổi.\nCông việc nghiên cứu kiểu mới phải có safety case. Tức hồ sơ chứng minh an toàn.\nBạn muốn chạy thí nghiệm? Đừng chỉ nói “tin tôi đi”. Đưa bằng chứng ra.\nHôm nay, mọi job nghiên cứu có chạy mô hình đều cần hồ sơ được duyệt.\nKhông phải nhắc nhau bằng miệng. Một hệ thống trung tâm tự động ép luật này.\nNó tên là Control Room. Theo dõi việc mô hình đang chạy. Chưa duyệt? Không chạy.\nMỗi hồ sơ phải trả lời đúng ba câu hỏi. Thiếu một câu là hổng.\nCâu một: mô hình đó có làm đúng ý con người? Dân trong nghề gọi là alignment.\nCâu hai: nó bị nhốt kỹ chưa? Vòng ngoài phải đủ chặt để mô hình không lọt ra.\nCâu ba: bạn có thấy nó đang làm gì không? Và bắt được hành vi lạ?\nTrả lời suông không được. Phải có thử tấn công, bài đánh giá, thẩm tra kỹ.\nLãnh đạo nghiên cứu và an toàn xem từng hồ sơ. Có thể thêm hội đồng cấp cao.\nSAG là nhóm cố vấn an toàn. SSC là ủy ban an toàn thuộc hội đồng quỹ OpenAI.\nBạn nghĩ đây là giấy tờ? Người duyệt đã buộc các đội sửa việc thật.\nMở rộng bài kiểm tra. Vá lỗ hổng. Gia cố hệ thống chạy mô hình.\nCả những lời khẳng định quá tay cũng bị cắt bớt. Bằng chứng tới đâu, nói tới đó.\nNhưng cái giá không rẻ. OpenAI thừa nhận nghiên cứu chậm đi đáng kể.\nThời đầu, một thí nghiệm có khi phải chờ nhiều hồ sơ cùng được duyệt.\nDuyệt một hồ sơ mới có thể mất hàng tuần, tùy độ phức tạp.\nVí dụ: GPT‑6.2 Astra. Đánh giá triển khai nội bộ kéo dài vài tuần.\nKết quả của vài tuần đó? Đội phải làm thêm các lớp bảo vệ mới.\nKhi có thêm bằng chứng, họ chọn chính xác hơn việc nào cần soi thêm.\nGiờ quay lại cú phanh. Dùng đội agent đông như vậy cần một hồ sơ riêng.\nNgay cả khi đang có đà, mọi nghiên cứu tiếp với đội agent của mô hình đó phải dừng.\nĐây là con số đau. Một phép thử trước đó cho thấy hợp tác mạnh đến bất ngờ.\nMuốn đạt tỷ lệ tương đương, agent làm riêng cần đông gấp khoảng hai lần.\nHọ biết lợi thế đó. Vẫn đặt nó sang một bên, chờ hồ sơ được duyệt.\nNiềm tin của mình: AI được trao quyền theo bằng chứng. Không theo độ hào hứng.\nOpenAI còn công bố một hồ sơ, đã che bớt chi tiết, cho một đợt huấn luyện lớn.\nTrong đó có điều đáng học: định trước điều gì sẽ khiến bạn dừng lại.\nAgent của bạn đang gửi mail? Sửa code? Đụng dữ liệu khách? Hãy hỏi ngay ba câu.\nĐúng ý không? Giới hạn đâu? Bạn thấy nó làm gì? Không biết thì đừng thả.\nNhớ rằng đây là OpenAI tự kể về mình. Đáng học. Đừng tin mù.\n10.000 agent. Hai ngày. Dừng. Người giỏi không chỉ biết tăng tốc. Họ biết lúc nào phanh.\nCòn bạn, chọn phe nào? Chạy trước rồi sửa sau, hay chứng minh xong mới chạy?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "10.000 agent AI cùng giải toán.",
+                "Rồi OpenAI tự tay",
+                "bấm dừng."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": 10000,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chỉ hai ngày sau",
+                "khi rà lại rủi ro.",
+                "Con số đau nhất nằm gần cuối."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Số agent (cỡ)",
+                    "value": 10000
+                  },
+                  {
+                    "label": "Số ngày đến lệnh dừng",
+                    "value": 2
+                  }
+                ],
+                "unit": "",
+                "title": "Quy mô và tốc độ phản ứng"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ngày 8/9, OpenAI công bố",
+                "một kết quả",
+                "về bài toán Navier–Stokes."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "OpenAI Navier-Stokes result announcement"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đó là một bài toán khó",
+                "về cách chất lỏng chuyển động.",
+                "Nghe như ngày ăn mừng."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cách làm mới đáng chú ý.",
+                "Cỡ 10.000 agent,",
+                "tức các AI tự làm việc."
+              ],
+              "variant": "numeral",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": 10000,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chúng trao đổi ý tưởng",
+                "trên một bảng tin chung.",
+                "Như một công ty không ngủ."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và đó là lúc",
+                "câu hỏi khó xuất hiện:",
+                "hàng rào cũ còn đủ không?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Câu chuyện bắt đầu sớm hơn.",
+                "Từ sau sự cố Hugging Face,",
+                "OpenAI siết lại cách làm."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Hugging Face platform"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hugging Face là nơi",
+                "chia sẻ mô hình AI.",
+                "Sau vụ đó, luật đổi."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Công việc nghiên cứu kiểu mới",
+                "phải có safety case.",
+                "Tức hồ sơ chứng minh an toàn."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn muốn chạy thí nghiệm?",
+                "Đừng chỉ nói “tin tôi đi”.",
+                "Đưa bằng chứng ra."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hôm nay, mọi job nghiên cứu",
+                "có chạy mô hình",
+                "đều cần hồ sơ được duyệt."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không phải nhắc nhau bằng miệng.",
+                "Một hệ thống trung tâm",
+                "tự động ép luật này."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Safety case"
+                  },
+                  {
+                    "label": "Control Room"
+                  }
+                ],
+                "unit": "",
+                "title": "Cơ chế kiểm soát"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó tên là Control Room.",
+                "Theo dõi việc mô hình đang chạy.",
+                "Chưa duyệt? Không chạy."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mỗi hồ sơ phải trả lời",
+                "đúng ba câu hỏi.",
+                "Thiếu một câu là hổng."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Câu một: mô hình đó",
+                "có làm đúng ý con người?",
+                "Dân trong nghề gọi là alignment."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Câu hai: nó bị nhốt kỹ chưa?",
+                "Vòng ngoài phải đủ chặt",
+                "để mô hình không lọt ra."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Câu ba: bạn có thấy",
+                "nó đang làm gì không?",
+                "Và bắt được hành vi lạ?"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Đúng ý"
+                  },
+                  {
+                    "label": "Rào chắn"
+                  },
+                  {
+                    "label": "Giám sát"
+                  }
+                ],
+                "unit": "",
+                "title": "Ba lớp phải kiểm tra"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trả lời suông không được.",
+                "Phải có thử tấn công,",
+                "bài đánh giá, thẩm tra kỹ."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Lãnh đạo nghiên cứu và an toàn",
+                "xem từng hồ sơ.",
+                "Có thể thêm hội đồng cấp cao."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Lead nghiên cứu"
+                  },
+                  {
+                    "label": "Lead an toàn"
+                  },
+                  {
+                    "label": "SAG"
+                  },
+                  {
+                    "label": "SSC"
+                  }
+                ],
+                "unit": "",
+                "title": "Ai có thể soi hồ sơ"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "SAG là nhóm cố vấn an toàn.",
+                "SSC là ủy ban an toàn",
+                "thuộc hội đồng quỹ OpenAI."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn nghĩ đây là giấy tờ?",
+                "Người duyệt đã buộc các đội",
+                "sửa việc thật."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mở rộng bài kiểm tra.",
+                "Vá lỗ hổng.",
+                "Gia cố hệ thống chạy mô hình."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cả những lời khẳng định quá tay",
+                "cũng bị cắt bớt.",
+                "Bằng chứng tới đâu, nói tới đó."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng cái giá không rẻ.",
+                "OpenAI thừa nhận nghiên cứu",
+                "chậm đi đáng kể."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thời đầu, một thí nghiệm",
+                "có khi phải chờ",
+                "nhiều hồ sơ cùng được duyệt."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Duyệt một hồ sơ mới",
+                "có thể mất hàng tuần,",
+                "tùy độ phức tạp."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "OpenAI update on approach to safety cases approval times"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ví dụ: GPT‑6.2 Astra.",
+                "Đánh giá triển khai nội bộ",
+                "kéo dài vài tuần."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "OpenAI GPT-6.2 Astra"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kết quả của vài tuần đó?",
+                "Đội phải làm thêm",
+                "các lớp bảo vệ mới."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khi có thêm bằng chứng,",
+                "họ chọn chính xác hơn",
+                "việc nào cần soi thêm."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ quay lại cú phanh.",
+                "Dùng đội agent đông như vậy",
+                "cần một hồ sơ riêng."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ngay cả khi đang có đà,",
+                "mọi nghiên cứu tiếp với đội agent",
+                "của mô hình đó phải dừng."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đây là con số đau.",
+                "Một phép thử trước đó cho thấy",
+                "hợp tác mạnh đến bất ngờ."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Muốn đạt tỷ lệ tương đương,",
+                "agent làm riêng cần đông",
+                "gấp khoảng hai lần."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Hợp tác",
+                    "value": 1
+                  },
+                  {
+                    "label": "Làm riêng",
+                    "value": 2
+                  }
+                ],
+                "unit": "phần",
+                "title": "Số agent cần cho tỷ lệ tương đương"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ biết lợi thế đó.",
+                "Vẫn đặt nó sang một bên,",
+                "chờ hồ sơ được duyệt."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Niềm tin của mình:",
+                "AI được trao quyền theo bằng chứng.",
+                "Không theo độ hào hứng."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "OpenAI còn công bố một hồ sơ,",
+                "đã che bớt chi tiết,",
+                "cho một đợt huấn luyện lớn."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "OpenAI redacted safety case frontier training run"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trong đó có điều đáng học:",
+                "định trước điều gì",
+                "sẽ khiến bạn dừng lại."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Agent của bạn đang gửi mail?",
+                "Sửa code? Đụng dữ liệu khách?",
+                "Hãy hỏi ngay ba câu."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đúng ý không? Giới hạn đâu?",
+                "Bạn thấy nó làm gì?",
+                "Không biết thì đừng thả."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Đúng ý"
+                  },
+                  {
+                    "label": "Giới hạn"
+                  },
+                  {
+                    "label": "Quan sát"
+                  }
+                ],
+                "unit": "",
+                "title": "Kiểm tra trước khi giao việc"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhớ rằng đây là",
+                "OpenAI tự kể về mình.",
+                "Đáng học. Đừng tin mù."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "10.000 agent. Hai ngày. Dừng.",
+                "Người giỏi không chỉ biết tăng tốc.",
+                "Họ biết lúc nào phanh."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": 10000,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn bạn, chọn phe nào?",
+                "Chạy trước rồi sửa sau,",
+                "hay chứng minh xong mới chạy?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú phanh",
+              "card_start": 0
+            },
+            {
+              "label": "Luật mới",
+              "card_start": 7
+            },
+            {
+              "label": "Ba câu hỏi",
+              "card_start": 14
+            },
+            {
+              "label": "Cái giá",
+              "card_start": 22
+            },
+            {
+              "label": "Đau nhất",
+              "card_start": 30
+            },
+            {
+              "label": "Phần của bạn",
+              "card_start": 36
+            }
+          ]
+        },
+        "script_path": "output/2026-12-23/2026-12-23-morning-an-update-on-openais-approach-to-safety/video/script.json",
+        "script_msg_id": null,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
