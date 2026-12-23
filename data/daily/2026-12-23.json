@@ -955,7 +955,7 @@
       }
     },
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "style": "white-ticket",
