@@ -970,6 +970,50 @@
           "tiktok": null
         }
       }
+    },
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Tự động hoá sai việc còn tệ hơn làm tay",
+      "style": "white-centered",
+      "topic_key": "tu-ong-hoa-sai-viec-con-te-hon-lam-tay",
+      "text_fb": "Năm 1990, Michael Hammer đặt cho bài viết của mình một cái tên rất gắt: đừng tự động hoá, hãy xoá bỏ. Hơn ba thập kỷ sau, bạn có AI trong tay và vẫn rất dễ dẫm đúng cái hố đó.\n\nHãy hình dung bạn có một bản báo cáo tuần chẳng ai đọc. Trước đây bạn mất cả buổi chiều để làm, nên bạn ghét nó, và chính sự ghét đó khiến bạn nghi ngờ: việc này để làm gì? Rồi AI xuất hiện. Báo cáo xong trong vài phút. Cơn đau biến mất, câu hỏi cũng biến mất theo. Thứ rác đó giờ được sản xuất đều đặn, đẹp đẽ, đúng hạn.\n\nTệ hơn là quy trình sai. Một mẫu trả lời khách hàng viết lệch ý, làm tay thì bạn còn kịp khựng lại ở người thứ ba. Giao cho máy, nó gửi cho cả danh sách trước khi bạn uống xong ly cà phê. Bạn tưởng mình vừa mua tốc độ. Thực ra bạn vừa gắn động cơ cho sai lầm.\n\nMình tin một nguyên tắc: xoá trước, sửa sau, tự động hoá cuối cùng. Người giỏi dùng AI không phải người có nhiều luồng tự động nhất. Đó là người dám gạch bỏ một việc mà cả nhóm đã làm theo thói quen từ lâu. Việc đó khó chịu, vì nó buộc bạn thừa nhận có những giờ làm việc của mình chẳng tạo ra gì.\n\nNên trước khi mở công cụ, hãy tự hỏi: nếu ngày mai việc này biến mất, ai sẽ kêu? Không ai kêu thì đừng giao cho AI. Bỏ nó đi.\n\nAI khuếch đại thứ bạn đưa vào, kể cả sự cẩu thả. Trong công việc của bạn, việc nào đang được làm rất nhanh mà đáng lẽ không nên tồn tại?",
+      "text_ig": "Năm 1990, Michael Hammer đã nói: đừng tự động hoá, hãy xoá bỏ. Có AI rồi, bài học đó càng đau. Việc thừa làm nhanh hơn vẫn là việc thừa. Bạn sẽ xoá việc nào trước?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#AI",
+        "#TriTueNhanTao",
+        "#TuDongHoa",
+        "#Automation",
+        "#QuyTrinh",
+        "#NangSuat",
+        "#UngDungAI",
+        "#KinhDoanh",
+        "#TuDuyLamViec",
+        "#QuanTri"
+      ],
+      "images": [
+        "assets/posts/2026-12-25/evening/01.jpg",
+        "assets/posts/2026-12-25/evening/02.jpg",
+        "assets/posts/2026-12-25/evening/03.jpg",
+        "assets/posts/2026-12-25/evening/04.jpg",
+        "assets/posts/2026-12-25/evening/05.jpg",
+        "assets/posts/2026-12-25/evening/06.jpg",
+        "assets/posts/2026-12-25/evening/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-25/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-25/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-25/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-25/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-25/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-25/evening/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-25/evening/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [],
+      "angle": "quan-diem"
     }
   }
 }
