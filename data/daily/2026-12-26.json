@@ -966,7 +966,7 @@
       }
     },
     "evening": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "2026 was the year AI pace-quitting became a thing",
       "style": "warm-centered",
