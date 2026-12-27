@@ -991,6 +991,938 @@
           "tiktok": null
         }
       }
+    },
+    "evening": {
+      "status": "draft",
+      "format": "share",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "style": "white-rail",
+      "topic_key": "dedicated-cryptanalysis-safeguards-for-gemini",
+      "text_fb": "Google chặn Gemini phá mã. Nếu bạn thấy vậy mà yên tâm, bạn đang yên tâm sai chỗ.\n\nGoogle DeepMind đã bắt đầu đưa rào chắn riêng vào các mô hình Gemini mới nhất, hiện là Carbon và Neon. Mục tiêu là ngăn người ta dùng chúng để phá những chuẩn mã hóa đang được dùng rộng rãi.\n\nĐiều làm mình chú ý không nằm ở lệnh cấm. Nó nằm ở lý do. Theo chính Google, AI đang đẩy rủi ro phá vỡ mật mã tăng rất nhanh. Tin nhắn riêng, giao dịch tài chính, bản cập nhật phần mềm của bạn đều đứng trên lớp nền đó.\n\nNgày 2/12, NSA, CISA và Văn phòng Giám đốc An ninh mạng Quốc gia Mỹ đã khuyến cáo tăng tốc chuyển sang mã hóa hậu lượng tử. Nghĩa là loại mã hóa được thiết kế để chịu được cả máy tính lượng tử.\n\nMình tin một điều: rào chắn chỉ khóa được một cánh cửa. Nó không làm ổ khóa của bạn chắc hơn. Google siết Gemini, nhưng hệ thống dùng chuẩn mã hóa yếu dần thì vẫn yếu dần.\n\nNhiều đội sẽ đọc tin này rồi để đó. Đội khôn hơn sẽ mở mã nguồn ra, xem mình đang mã hóa bằng gì, ở đâu, và đổi cái nào trước.\n\nVà nếu bạn lo Gemini từ nay khó tính với dân bảo mật: Google nói bạn vẫn có thể dùng nó để chuyển code sang mã hóa hậu lượng tử, rà soát bảo mật và học mật mã. Họ cũng thừa nhận đôi lúc nó sẽ từ chối nhầm.\n\nBên phòng thủ vẫn có công cụ. Thứ còn thiếu thường là quyết định bắt tay vào làm.\n\nHệ thống bạn đang chạy, bạn có biết nó dùng chuẩn mã hóa nào không?\n\nNguồn: Google DeepMind",
+      "text_ig": "Google chặn Gemini phá mã. Tốt. Nhưng rào chắn không làm ổ khóa của bạn chắc hơn. Bạn biết hệ thống mình đang mã hóa bằng gì chưa?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#AI",
+        "#Gemini",
+        "#GoogleDeepMind",
+        "#BaoMat",
+        "#AnNinhMang",
+        "#MaHoa",
+        "#HauLuongTu",
+        "#Cryptography",
+        "#LapTrinh",
+        "#CongNghe"
+      ],
+      "images": [
+        "assets/posts/2026-12-27/evening/01.jpg",
+        "assets/posts/2026-12-27/evening/02.jpg",
+        "assets/posts/2026-12-27/evening/03.jpg",
+        "assets/posts/2026-12-27/evening/04.jpg",
+        "assets/posts/2026-12-27/evening/05.jpg",
+        "assets/posts/2026-12-27/evening/06.jpg",
+        "assets/posts/2026-12-27/evening/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-27/evening/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-27/evening/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-27/evening/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-27/evening/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-27/evening/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-27/evening/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-27/evening/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "19:45",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        },
+        {
+          "name": "OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yMDFYbFBpczVMdWVMakc4UHlYaEVWWGIyTUtzRWNzVDc2al9MVUN6RVpua3BxS3B0QzNfRnJlQmt5YVFLcU5Od0FNM3JESlk3Q05KUF84dDJnV3NzTFJjaFRRR3RnLUJKVEZTNWNEN0pOSmhybUlDemF3?oc=5"
+        },
+        {
+          "name": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmxteVBVWTY0bkRoU0VVc2JzT3R4cWQ0cDFVWjRjUjJDTkFiN3I3OWN1NkJENGh2Q0gzMjFXMURXX1YxTmhweDR5Skw5QlVZVHNNNjUzX3NselpudjA0V2JRUllWRGlsbEJBNFBzWV9rUVJxRkRhUXZ2U0pfVW44RWc1eG8?oc=5"
+        },
+        {
+          "name": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOENSUHdqODlUTnBmekluajV0VEw0V3pxMy1SclNpdWZocEh5UG9weFYxMUNiZGdLVERhQ2NoUmNkN3JyaG0yWEQyV1VUZzBnTHNzVk5UbEZVZ1hMOF9oSlM4UFAwS3hRck9oUVhCVzE5dmJCX3dQSVkxYmFQMUpTcjJ1SjQyVFZxZTJVdTJ5ZVItdw?oc=5"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjM4Tkg5X0V4dXQ4dHpvbG9NTFpzUTVtcXBsZV9zU0dMaHRGaWFHSVgxT3ppcGxGRUZpdDJFLVdwU2pGaTdKMW9qVEdpNV9NcF9MQjV0akgwSDlKRE9WRGdSN2toZkYzYlFfQmNBeHNpWk9kaTFtNXlxTzJZejU4dm9jczRzelpyWHZOblc3VjVhUGlIS1oxeQ?oc=5"
+        }
+      ],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "extra_sources": [
+          {
+            "name": "OrcaRouter",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yMDFYbFBpczVMdWVMakc4UHlYaEVWWGIyTUtzRWNzVDc2al9MVUN6RVpua3BxS3B0QzNfRnJlQmt5YVFLcU5Od0FNM3JESlk3Q05KUF84dDJnV3NzTFJjaFRRR3RnLUJKVEZTNWNEN0pOSmhybUlDemF3?oc=5"
+          },
+          {
+            "name": "shattered.io",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmxteVBVWTY0bkRoU0VVc2JzT3R4cWQ0cDFVWjRjUjJDTkFiN3I3OWN1NkJENGh2Q0gzMjFXMURXX1YxTmhweDR5Skw5QlVZVHNNNjUzX3NselpudjA0V2JRUllWRGlsbEJBNFBzWV9rUVJxRkRhUXZ2U0pfVW44RWc1eG8?oc=5"
+          },
+          {
+            "name": "Mashable",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOENSUHdqODlUTnBmekluajV0VEw0V3pxMy1SclNpdWZocEh5UG9weFYxMUNiZGdLVERhQ2NoUmNkN3JyaG0yWEQyV1VUZzBnTHNzVk5UbEZVZ1hMOF9oSlM4UFAwS3hRck9oUVhCVzE5dmJCX3dQSVkxYmFQMUpTcjJ1SjQyVFZxZTJVdTJ5ZVItdw?oc=5"
+          },
+          {
+            "name": "The Decoder",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjM4Tkg5X0V4dXQ4dHpvbG9NTFpzUTVtcXBsZV9zU0dMaHRGaWFHSVgxT3ppcGxGRUZpdDJFLVdwU2pGaTdKMW9qVEdpNV9NcF9MQjV0akgwSDlKRE9WRGdSN2toZkYzYlFfQmNBeHNpWk9kaTFtNXlxTzJZejU4dm9jczRzelpyWHZOblc3VjVhUGlIS1oxeQ?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "Google khóa Gemini phá mã: bạn đừng vội yên tâm",
+          "description": "Google DeepMind đang đưa rào chắn chống phá mã vào Gemini Carbon và Neon. Rào chắn chặn một cánh cửa, nhưng không làm hệ thống của bạn an toàn hơn. Video nói rõ cái gì bị cấm, cái gì vẫn làm được và việc bạn nên làm, theo Google DeepMind. Theo dõi A Hít Official để hiểu AI đang đổi cuộc chơi ra sao.",
+          "hashtags": [
+            "#AHitOfficial",
+            "#AI",
+            "#Gemini",
+            "#Google",
+            "#GoogleDeepMind",
+            "#BaoMat",
+            "#AnNinhMang",
+            "#MatMa",
+            "#HauLuongTu",
+            "#CongNghe"
+          ],
+          "keywords": [
+            "Google Gemini",
+            "Gemini Carbon",
+            "Gemini Neon",
+            "mã hóa hậu lượng tử",
+            "thám mã bằng AI",
+            "an ninh mạng",
+            "Google DeepMind",
+            "bảo mật phần mềm"
+          ],
+          "tiktok_caption": "Google chặn Gemini phá mã. Khóa của bạn thì vẫn vậy. Đổi ngay hay chờ? #AI #Gemini #BaoMat #AnNinhMang"
+        },
+        "spoken_text": "Google vừa khóa một việc trên Gemini Carbon và Neon.\nViệc đó là phá mã. Thứ đang giữ tiền của bạn.\nNghe xong, bạn thấy yên tâm? Khoan đã.\nCó một việc rào chắn này không thể làm thay bạn.\nMình để nó ở cuối. Giờ xem vì sao Google khóa.\nMật mã bảo vệ tin nhắn riêng. Bảo vệ cả hệ thống tài chính.\nCả bản cập nhật trên máy bạn. Cả hạ tầng đám mây.\nVà lớp nền đó đang yếu hơn người ta tưởng.\nGoogle nói thẳng điều này. Một số chuẩn phổ biến kém an toàn.\nKém trước ai? Kẻ tấn công có AI. Hoặc có máy tính lượng tử.\nNgành này gọi là thám mã. Nghĩa là tìm cách phá mật mã.\nAI đang làm rủi ro đó tăng tốc rất nhanh.\nNgày 2 tháng 12, ba cơ quan Mỹ lên tiếng.\nHọ giục chuyển sang mã hậu lượng tử. Tức là khóa chịu được máy lượng tử.\nGoogle cam kết hỗ trợ, cùng 7 công ty AI, internet khác.\nRồi đến lệnh cấm. Ba thứ Gemini được chặn làm.\nMột: phá các chuẩn mã hóa đang được dùng rộng rãi.\nHai: làm yếu giả định độ khó. Nghe lạ? Rất đơn giản.\nKhóa của bạn dựa vào bài toán được tin là cực khó giải.\nBài toán hết khó, ổ khóa hết là ổ khóa.\nBa: thu hẹp khoảng cách giữa các lớp độ phức tạp.\nNói dễ hiểu: biến việc siêu khó thành dễ, đủ để đụng mật mã.\nGoogle không chỉ cấm phá khóa. Họ canh cả nền toán bên dưới.\nBạn làm bảo mật? Đừng vội chửi Google.\nBạn vẫn nhờ Gemini chuyển code sang mã hóa hậu lượng tử.\nVẫn rà soát bảo mật. Vẫn viết lại phần yếu.\nSinh viên vẫn học được thuật toán, kể cả thuật toán phá mã.\nChứng minh toán học? Gemini vẫn viết và kiểm tra.\nGoogle còn dùng AlphaProof Code để kiểm chứng giao thức Signal.\nNghĩa là dùng toán soi từng bước, xem giao thức có đúng như hứa.\nCùng một lĩnh vực. Chứng minh an toàn: được. Phá: không.\nNhưng rào chắn không hoàn hảo. Google tự thừa nhận.\nPhòng thủ và tấn công nhiều khi dùng cùng một kiến thức.\nNên sẽ có lúc bạn hỏi đàng hoàng, vẫn bị từ chối.\nGoogle kỳ vọng rất ít yêu cầu bị ảnh hưởng, và đang chỉnh tiếp.\nMình chấp nhận đánh đổi đó. Phiền vài lần hơn mở toang cửa.\nNhưng đừng nhầm. Khóa Gemini không làm khóa bạn chắc.\nĐây là việc không ai làm thay: đổi ổ khóa trong hệ thống bạn.\nBạn làm sản phẩm? Mở code ra. Đang mã hóa bằng gì, ở đâu?\nChọn thứ phải đổi trước. Bắt đầu chuyển sang hậu lượng tử.\nBạn chỉ là người dùng? Cứ cập nhật phần mềm đều đặn.\nGoogle còn có Fairwind Program, chương trình làm việc với bên phòng thủ.\nCông cụ phòng thủ vẫn còn đó. Thiếu là quyết định bắt tay làm.\nCarbon và Neon đóng một cửa. Ổ khóa của bạn vẫn như cũ.\nBạn chọn phe nào: đổi khóa ngay, hay chờ bị ép?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Google vừa khóa một việc",
+                "trên Gemini Carbon và Neon."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Gemini Carbon"
+                  },
+                  {
+                    "label": "Gemini Neon"
+                  }
+                ],
+                "unit": "",
+                "title": "Mô hình có rào chắn mới"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Việc đó là phá mã.",
+                "Thứ đang giữ tiền của bạn."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghe xong, bạn thấy yên tâm?",
+                "Khoan đã."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Có một việc rào chắn này",
+                "không thể làm thay bạn."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình để nó ở cuối.",
+                "Giờ xem vì sao Google khóa."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mật mã bảo vệ tin nhắn riêng.",
+                "Bảo vệ cả hệ thống tài chính."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Tin nhắn riêng"
+                  },
+                  {
+                    "label": "Tài chính"
+                  },
+                  {
+                    "label": "Cập nhật phần mềm"
+                  },
+                  {
+                    "label": "Hạ tầng đám mây"
+                  }
+                ],
+                "unit": "",
+                "title": "Mật mã đang bảo vệ gì"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cả bản cập nhật trên máy bạn.",
+                "Cả hạ tầng đám mây."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và lớp nền đó",
+                "đang yếu hơn người ta tưởng."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google nói thẳng điều này.",
+                "Một số chuẩn phổ biến kém an toàn."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Google DeepMind Dedicated cryptanalysis safeguards for Gemini"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kém trước ai?",
+                "Kẻ tấn công có AI.",
+                "Hoặc có máy tính lượng tử."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ngành này gọi là thám mã.",
+                "Nghĩa là tìm cách phá mật mã."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "AI đang làm rủi ro đó",
+                "tăng tốc rất nhanh."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ngày 2 tháng 12,",
+                "ba cơ quan Mỹ lên tiếng."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "NSA"
+                  },
+                  {
+                    "label": "CISA"
+                  },
+                  {
+                    "label": "Giám đốc An ninh mạng"
+                  }
+                ],
+                "unit": "",
+                "title": "Ai ra khuyến cáo ngày 2/12"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ giục chuyển sang mã hậu lượng tử.",
+                "Tức là khóa chịu được máy lượng tử."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google cam kết hỗ trợ,",
+                "cùng 7 công ty AI, internet khác."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": 7,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Rồi đến lệnh cấm.",
+                "Ba thứ Gemini được chặn làm."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một: phá các chuẩn mã hóa",
+                "đang được dùng rộng rãi."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hai: làm yếu giả định độ khó.",
+                "Nghe lạ? Rất đơn giản."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khóa của bạn dựa vào bài toán",
+                "được tin là cực khó giải."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bài toán hết khó,",
+                "ổ khóa hết là ổ khóa."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ba: thu hẹp khoảng cách",
+                "giữa các lớp độ phức tạp."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nói dễ hiểu: biến việc siêu khó",
+                "thành dễ, đủ để đụng mật mã."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google không chỉ cấm phá khóa.",
+                "Họ canh cả nền toán bên dưới."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Phá chuẩn mã"
+                  },
+                  {
+                    "label": "Làm yếu giả định"
+                  },
+                  {
+                    "label": "Thu hẹp độ phức tạp"
+                  }
+                ],
+                "unit": "",
+                "title": "Ba hướng bị chặn"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn làm bảo mật?",
+                "Đừng vội chửi Google."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn vẫn nhờ Gemini chuyển code",
+                "sang mã hóa hậu lượng tử."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vẫn rà soát bảo mật.",
+                "Vẫn viết lại phần yếu."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Chuyển mã hậu lượng tử"
+                  },
+                  {
+                    "label": "Rà soát bảo mật"
+                  },
+                  {
+                    "label": "Viết lại hệ thống"
+                  }
+                ],
+                "unit": "",
+                "title": "Việc phòng thủ vẫn làm được"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Sinh viên vẫn học được thuật toán,",
+                "kể cả thuật toán phá mã."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chứng minh toán học?",
+                "Gemini vẫn viết và kiểm tra."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google còn dùng AlphaProof Code",
+                "để kiểm chứng giao thức Signal."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "AlphaProof Code formal verification Signal protocol"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghĩa là dùng toán soi từng bước,",
+                "xem giao thức có đúng như hứa."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cùng một lĩnh vực.",
+                "Chứng minh an toàn: được. Phá: không."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng rào chắn không hoàn hảo.",
+                "Google tự thừa nhận."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Phòng thủ và tấn công",
+                "nhiều khi dùng cùng một kiến thức."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nên sẽ có lúc",
+                "bạn hỏi đàng hoàng, vẫn bị từ chối."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google kỳ vọng rất ít yêu cầu",
+                "bị ảnh hưởng, và đang chỉnh tiếp."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình chấp nhận đánh đổi đó.",
+                "Phiền vài lần hơn mở toang cửa."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng đừng nhầm.",
+                "Khóa Gemini không làm khóa bạn chắc."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đây là việc không ai làm thay:",
+                "đổi ổ khóa trong hệ thống bạn."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn làm sản phẩm? Mở code ra.",
+                "Đang mã hóa bằng gì, ở đâu?"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Dùng chuẩn gì"
+                  },
+                  {
+                    "label": "Nằm ở đâu"
+                  },
+                  {
+                    "label": "Đổi gì trước"
+                  }
+                ],
+                "unit": "",
+                "title": "Ba câu phải trả lời"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chọn thứ phải đổi trước.",
+                "Bắt đầu chuyển sang hậu lượng tử."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn chỉ là người dùng?",
+                "Cứ cập nhật phần mềm đều đặn."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google còn có Fairwind Program,",
+                "chương trình làm việc với bên phòng thủ."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Google Fairwind Program cyber defenders"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Công cụ phòng thủ vẫn còn đó.",
+                "Thiếu là quyết định bắt tay làm."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Carbon và Neon đóng một cửa.",
+                "Ổ khóa của bạn vẫn như cũ."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn chọn phe nào:",
+                "đổi khóa ngay, hay chờ bị ép?"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú khóa",
+              "card_start": 0
+            },
+            {
+              "label": "Lý do thật",
+              "card_start": 7
+            },
+            {
+              "label": "Lệnh cấm",
+              "card_start": 15
+            },
+            {
+              "label": "Cửa còn mở",
+              "card_start": 23
+            },
+            {
+              "label": "Điểm yếu",
+              "card_start": 31
+            },
+            {
+              "label": "Việc của bạn",
+              "card_start": 37
+            }
+          ]
+        },
+        "script_path": "output/2026-12-27/2026-12-27-evening-dedicated-cryptanalysis-safeguards-for-g/video/script.json",
+        "script_msg_id": 2005,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
     }
   }
 }
