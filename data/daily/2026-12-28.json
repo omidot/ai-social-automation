@@ -1,0 +1,970 @@
+{
+  "date": "2026-12-28",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "style": "navy-rail",
+      "topic_key": "google-says-its-adding-guardrails-to-prevent-gemin",
+      "text_fb": "Gemini Carbon và Neon bị Google khoá một cửa: không được dùng để phá các hệ mã hoá đang phổ biến.\n\nBạn có thể thấy khó chịu: lại thêm một con AI bị bóp. Mình hiểu. Nhưng nếu chỉ nhìn vào chuyện bị từ chối, bạn đang bỏ lỡ phần đáng giật mình.\n\nMã hoá là lớp khoá của Internet. Theo TechCrunch, Anthropic và OpenAI cho biết đã tìm thấy điểm yếu trong một phần lớp khoá đó. Họ cũng nói rõ: chưa phải mối đe doạ trước mắt với công chúng. Dù vậy, thị trường tiền mã hoá đã bán tháo mạnh.\n\nMột bên hoảng. Một bên nhún vai. Cả hai đều chẳng làm gì cho hệ thống của mình.\n\nTrong khi đó, chín ông lớn gồm Google, Microsoft, Apple, OpenAI, Anthropic ra tuyên bố chung: tăng tốc chuyển sang mã hoá hậu lượng tử. Đó mới là tín hiệu bạn cần đọc.\n\nMình tin một điều: hàng rào trong AI mua thêm thời gian, không thay được việc nâng cấp. Google khoá Gemini không làm code của bạn an toàn hơn.\n\nNếu bạn đang làm sản phẩm có đăng nhập, thanh toán hay dữ liệu khách hàng, hãy hỏi đội mình ngay: đang dùng thuật toán nào, thư viện nào, đổi được không? Google nói Gemini vẫn hỗ trợ chuyển code sang mã hoá hậu lượng tử. Họ cũng thừa nhận đôi lúc nó sẽ từ chối nhầm.\n\nNgười chậm ngồi cãi AI bị bóp. Người nhanh đi kiểm kê ổ khoá.\n\nBạn đứng về phía nào: siết AI như vậy là cần thiết, hay đang làm khó người phòng thủ?\n\nNguồn: TechCrunch AI",
+      "text_ig": "Google chặn Gemini phá mã hoá phổ biến. Đừng chỉ cãi chuyện AI bị bóp. Câu đáng hỏi: hệ thống của bạn đang dùng ổ khoá nào, và có đổi được không?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#AI",
+        "#TriTueNhanTao",
+        "#Gemini",
+        "#Google",
+        "#MaHoa",
+        "#AnNinhMang",
+        "#BaoMat",
+        "#HauLuongTu",
+        "#LapTrinh",
+        "#CongNghe",
+        "#AINews"
+      ],
+      "images": [
+        "assets/posts/2026-12-28/morning/01.jpg",
+        "assets/posts/2026-12-28/morning/02.jpg",
+        "assets/posts/2026-12-28/morning/03.jpg",
+        "assets/posts/2026-12-28/morning/04.jpg",
+        "assets/posts/2026-12-28/morning/05.jpg",
+        "assets/posts/2026-12-28/morning/06.jpg",
+        "assets/posts/2026-12-28/morning/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-28/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-28/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-28/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-28/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-28/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-28/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-28/morning/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2s2dVNiU2J5RC1nRmNQcGVzNTBOMWxnTU84eXdRMl9BWGN4dG9aVkItQ0c1WVJ4WVZGTjhXeDdRZGVaSVZEaWZSd1ZWM042dnhMU2dxMGJ3S3FDdFloNkUtUmdMeFV3Ynh5MDIyT3BnNDhnSW5BNUdPQ29tTHhTQ2JIblNQR1hLRkcyandjUkp6ZnFxaXNtVnp3R2I4bE1na0RVOS02eUJjeXpIVGpLdTJVSjA?oc=5"
+        },
+        {
+          "name": "CafeF",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbWhsQ0ttYklHRHJ3bGh6d2ZObVBXR1pGNFRZb2RwMU5mZnpTd1lFT05OQXJzWGlGX3cwREhfTUhIR2tBbjNoNnJKa2J1YW9KOXZ3dDR1dTBET3Nmak1nNlI3bzV0VWlCXzl6OWpBY0tKT2hVcWotR2ctSmxLd0Yyc0VuQWtSTjN2RFF6RFEyamxIN3dlX3A4aXNvV0xrUXk0RE80VHhySFg?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdXZpS2FJeHBKY0x6T2VEQVNmOE9OTE01X0JlSk4xdEtRSE5udEtJcVVtMEIxNnd0b0ZpVHM0QncwUW1HWGhqeDNFXzFhR2phVEFwbkNBLWFnQzBTN2Y1SkptUzhmYWdnVUo3U1U4N3BvclFlbVBXSzZfaEhXYUltZVpsbllfM09JUExxbA?oc=5"
+        },
+        {
+          "name": "Gizmodo",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFB6NFhJZjR6YjRpVmQyNXpDQzZnUG5PaEppVUJ0S1JhWnlITnNnREtuRF9wanhqQlI3TmkxM2N2Mjk3RWJLdXRSMEgzTUxhbDByZFp1bDVTU29SQklqU240dTBJLXVYRG0wWk9yaXlaVEJEZ1JfSzI2Q20wS2JUVVJmSzBFTVk3bXVIMEpxNWEyZ2Z0NjRvdXFqaHluNUI2R3pKMG9scGwxV194QmRzMUlsNWFteWhpZHdEVw?oc=5"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV?oc=5"
+        }
+      ],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "extra_sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2s2dVNiU2J5RC1nRmNQcGVzNTBOMWxnTU84eXdRMl9BWGN4dG9aVkItQ0c1WVJ4WVZGTjhXeDdRZGVaSVZEaWZSd1ZWM042dnhMU2dxMGJ3S3FDdFloNkUtUmdMeFV3Ynh5MDIyT3BnNDhnSW5BNUdPQ29tTHhTQ2JIblNQR1hLRkcyandjUkp6ZnFxaXNtVnp3R2I4bE1na0RVOS02eUJjeXpIVGpLdTJVSjA?oc=5"
+          },
+          {
+            "name": "CafeF",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbWhsQ0ttYklHRHJ3bGh6d2ZObVBXR1pGNFRZb2RwMU5mZnpTd1lFT05OQXJzWGlGX3cwREhfTUhIR2tBbjNoNnJKa2J1YW9KOXZ3dDR1dTBET3Nmak1nNlI3bzV0VWlCXzl6OWpBY0tKT2hVcWotR2ctSmxLd0Yyc0VuQWtSTjN2RFF6RFEyamxIN3dlX3A4aXNvV0xrUXk0RE80VHhySFg?oc=5"
+          },
+          {
+            "name": "Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdXZpS2FJeHBKY0x6T2VEQVNmOE9OTE01X0JlSk4xdEtRSE5udEtJcVVtMEIxNnd0b0ZpVHM0QncwUW1HWGhqeDNFXzFhR2phVEFwbkNBLWFnQzBTN2Y1SkptUzhmYWdnVUo3U1U4N3BvclFlbVBXSzZfaEhXYUltZVpsbllfM09JUExxbA?oc=5"
+          },
+          {
+            "name": "Gizmodo",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFB6NFhJZjR6YjRpVmQyNXpDQzZnUG5PaEppVUJ0S1JhWnlITnNnREtuRF9wanhqQlI3TmkxM2N2Mjk3RWJLdXRSMEgzTUxhbDByZFp1bDVTU29SQklqU240dTBJLXVYRG0wWk9yaXlaVEJEZ1JfSzI2Q20wS2JUVVJmSzBFTVk3bXVIMEpxNWEyZ2Z0NjRvdXFqaHluNUI2R3pKMG9scGwxV194QmRzMUlsNWFteWhpZHdEVw?oc=5"
+          },
+          {
+            "name": "Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "Google cấm Gemini phá mã hoá: điều gì đáng lo hơn?",
+          "description": "Google siết hai mô hình Gemini Carbon và Neon để chặn việc phá hoặc làm yếu các hệ mã hoá phổ biến. Hàng rào này mua thêm thời gian, nhưng không nâng cấp hệ thống giúp bạn. Nguồn: TechCrunch. Theo dõi A Hít Official để hiểu AI theo cách thẳng và rõ.",
+          "hashtags": [
+            "#AI",
+            "#Gemini",
+            "#Google",
+            "#MaHoa",
+            "#BaoMat",
+            "#AnNinhMang",
+            "#HauLuongTu",
+            "#Anthropic",
+            "#OpenAI",
+            "#Bitcoin",
+            "#AHitOfficial"
+          ],
+          "keywords": [
+            "Google Gemini",
+            "mã hoá hậu lượng tử",
+            "Gemini Carbon Neon",
+            "an ninh mạng",
+            "AI phá mã hoá",
+            "Anthropic OpenAI",
+            "bảo mật dữ liệu",
+            "Bitcoin bán tháo"
+          ],
+          "tiktok_caption": "Google khoá Gemini khỏi việc phá mã hoá. Còn ổ khoá của bạn thì sao? #AI #Gemini #BaoMat #AnNinhMang"
+        },
+        "spoken_text": "Google vừa khoá Gemini một việc: phá mã hoá.\nMã hoá. Thứ đang giữ mật khẩu, tin nhắn, tiền của bạn.\nMột hãng AI phải tự cấm AI của mình đụng vào nó. Bạn thấy lạnh gáy chưa?\nNhưng lệnh cấm này chưa phải phần đáng lo nhất.\nPhần đó nằm ở cuối. Nó dính tới chính code của bạn.\nMuốn hiểu cú khoá này, hãy tua lại đầu tháng 12. Mọi thứ bắt đầu nóng từ đó.\nVà có cả tiền bị bán tháo. Rất mạnh.\nNSA lên tiếng. Đó là Cơ quan An ninh Quốc gia Mỹ.\nNSA cùng các cơ quan khác nói: mối đe doạ đang thay đổi. Hạ tầng số phải nâng cấp gấp.\nĐe doạ cụ thể là gì? Tuyên bố viết rất mơ hồ. Và mơ hồ thì đẻ ra hoảng.\nNgay sau đó, 9 ông lớn ra tuyên bố chung.\nGoogle, Microsoft, Apple, OpenAI. Thêm Amazon, Anthropic, Meta, Cloudflare và Oracle.\nHọ hứa tăng tốc chuyển sang mã hoá hậu lượng tử. Tức là khoá chống máy lượng tử.\nĐối thủ sống mái với nhau mà cùng ký một tờ giấy. Bạn nên để ý.\nRồi Anthropic và OpenAI cho biết: đã tìm thấy điểm yếu trong một phần mã hoá Internet.\nBitcoin và crypto bị bán tháo. Dù chính hai hãng nói: chưa đe doạ công chúng ngay.\nGiờ tới lượt Google. Hãng nói đã bàn kỹ với giới phòng thủ và chính phủ Mỹ.\nCú khoá thứ nhất: luật chơi. Chính sách AI ghi rõ hơn: cấm làm yếu mã hoá phổ biến.\nCú khoá thứ hai mới đau. Google sửa luôn mô hình. Không chỉ sửa giấy tờ.\nBắt đầu với Carbon và Neon. Hai cái tên Gemini mới nhất.\nViệc cấm số một: phá các hệ mã hoá đang được dùng rộng rãi.\nCấm số hai: làm lung lay giả định độ khó. Nghĩa là niềm tin: bài này khó giải.\nỔ khoá số sống nhờ niềm tin đó. Giải được bài toán, là mở được cửa.\nCấm số ba còn sâu hơn: đụng vào lý thuyết độ khó tính toán theo hướng ảnh hưởng mã hoá.\nBạn khó chịu? Lại thêm một AI bị bóp? Mình hiểu.\nAnthropic từng bị chỉ trích rộng rãi khi siết Claude trong mảng nghiên cứu AI.\nGiờ trên mạng xã hội, có người bảo Google đang đi đúng con đường đó.\nGoogle đáp: chỉ ảnh hưởng một số ít yêu cầu rất cụ thể.\nChuyển code sang hậu lượng tử? Vẫn được. Bảo vệ phần mềm bằng thư viện mã hoá? Vẫn được.\nGoogle cũng hứa hạn chế tối đa ảnh hưởng tới phòng thủ, giáo dục và khoa học.\nNhưng đây là câu đáng nghe. Google thừa nhận: Gemini có thể từ chối oan.\nHãng nói sẽ chỉnh dần để bớt chặn nhầm. Dần dần. Không phải ngay.\nQuan điểm của mình? Siết việc phá khoá là đúng. Đừng giả vờ nó vô hại.\nMột công cụ mở khoá giỏi không hỏi bạn là người tốt hay kẻ trộm.\nNhưng hàng rào chỉ mua thời gian. Nó không thay được việc thay ổ khoá.\nMột phe hoảng, bán tháo. Một phe ngồi cãi AI bị bóp.\nNgười khôn làm việc khác. Họ đi đếm ổ khoá trong hệ thống của mình.\nĐây là phần mình hứa. Google khoá Gemini. Code của bạn vẫn y nguyên.\nLàm sản phẩm có đăng nhập? Có thanh toán? Dữ liệu khách? Việc này là của bạn.\nTuần này, hỏi đội mình ba câu. Đang dùng thuật toán nào? Thư viện nào? Đổi được không?\nChỉ là người dùng? Cập nhật ứng dụng, thiết bị đều đặn. Đừng bán tháo vì một tiêu đề.\nDùng Gemini làm bảo mật? Bị từ chối oan thì ghi lại, phản hồi, và có phương án dự phòng.\nGoogle khoá được Gemini. Không khoá hộ cửa nhà bạn.\nBạn chọn phe nào: siết AI cho an toàn, hay mở cho người phòng thủ?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Google vừa khoá Gemini",
+                "một việc: phá mã hoá."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Google Gemini guardrails cryptography TechCrunch"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mã hoá.",
+                "Thứ đang giữ mật khẩu,",
+                "tin nhắn, tiền của bạn."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một hãng AI phải tự cấm",
+                "AI của mình đụng vào nó.",
+                "Bạn thấy lạnh gáy chưa?"
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng lệnh cấm này",
+                "chưa phải phần đáng lo nhất."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Phần đó nằm ở cuối.",
+                "Nó dính tới chính code của bạn."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Muốn hiểu cú khoá này,",
+                "hãy tua lại đầu tháng 12.",
+                "Mọi thứ bắt đầu nóng từ đó."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": 12,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và có cả tiền",
+                "bị bán tháo.",
+                "Rất mạnh."
+              ],
+              "variant": "strike",
+              "anchor": "low",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "NSA lên tiếng.",
+                "Đó là Cơ quan",
+                "An ninh Quốc gia Mỹ."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "NSA statement post-quantum cryptography December 2026"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "NSA cùng các cơ quan khác nói:",
+                "mối đe doạ đang thay đổi.",
+                "Hạ tầng số phải nâng cấp gấp."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đe doạ cụ thể là gì?",
+                "Tuyên bố viết rất mơ hồ.",
+                "Và mơ hồ thì đẻ ra hoảng."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ngay sau đó,",
+                "9 ông lớn ra tuyên bố chung."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": 9,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google, Microsoft, Apple, OpenAI.",
+                "Thêm Amazon, Anthropic, Meta,",
+                "Cloudflare và Oracle."
+              ],
+              "variant": "stair",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Google"
+                  },
+                  {
+                    "label": "Microsoft"
+                  },
+                  {
+                    "label": "Apple"
+                  },
+                  {
+                    "label": "OpenAI"
+                  }
+                ],
+                "unit": "",
+                "title": "4 trong 9 hãng ký tuyên bố chung"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ hứa tăng tốc chuyển sang",
+                "mã hoá hậu lượng tử.",
+                "Tức là khoá chống máy lượng tử."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đối thủ sống mái với nhau",
+                "mà cùng ký một tờ giấy.",
+                "Bạn nên để ý."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Rồi Anthropic và OpenAI cho biết:",
+                "đã tìm thấy điểm yếu",
+                "trong một phần mã hoá Internet."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Anthropic OpenAI research cryptography weaknesses"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bitcoin và crypto bị bán tháo.",
+                "Dù chính hai hãng nói:",
+                "chưa đe doạ công chúng ngay."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Bitcoin bán tháo"
+                  },
+                  {
+                    "label": "Crypto bán tháo"
+                  }
+                ],
+                "unit": "",
+                "title": "Thị trường phản ứng"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ tới lượt Google.",
+                "Hãng nói đã bàn kỹ",
+                "với giới phòng thủ và chính phủ Mỹ."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cú khoá thứ nhất: luật chơi.",
+                "Chính sách AI ghi rõ hơn:",
+                "cấm làm yếu mã hoá phổ biến."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Google Generative AI Prohibited Use Policy"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cú khoá thứ hai mới đau.",
+                "Google sửa luôn mô hình.",
+                "Không chỉ sửa giấy tờ."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bắt đầu với Carbon và Neon.",
+                "Hai cái tên Gemini mới nhất."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": 2,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Việc cấm số một:",
+                "phá các hệ mã hoá",
+                "đang được dùng rộng rãi."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Carbon"
+                  },
+                  {
+                    "label": "Neon"
+                  }
+                ],
+                "unit": "",
+                "title": "Mô hình Gemini bị siết trước"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cấm số hai: làm lung lay",
+                "giả định độ khó.",
+                "Nghĩa là niềm tin: bài này khó giải."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ổ khoá số sống nhờ niềm tin đó.",
+                "Giải được bài toán,",
+                "là mở được cửa."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cấm số ba còn sâu hơn:",
+                "đụng vào lý thuyết độ khó tính toán",
+                "theo hướng ảnh hưởng mã hoá."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Phá hệ mã hoá"
+                  },
+                  {
+                    "label": "Làm yếu giả định"
+                  },
+                  {
+                    "label": "Thu hẹp lớp độ khó"
+                  }
+                ],
+                "unit": "",
+                "title": "3 việc Gemini bị chặn"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn khó chịu?",
+                "Lại thêm một AI bị bóp?",
+                "Mình hiểu."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Anthropic từng bị chỉ trích rộng rãi",
+                "khi siết Claude",
+                "trong mảng nghiên cứu AI."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Anthropic Claude AI research restrictions criticism"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ trên mạng xã hội,",
+                "có người bảo Google",
+                "đang đi đúng con đường đó."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google đáp: chỉ ảnh hưởng",
+                "một số ít yêu cầu",
+                "rất cụ thể."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chuyển code sang hậu lượng tử?",
+                "Vẫn được.",
+                "Bảo vệ phần mềm bằng thư viện mã hoá?",
+                "Vẫn được."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Chuyển sang hậu lượng tử"
+                  },
+                  {
+                    "label": "Dùng thư viện mã hoá"
+                  }
+                ],
+                "unit": "",
+                "title": "Việc Google nói vẫn làm được"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google cũng hứa hạn chế tối đa",
+                "ảnh hưởng tới phòng thủ,",
+                "giáo dục và khoa học."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng đây là câu đáng nghe.",
+                "Google thừa nhận: Gemini",
+                "có thể từ chối oan."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãng nói sẽ chỉnh dần",
+                "để bớt chặn nhầm.",
+                "Dần dần. Không phải ngay."
+              ],
+              "variant": "strike",
+              "anchor": "low",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Quan điểm của mình?",
+                "Siết việc phá khoá là đúng.",
+                "Đừng giả vờ nó vô hại."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một công cụ mở khoá giỏi",
+                "không hỏi bạn",
+                "là người tốt hay kẻ trộm."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng hàng rào chỉ mua thời gian.",
+                "Nó không thay được",
+                "việc thay ổ khoá."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một phe hoảng, bán tháo.",
+                "Một phe ngồi cãi",
+                "AI bị bóp."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người khôn làm việc khác.",
+                "Họ đi đếm ổ khoá",
+                "trong hệ thống của mình."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đây là phần mình hứa.",
+                "Google khoá Gemini.",
+                "Code của bạn vẫn y nguyên."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Làm sản phẩm có đăng nhập?",
+                "Có thanh toán? Dữ liệu khách?",
+                "Việc này là của bạn."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tuần này, hỏi đội mình ba câu.",
+                "Đang dùng thuật toán nào?",
+                "Thư viện nào? Đổi được không?"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Thuật toán"
+                  },
+                  {
+                    "label": "Thư viện"
+                  },
+                  {
+                    "label": "Khả năng thay đổi"
+                  }
+                ],
+                "unit": "",
+                "title": "3 thứ cần kiểm kê ngay"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chỉ là người dùng?",
+                "Cập nhật ứng dụng, thiết bị đều đặn.",
+                "Đừng bán tháo vì một tiêu đề."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Dùng Gemini làm bảo mật?",
+                "Bị từ chối oan thì ghi lại,",
+                "phản hồi, và có phương án dự phòng."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Google Gemini post-quantum cryptography developers"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google khoá được Gemini.",
+                "Không khoá hộ cửa nhà bạn."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn chọn phe nào:",
+                "siết AI cho an toàn,",
+                "hay mở cho người phòng thủ?"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú khoá",
+              "card_start": 0
+            },
+            {
+              "label": "Vì sao lúc này",
+              "card_start": 7
+            },
+            {
+              "label": "Google khoá gì",
+              "card_start": 16
+            },
+            {
+              "label": "Cái giá của hàng rào",
+              "card_start": 24
+            },
+            {
+              "label": "Góc nhìn của mình",
+              "card_start": 32
+            },
+            {
+              "label": "Việc của bạn",
+              "card_start": 38
+            }
+          ]
+        },
+        "script_path": "output/2026-12-28/2026-12-28-morning-google-says-its-adding-guardrails-to-pre/video/script.json",
+        "script_msg_id": null,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
