@@ -2,7 +2,7 @@
   "date": "2026-12-29",
   "posts": {
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Can a word-guessing game keep AI under control?",
       "style": "mono-rail",
