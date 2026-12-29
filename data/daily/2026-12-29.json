@@ -1,0 +1,1028 @@
+{
+  "date": "2026-12-29",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Can a word-guessing game keep AI under control?",
+      "style": "mono-rail",
+      "topic_key": "can-a-word-guessing-game-keep-ai-under-control",
+      "text_fb": "GPT-4o và o1 cùng một điểm số. Trình suy luận thì khác hẳn.\n\nĐó là kết quả phân tích sơ bộ của METR về hai mô hình nền, ngay sau giai đoạn huấn luyện đầu tiên. Thước đo ấy tên là perplexity: mô hình càng ít \"bất ngờ\" trước từ tiếp theo, điểm càng thấp. Đây là tên một chỉ số, không phải công ty Perplexity.\n\nChuyện đáng nói: OpenAI đang đề xuất dùng chính con số này để hãm tốc độ phát triển AI. Các hãng cùng thống nhất một ngưỡng và cùng bị ràng buộc bởi nó.\n\nNghe rất gọn. Một con số, một vạch đỏ, con người giữ quyền kiểm soát.\n\nMình không tin mọi thứ gọn như vậy.\n\nPerplexity có ích thật. Theo Jakub Pachocki, khi điểm trên bài đo nội bộ của OpenAI xuống dưới 0,8, năng lực an ninh mạng và toán bắt đầu thay đổi mạnh. Nhưng tới 0,7 thì điều gì xuất hiện? Chính ông nói là chưa biết.\n\nChưa hết. OpenAI và Anthropic đo trên bộ dữ liệu riêng, đơn vị khác nhau. So được hình dáng đường cong, không so được con số.\n\nNhiệt kế báo bạn đang sốt. Nó không chữa được bệnh. Perplexity cũng vậy: đáng theo dõi, nhưng chưa đủ để làm phanh.\n\nBài học cho bạn: đừng giao niềm tin cho một điểm số. Chọn công cụ AI cũng thế. Đưa việc thật của bạn vào, xem nó làm đúng tới đâu, sai ở đâu. Đó mới là bài đo của bạn.\n\nNguồn: TechCrunch.\n\nNếu được đặt phanh cho AI, bạn tin vào một con số chung hay vào việc kiểm tra từng năng lực cụ thể?\n\nNguồn: TechCrunch AI",
+      "text_ig": "GPT-4o và o1: cùng điểm perplexity, khác hẳn khả năng suy luận. Vậy mà con số này được đề xuất làm phanh cho AI. Mình nghĩ: nhiệt kế tốt, phanh thì chưa. Bạn tin không?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#AI",
+        "#TriTueNhanTao",
+        "#OpenAI",
+        "#Anthropic",
+        "#AnToanAI",
+        "#Perplexity",
+        "#GPT4o",
+        "#MoHinhNgonNgu",
+        "#CongNghe",
+        "#TinAI"
+      ],
+      "images": [
+        "assets/posts/2026-12-29/morning/01.jpg",
+        "assets/posts/2026-12-29/morning/02.jpg",
+        "assets/posts/2026-12-29/morning/03.jpg",
+        "assets/posts/2026-12-29/morning/04.jpg",
+        "assets/posts/2026-12-29/morning/05.jpg",
+        "assets/posts/2026-12-29/morning/06.jpg",
+        "assets/posts/2026-12-29/morning/07.jpg",
+        "assets/posts/2026-12-29/morning/08.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-29/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-29/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-29/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-29/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-29/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-29/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-29/morning/07.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-29/morning/08.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVFoQmlMS1BJRnZZeXZhdG9UQmYyc1BmdldyLVVsejFzYzhaNkJaRUM5Z2NwRnFqLU0xNDlicGQ0ZmhmUzliLUhpbHl1XzhrOHBzbldWX3VBUlNKYWFDa0JrUHhNQmc2dWZGNFl2MDBUSUdOZk9ZVThGelR4TnZWNmI5SjlObjA5UlZWUWxCa19PbFpRU0pIZHVUdjNtTV9rMHdOQWFsdVVNTmhhNjFmY0ptRm83bjFic2h2cnJPQkxtb2RONFE?oc=5"
+        },
+        {
+          "name": "www.sify.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWTJyZVZqMjlLV0J3M0lzWEVfZWIzOEdtRV9jeTF4dWhENFROeXhrVVhyQjNjNTJxanM4ekRpN19zeldoQkFBNWRfZm9SaWJtYV9iUWJRVnd5M1hIUlU3eW5vbWhHTFNDVFdWcE9oSFdzbWRfM3MyWHg1NkFTWkVGZ1ZzblI1T0Ry?oc=5"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOEhZUDI3eXc5ci1BdTlyWjlZcVh3TEo0eVhCU2NTVGdDRXRBSUJCekIzRVdoaFJ1YVdScHBoaERCSXdFczF5WjZwU3o0eUpDYlU2RkV4SHFkT3pPUzdkUjEzRTgzWHN4X3ZKcEc2OGV4dGxldkZZZ0RhdDRxUU5LQXljRUVWTVNVSkFuWmdrM3EzazRtOUdnZENzcHNZUHZJRjNEZThPNjhkUy1VNGd6WmNDTl9LWWJNVGp3U2pOZlROLVcwYWo2ZjZRa09KaHNJSk52QUs5ZVA?oc=5"
+        },
+        {
+          "name": "POWER Magazine",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWjdnTFdzNjdHUzFMTTdzY1F2dzJRSG45cThfcUtMUDI0bFdUdERxOXRvM05nUV9Mb09ISFJQN0UxZXJyRnZtc0Q2aVV3Z2tUQ21rWVoxamZkMUxMUmpkaS1PUTM0M2ltUGpTOXVHaktsckVuZDQ1aHhYMnFwNUhfem1rdHRLUWc?oc=5"
+        },
+        {
+          "name": "Baltimore Sun",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSV9nLWlfNzBqN2ZrMElKYXRJZmw5cTByMGJHaE1iMXprVTNyWFJ6QTg0ZDRDcHdHZmxjcUZxYlowTUJuQVhVZzItSDA3c0tkZFNuUFkySmtSZzRpX09Pd19iWExxbFI1Yl9hYURRSEtjallSQzR6VE1wNFBtdG9HdXdfTkFnQW9jTzluaHNUMF9mcTZSNEQyLUdmSkZYNmIyTHNubkxjMjlZLVpXYTF2NTU3WDBDUQ?oc=5"
+        }
+      ],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "extra_sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVFoQmlMS1BJRnZZeXZhdG9UQmYyc1BmdldyLVVsejFzYzhaNkJaRUM5Z2NwRnFqLU0xNDlicGQ0ZmhmUzliLUhpbHl1XzhrOHBzbldWX3VBUlNKYWFDa0JrUHhNQmc2dWZGNFl2MDBUSUdOZk9ZVThGelR4TnZWNmI5SjlObjA5UlZWUWxCa19PbFpRU0pIZHVUdjNtTV9rMHdOQWFsdVVNTmhhNjFmY0ptRm83bjFic2h2cnJPQkxtb2RONFE?oc=5"
+          },
+          {
+            "name": "www.sify.com",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWTJyZVZqMjlLV0J3M0lzWEVfZWIzOEdtRV9jeTF4dWhENFROeXhrVVhyQjNjNTJxanM4ekRpN19zeldoQkFBNWRfZm9SaWJtYV9iUWJRVnd5M1hIUlU3eW5vbWhHTFNDVFdWcE9oSFdzbWRfM3MyWHg1NkFTWkVGZ1ZzblI1T0Ry?oc=5"
+          },
+          {
+            "name": "24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOEhZUDI3eXc5ci1BdTlyWjlZcVh3TEo0eVhCU2NTVGdDRXRBSUJCekIzRVdoaFJ1YVdScHBoaERCSXdFczF5WjZwU3o0eUpDYlU2RkV4SHFkT3pPUzdkUjEzRTgzWHN4X3ZKcEc2OGV4dGxldkZZZ0RhdDRxUU5LQXljRUVWTVNVSkFuWmdrM3EzazRtOUdnZENzcHNZUHZJRjNEZThPNjhkUy1VNGd6WmNDTl9LWWJNVGp3U2pOZlROLVcwYWo2ZjZRa09KaHNJSk52QUs5ZVA?oc=5"
+          },
+          {
+            "name": "POWER Magazine",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWjdnTFdzNjdHUzFMTTdzY1F2dzJRSG45cThfcUtMUDI0bFdUdERxOXRvM05nUV9Mb09ISFJQN0UxZXJyRnZtc0Q2aVV3Z2tUQ21rWVoxamZkMUxMUmpkaS1PUTM0M2ltUGpTOXVHaktsckVuZDQ1aHhYMnFwNUhfem1rdHRLUWc?oc=5"
+          },
+          {
+            "name": "Baltimore Sun",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSV9nLWlfNzBqN2ZrMElKYXRJZmw5cTByMGJHaE1iMXprVTNyWFJ6QTg0ZDRDcHdHZmxjcUZxYlowTUJuQVhVZzItSDA3c0tkZFNuUFkySmtSZzRpX09Pd19iWExxbFI1Yl9hYURRSEtjallSQzR6VE1wNFBtdG9HdXdfTkFnQW9jTzluaHNUMF9mcTZSNEQyLUdmSkZYNmIyTHNubkxjMjlZLVpXYTF2NTU3WDBDUQ?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "GPT-4o và o1 cùng điểm số: phanh AI của OpenAI hở ở đâu?",
+          "description": "OpenAI đề xuất dùng perplexity, một chỉ số đo khả năng đoán chữ, để hãm tốc độ phát triển AI. Nhưng theo phân tích sơ bộ của METR, mô hình nền của GPT-4o và o1 có cùng điểm dù trình suy luận khác rõ rệt. Nguồn: TechCrunch. Theo dõi A Hít Official để hiểu AI theo cách thẳng và rõ.",
+          "hashtags": [
+            "#AI",
+            "#OpenAI",
+            "#Anthropic",
+            "#GPT4o",
+            "#o1",
+            "#Perplexity",
+            "#AnToanAI",
+            "#TriTueNhanTao",
+            "#CongNghe",
+            "#AHitOfficial"
+          ],
+          "keywords": [
+            "perplexity là gì",
+            "OpenAI",
+            "an toàn AI",
+            "GPT-4o và o1",
+            "Jakub Pachocki",
+            "Anthropic",
+            "METR",
+            "kiểm soát AI"
+          ],
+          "tiktok_caption": "GPT-4o và o1 cùng điểm, trình khác hẳn. Một con số có hãm nổi AI? #AI #OpenAI #Anthropic #CongNghe"
+        },
+        "spoken_text": "GPT-4o và o1. Cùng một điểm số. Trình suy luận khác hẳn.\nVậy mà OpenAI muốn dùng chính điểm số này làm phanh cho AI.\nMột cái phanh không thấy khác biệt lớn như thế? Bạn dám tin không?\nCòn một chi tiết khó chịu hơn nữa. Mình để ở gần cuối.\nQuay lại năm 2024. OpenAI ra mắt o1. Toán khó, code khó: hơn hẳn GPT-4o.\nRồi METR, nhóm chuyên đánh giá AI, soi lại. Đây mới là phân tích sơ bộ.\nHai mô hình nền, xong vòng huấn luyện đầu, điểm giống hệt nhau. Không lệch.\nĐiểm đó tên là perplexity. Đây là một chỉ số. Không phải công ty Perplexity.\nTháng 11, Jakub Pachocki, nhà khoa học trưởng OpenAI, đưa ra một đề xuất.\nCác hãng AI cùng chốt một giới hạn theo điểm này. Cùng bị trói tay. Cùng đi chậm lại.\nVì sao họ thích vậy? Được hãm cuộc đua mà không mất chỗ dẫn đầu.\nOpenAI công bố luôn nhiều năm số đo nội bộ. Thứ vốn nằm sau cửa đóng.\nCEO Sam Altman gọi đó là thứ quan trọng nhất OpenAI đăng gần đây.\nChưa đầy hai tuần sau, Anthropic cũng tung số. Hai phòng lab hàng đầu cùng mở sổ.\nNhưng điểm này đo gì? Đơn giản thôi: một trò đoán chữ.\nCâu tiếng Anh: “Jane wants an…” Jane muốn một cái gì? Bạn đoán thử đi.\nQuả táo? Bình thường. iPhone? Cũng được. Kính trắc tinh cổ? Ơ, gì cơ?\nPerplexity đo mức bất ngờ trung bình của mô hình trên rất nhiều văn bản.\nCàng ít bất ngờ, điểm càng thấp. Thấp là giỏi.\nMọi mô hình ngôn ngữ lớn bắt đầu bằng trò này. Dân trong nghề gọi là tiền huấn luyện.\nOpenAI dùng bản logarit, gọi là pretraining loss. Điểm giảm dần qua các năm, code và toán mạnh lên.\nGiờ tới các vạch mốc. GPT-4: khoảng 0,91. Đủ khá để giải từng bước.\nThấy vậy, nhà nghiên cứu luyện riêng khả năng đó. Con đường dẫn tới o1.\nXuống dưới 0,8. An ninh mạng và toán bắt đầu đổi hẳn cục diện, theo lời Pachocki.\nKhoảng 0,76. Một mô hình OpenAI cho kết quả đột phá trên bài toán chưa có lời giải.\nNhìn ba mốc này. Khoảng cách rất nhỏ. Năng lực thì nhảy rất xa.\nVậy tới 0,7 thì sao? Pachocki chờ một cú nhảy nữa. Nhảy về đâu?\nÔng nói thẳng: chưa biết. Người đề xuất cái phanh chưa biết phía trước có gì.\nAlek Westover ở Redwood Research nghĩ rằng hỏi trước, Pachocki cũng khó đoán mốc nào giải được bài toán thiên niên kỷ.\nTức những câu đố toán nổi tiếng là cực khó. 0,76 hay 0,5? Không ai chỉ ra được.\nJoey Yudelson, nhóm an toàn Aether, cũng cảnh báo: rất khó đoán lúc nào AI bỗng đủ sức hack.\nVí dụ ông đưa ra: hack cả NSA, cơ quan an ninh quốc gia Mỹ. Nghe lạnh gáy chưa?\nGiờ là chi tiết mình hứa với bạn. Giả sử hai hãng cùng chốt vạch 0,7.\n0,7 của OpenAI chưa chắc là 0,7 của Anthropic. Cùng chữ số, khác thước.\nMỗi bên đo trên kho mã nội bộ riêng. Đơn vị cũng khác nhau.\nBạn so được dáng hai đường cong. Còn con số thì không. Vạch đỏ chung nằm đâu?\nChọn thước đo luôn khó. Năm 2023, chính quyền Biden dựa vào sức tính toán để buộc nhà phát triển báo cáo.\nQuan điểm của mình: theo dõi perplexity, nên. Phó mặc phanh cho nó, thì không.\nNhiệt kế báo bạn sốt. Nó có ích thật. Nhưng nó không khám được cả cơ thể.\nBạn đang làm sản phẩm AI? Đừng chọn mô hình chỉ vì một điểm số. Hãy đưa việc thật vào thử.\nChấm nó ở code, ở toán, ở đúng việc bạn cần mỗi ngày. Ghi lại chỗ nó sai.\nCòn nếu bạn chỉ dùng AI, nhớ điều này: “an toàn theo một con số” chưa chắc đã an toàn.\nNhớ GPT-4o và o1. Cùng điểm. Khác trình. Bạn chọn phe nào: một vạch số chung, hay kiểm tra từng năng lực?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "GPT-4o và o1.",
+                "Cùng một điểm số.",
+                "Trình suy luận khác hẳn."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "GPT-4o"
+                  },
+                  {
+                    "label": "o1"
+                  }
+                ],
+                "unit": "",
+                "title": "Hai mô hình của OpenAI"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vậy mà OpenAI muốn dùng",
+                "chính điểm số này",
+                "làm phanh cho AI."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một cái phanh không thấy",
+                "khác biệt lớn như thế?",
+                "Bạn dám tin không?"
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn một chi tiết",
+                "khó chịu hơn nữa.",
+                "Mình để ở gần cuối."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Quay lại năm 2024.",
+                "OpenAI ra mắt o1.",
+                "Toán khó, code khó:",
+                "hơn hẳn GPT-4o."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": 2024,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Rồi METR, nhóm chuyên",
+                "đánh giá AI, soi lại.",
+                "Đây mới là phân tích sơ bộ."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "METR perplexity analysis GPT-4o o1"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hai mô hình nền,",
+                "xong vòng huấn luyện đầu,",
+                "điểm giống hệt nhau.",
+                "Không lệch."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Điểm đó tên là perplexity.",
+                "Đây là một chỉ số.",
+                "Không phải công ty Perplexity."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tháng 11, Jakub Pachocki,",
+                "nhà khoa học trưởng OpenAI,",
+                "đưa ra một đề xuất."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Jakub Pachocki OpenAI pacing AI development perplexity"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Các hãng AI cùng chốt",
+                "một giới hạn theo điểm này.",
+                "Cùng bị trói tay.",
+                "Cùng đi chậm lại."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vì sao họ thích vậy?",
+                "Được hãm cuộc đua",
+                "mà không mất chỗ dẫn đầu."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "OpenAI công bố luôn",
+                "nhiều năm số đo nội bộ.",
+                "Thứ vốn nằm sau cửa đóng."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "CEO Sam Altman gọi đó",
+                "là thứ quan trọng nhất",
+                "OpenAI đăng gần đây."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chưa đầy hai tuần sau,",
+                "Anthropic cũng tung số.",
+                "Hai phòng lab hàng đầu",
+                "cùng mở sổ."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "OpenAI"
+                  },
+                  {
+                    "label": "Anthropic"
+                  }
+                ],
+                "unit": "",
+                "title": "Hai hãng đã công bố số đo"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng điểm này đo gì?",
+                "Đơn giản thôi:",
+                "một trò đoán chữ."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Câu tiếng Anh: “Jane wants an…”",
+                "Jane muốn một cái gì?",
+                "Bạn đoán thử đi."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Quả táo? Bình thường.",
+                "iPhone? Cũng được.",
+                "Kính trắc tinh cổ?",
+                "Ơ, gì cơ?"
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "apple"
+                  },
+                  {
+                    "label": "iPhone"
+                  },
+                  {
+                    "label": "astrolabe"
+                  }
+                ],
+                "unit": "",
+                "title": "Từ tiếp theo có thể là"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Perplexity đo mức bất ngờ",
+                "trung bình của mô hình",
+                "trên rất nhiều văn bản."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Càng ít bất ngờ,",
+                "điểm càng thấp.",
+                "Thấp là giỏi."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mọi mô hình ngôn ngữ lớn",
+                "bắt đầu bằng trò này.",
+                "Dân trong nghề gọi là",
+                "tiền huấn luyện."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "OpenAI dùng bản logarit,",
+                "gọi là pretraining loss.",
+                "Điểm giảm dần qua các năm,",
+                "code và toán mạnh lên."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Viết code"
+                  },
+                  {
+                    "label": "Giải toán"
+                  }
+                ],
+                "unit": "",
+                "title": "Năng lực tăng khi điểm giảm"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ tới các vạch mốc.",
+                "GPT-4: khoảng 0,91.",
+                "Đủ khá để giải từng bước."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": 0.91,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thấy vậy, nhà nghiên cứu",
+                "luyện riêng khả năng đó.",
+                "Con đường dẫn tới o1."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": 1,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Xuống dưới 0,8.",
+                "An ninh mạng và toán",
+                "bắt đầu đổi hẳn cục diện,",
+                "theo lời Pachocki."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": 0.8,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khoảng 0,76.",
+                "Một mô hình OpenAI",
+                "cho kết quả đột phá",
+                "trên bài toán chưa có lời giải."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": 0.76,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhìn ba mốc này.",
+                "Khoảng cách rất nhỏ.",
+                "Năng lực thì nhảy rất xa."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "line",
+                "items": [
+                  {
+                    "label": "GPT-4",
+                    "value": 0.91
+                  },
+                  {
+                    "label": "Đổi lớn",
+                    "value": 0.8
+                  },
+                  {
+                    "label": "Đột phá toán",
+                    "value": 0.76
+                  }
+                ],
+                "unit": "",
+                "title": "Log-perplexity trên bài đo OpenAI"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vậy tới 0,7 thì sao?",
+                "Pachocki chờ một cú nhảy nữa.",
+                "Nhảy về đâu?"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": 0.7,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ông nói thẳng:",
+                "chưa biết.",
+                "Người đề xuất cái phanh",
+                "chưa biết phía trước có gì."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Alek Westover ở Redwood Research",
+                "nghĩ rằng hỏi trước,",
+                "Pachocki cũng khó đoán mốc nào",
+                "giải được bài toán thiên niên kỷ."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tức những câu đố toán",
+                "nổi tiếng là cực khó.",
+                "0,76 hay 0,5?",
+                "Không ai chỉ ra được."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Mốc giả định A",
+                    "value": 0.76
+                  },
+                  {
+                    "label": "Mốc giả định B",
+                    "value": 0.5
+                  }
+                ],
+                "unit": "",
+                "title": "Mốc nào giải được? Chưa rõ"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Joey Yudelson, nhóm an toàn Aether,",
+                "cũng cảnh báo:",
+                "rất khó đoán lúc nào",
+                "AI bỗng đủ sức hack."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Redwood Research"
+                  },
+                  {
+                    "label": "Aether"
+                  }
+                ],
+                "unit": "",
+                "title": "Giới nghiên cứu nêu điểm mù"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ví dụ ông đưa ra:",
+                "hack cả NSA,",
+                "cơ quan an ninh quốc gia Mỹ.",
+                "Nghe lạnh gáy chưa?"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ là chi tiết",
+                "mình hứa với bạn.",
+                "Giả sử hai hãng",
+                "cùng chốt vạch 0,7."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": 7,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "0,7 của OpenAI",
+                "chưa chắc là 0,7",
+                "của Anthropic.",
+                "Cùng chữ số, khác thước."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": 7,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mỗi bên đo trên",
+                "kho mã nội bộ riêng.",
+                "Đơn vị cũng khác nhau."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Kho mã riêng"
+                  },
+                  {
+                    "label": "Đơn vị riêng"
+                  }
+                ],
+                "unit": "",
+                "title": "Vì sao không so được số"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn so được dáng",
+                "hai đường cong.",
+                "Còn con số thì không.",
+                "Vạch đỏ chung nằm đâu?"
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chọn thước đo luôn khó.",
+                "Năm 2023, chính quyền Biden",
+                "dựa vào sức tính toán",
+                "để buộc nhà phát triển báo cáo."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Biden AI executive order 2023 computing power reporting"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Quan điểm của mình:",
+                "theo dõi perplexity, nên.",
+                "Phó mặc phanh cho nó,",
+                "thì không."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhiệt kế báo bạn sốt.",
+                "Nó có ích thật.",
+                "Nhưng nó không khám",
+                "được cả cơ thể."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đang làm sản phẩm AI?",
+                "Đừng chọn mô hình",
+                "chỉ vì một điểm số.",
+                "Hãy đưa việc thật vào thử."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chấm nó ở code,",
+                "ở toán, ở đúng việc",
+                "bạn cần mỗi ngày.",
+                "Ghi lại chỗ nó sai."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Việc thật"
+                  },
+                  {
+                    "label": "Kết quả đúng"
+                  },
+                  {
+                    "label": "Lỗi sai"
+                  }
+                ],
+                "unit": "",
+                "title": "Bài kiểm tra của riêng bạn"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn nếu bạn chỉ dùng AI,",
+                "nhớ điều này:",
+                "“an toàn theo một con số”",
+                "chưa chắc đã an toàn."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhớ GPT-4o và o1.",
+                "Cùng điểm. Khác trình.",
+                "Bạn chọn phe nào:",
+                "một vạch số chung,",
+                "hay kiểm tra từng năng lực?"
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Một vạch số chung"
+                  },
+                  {
+                    "label": "Kiểm từng năng lực"
+                  }
+                ],
+                "unit": "",
+                "title": "Bạn chọn phe nào?"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú sốc",
+              "card_start": 0
+            },
+            {
+              "label": "Cái phanh",
+              "card_start": 7
+            },
+            {
+              "label": "Trò đoán chữ",
+              "card_start": 14
+            },
+            {
+              "label": "Những vạch mốc",
+              "card_start": 21
+            },
+            {
+              "label": "Lỗ hổng",
+              "card_start": 30
+            },
+            {
+              "label": "Phần của bạn",
+              "card_start": 39
+            }
+          ]
+        },
+        "script_path": "output/2026-12-29/2026-12-29-morning-can-a-word-guessing-game-keep-ai-under-c/video/script.json",
+        "script_msg_id": null,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
