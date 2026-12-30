@@ -1,0 +1,839 @@
+{
+  "date": "2026-12-30",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Google says a hacker stole code from two of its Gemini AI models",
+      "style": "navy-bar",
+      "topic_key": "google-says-a-hacker-stole-code-from-two-of-its-ge",
+      "text_fb": "Giáng sinh, một kẻ tấn công lấy được một phần code Gemini 4 của Google.\n\nCửa vào không nghe giống phim hacker chút nào. Theo Google, kẻ đó khai thác một lỗ hổng liên quan tới thông tin đăng nhập của nhân viên, rồi vào môi trường thử nghiệm trên cloud. Nơi đó đang chứa code của hai bản Gemini 4: Hydrogen và Carbon.\n\nGoogle đã chặn quyền truy cập. Hãng nói không thấy dấu hiệu mô hình bị can thiệp, có người nội bộ tiếp tay, hay dữ liệu khách hàng bị đụng tới. Nhưng một phần code đã bị lấy. Lấy chính xác cái gì thì chưa rõ.\n\nBài học mình rút ra: hệ thống của bạn chỉ an toàn bằng chiếc chìa khóa yếu nhất đang mở được nó.\n\nBạn có thể mê mô hình mới, mê agent, mê tự động hóa. Còn chuyện ai đang giữ quyền vào đâu thì để \"tính sau\". Mình cho rằng đó là thứ tự ngược. Quyền truy cập phải được tính trước tính năng.\n\nNếu bạn đang làm sản phẩm với AI, mở ngay danh sách tài khoản và API key. Cái nào không còn dùng, thu hồi. Cái nào quyền quá rộng, cắt bớt. Tài khoản quan trọng, bật xác thực nhiều lớp. Môi trường thử nghiệm cũng phải khóa như môi trường thật, vì trong đó có thể là code thật.\n\nGoogle còn cho biết gần đây có nhiều nỗ lực truy cập, chưng cất hoặc tuồn code AI ra ngoài, nhắm vào cả hãng lẫn các phòng lab khác. Thứ bạn đang xây càng có giá trị, càng có người muốn lấy.\n\nBạn biết chính xác hôm nay có bao nhiêu chìa khóa đang mở được dự án của mình không?\n\nNguồn: Engadget",
+      "text_ig": "Code Gemini 4 bị lấy một phần dịp Giáng sinh, qua lỗ hổng liên quan đăng nhập nhân viên. Mô hình xịn không cứu được quyền truy cập lỏng. Lần cuối bạn rà API key là khi nào?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#AI",
+        "#TriTueNhanTao",
+        "#Google",
+        "#Gemini",
+        "#Gemini4",
+        "#BaoMat",
+        "#AnNinhMang",
+        "#CongNgheAI",
+        "#APIKey",
+        "#Cloud"
+      ],
+      "images": [
+        "assets/posts/2026-12-30/morning/01.jpg",
+        "assets/posts/2026-12-30/morning/02.jpg",
+        "assets/posts/2026-12-30/morning/03.jpg",
+        "assets/posts/2026-12-30/morning/04.jpg",
+        "assets/posts/2026-12-30/morning/05.jpg",
+        "assets/posts/2026-12-30/morning/06.jpg",
+        "assets/posts/2026-12-30/morning/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-30/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-30/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-30/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-30/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-30/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-30/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-30/morning/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5"
+        },
+        {
+          "name": "Security Affairs",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcDdob3UtT3lTcGg5QnZhVDgzWHF1dFc3dUFWem9HcFlfb1RXRUxfMDBSNV91TENBN09SWFItd0hPaDByRjB3MWZIaE41WlFNLWVfZTEwRThSTTM0VlVGSlBuWFEzZDB2LXpOX2V3c3RVWVZfVTJ2a0lsX2JCTk9uZm9QNXpNaWV0bUhJSTViQ1MtbEVsNklCbU1laUhmLU9FdGlJcWtaUUV0QdIBrwFBVV95cUxNLWcwbENWbExOTURnWi1YUEVQTkJ0ekN5Uzd5QzVPaFBaTnBCNmdYTmc5Z3kwek1wY1JudF9raUlTX01VdjVHcjdualBDbndQVk9IZFp6RzA5ZTZZbFBjbWViQ0FkdkNHVjZTRHpkYTR1LXBsQzhnVlp1YW1XdkQxTllDeW5uME5fSndVRGgydmk4T3RlejVNVF82elZBY05CaW9rVnd2M2lXdTRfNDRz?oc=5"
+        },
+        {
+          "name": "Observatorio Blockchain",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRXl5SXhwT1FIVDJ6RXdaLWxDLXlUOXNCOXdxM0ZOVHl4dU1IclRVaTVOc2J3UlBtR3dUczAzQWxJRWFldGJHRHR3VUIydWJjdHpNWjJYbTNycVVpRlpiSzF4VWwxMzZRdWlrUnhTTVJzU2pQTTFCekJ5dEVrZDA4UHpLVlRuSlFyNE1Yd0FrcHhEcmRWWDRnbWxGcDdTWlgyZWNWZVBFemFLRWNMQ3N3Rzl4Wmk1VWRldXpzb3Rn?oc=5"
+        },
+        {
+          "name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcVl3VUUyMEVRZW9vdEFSWHBtV0wwYW12RnYtRkVSZmY2WWhwQWtlYkJQSUkzWG9tVlo4WVZYRlEwN2FQeHBvbDVfRlhPRmhwaXhQZFZYd09zZERiS3huaVEzaS1tb1pzdmgwcnd3ZE13Wm5Ial9TZTIyWXVwOFlKQlFmWWR6XzZl?oc=5"
+        }
+      ],
+      "angle": "tin-nong",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+        "extra_sources": [
+          {
+            "name": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+          },
+          {
+            "name": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5"
+          },
+          {
+            "name": "Security Affairs",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcDdob3UtT3lTcGg5QnZhVDgzWHF1dFc3dUFWem9HcFlfb1RXRUxfMDBSNV91TENBN09SWFItd0hPaDByRjB3MWZIaE41WlFNLWVfZTEwRThSTTM0VlVGSlBuWFEzZDB2LXpOX2V3c3RVWVZfVTJ2a0lsX2JCTk9uZm9QNXpNaWV0bUhJSTViQ1MtbEVsNklCbU1laUhmLU9FdGlJcWtaUUV0QdIBrwFBVV95cUxNLWcwbENWbExOTURnWi1YUEVQTkJ0ekN5Uzd5QzVPaFBaTnBCNmdYTmc5Z3kwek1wY1JudF9raUlTX01VdjVHcjdualBDbndQVk9IZFp6RzA5ZTZZbFBjbWViQ0FkdkNHVjZTRHpkYTR1LXBsQzhnVlp1YW1XdkQxTllDeW5uME5fSndVRGgydmk4T3RlejVNVF82elZBY05CaW9rVnd2M2lXdTRfNDRz?oc=5"
+          },
+          {
+            "name": "Observatorio Blockchain",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRXl5SXhwT1FIVDJ6RXdaLWxDLXlUOXNCOXdxM0ZOVHl4dU1IclRVaTVOc2J3UlBtR3dUczAzQWxJRWFldGJHRHR3VUIydWJjdHpNWjJYbTNycVVpRlpiSzF4VWwxMzZRdWlrUnhTTVJzU2pQTTFCekJ5dEVrZDA4UHpLVlRuSlFyNE1Yd0FrcHhEcmRWWDRnbWxGcDdTWlgyZWNWZVBFemFLRWNMQ3N3Rzl4Wmk1VWRldXpzb3Rn?oc=5"
+          },
+          {
+            "name": "Vietnam.vn",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcVl3VUUyMEVRZW9vdEFSWHBtV0wwYW12RnYtRkVSZmY2WWhwQWtlYkJQSUkzWG9tVlo4WVZYRlEwN2FQeHBvbDVfRlhPRmhwaXhQZFZYd09zZERiS3huaVEzaS1tb1pzdmgwcnd3ZE13Wm5Ial9TZTIyWXVwOFlKQlFmWWR6XzZl?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "Google bị lấy code 2 mô hình Gemini 4 đúng dịp Giáng sinh",
+          "description": "Theo Engadget, Google cho biết một kẻ tấn công đã lấy được một phần code của Gemini 4 Hydrogen và Carbon qua môi trường thử nghiệm trên cloud. Cửa vào liên quan tới thông tin đăng nhập của nhân viên, và bài học cho người làm sản phẩm AI rất rõ: quyền truy cập phải đi trước tính năng. Theo dõi A Hít Official để không bỏ lỡ những chuyển động đáng chú ý về AI.",
+          "hashtags": [
+            "#AI",
+            "#Google",
+            "#Gemini",
+            "#Gemini4",
+            "#BaoMat",
+            "#AnNinhMang",
+            "#Hacker",
+            "#TriTueNhanTao",
+            "#CongNghe",
+            "#AHitOfficial"
+          ],
+          "keywords": [
+            "Google Gemini 4",
+            "Gemini bị lấy code",
+            "Gemini 4 Carbon",
+            "Gemini 4 Hydrogen",
+            "hacker tấn công Google",
+            "bảo mật AI",
+            "an ninh mạng",
+            "API key",
+            "tin AI mới"
+          ],
+          "tiktok_caption": "Google bị lấy một phần code Gemini 4. Chìa khóa dự án của bạn đang nằm ở đâu? #AI #Google #Gemini #BaoMat"
+        },
+        "spoken_text": "Giáng sinh. Hacker lấy code của Google. Từ hai mô hình Gemini 4.\nCửa vào? Một thông tin đăng nhập nhân viên. Nghe quen không?\nChi tiết đáng gờm nhất liên quan một trong hai mô hình. Mình để nó ở cuối.\nSố mô hình bị lấy code: 2 Tên: Hydrogen và Carbon.\nCả hai thuộc dòng Gemini 4. Dòng Gemini mới nhất của Google.\nMột ông lớn về bảo mật. Vẫn mất code. Vậy còn dự án của bạn?\nChuyện bắt đầu thế này. Code nằm trong môi trường thử nghiệm. Trên cloud.\nMôi trường thử nghiệm là gì? Là nơi để chạy thử. Trước khi đưa ra dùng thật.\nKẻ tấn công khai thác lỗ hổng. Lỗ hổng dính tới đăng nhập nhân viên. Rồi vào trong.\nBạn tưởng hacker phải phá tường lửa? Đôi khi chỉ cần chìa khóa. Chìa của chính người trong nhà.\nNhưng nhớ cho rõ. Google nói không có người nội bộ tiếp tay cho vụ này.\nGoogle đã chặn quyền truy cập. Nhưng chặn sau. Một phần code đã đi rồi.\nLấy chính xác cái gì? Chưa ai bên ngoài biết. Google không nói rõ.\nKiến trúc mô hình có bị lấy? Tức bản thiết kế bên trong nó. Google cũng chưa trả lời.\nBài blog của Google rất ngắn. Ít chi tiết. Nhưng nhiều câu trấn an.\nTheo Google: Không có dấu hiệu mô hình bị sửa. Không có người nội bộ tiếp tay.\nDữ liệu khách hàng và người dùng? Chưa thấy dấu hiệu bị truy cập. Dữ liệu huấn luyện cũng vậy.\nCác mô hình khác, kể cả chưa ra mắt? Google nói chưa thấy dấu hiệu bị kẻ này đụng tới.\nĐể ý chữ \"chưa thấy dấu hiệu\". Nó khác với \"chắc chắn không\". Đọc kỹ từng chữ.\nVà đây không phải chuyện lẻ loi. Google thấy nhiều nỗ lực gần đây nhắm vào code AI.\nNhắm vào Google. Và cả các phòng lab AI khác. Cuộc săn đang diễn ra.\nHọ muốn gì? Truy cập. Chưng cất. Tuồn ra ngoài. Ba kiểu, một mục tiêu.\nChưng cất nghĩa là gì? Hỏi mô hình thật nhiều. Lấy câu trả lời dạy mô hình khác.\nGoogle đang phối hợp cơ quan thực thi pháp luật. Để điều tra. Và tìm ra kẻ đó.\nGoogle còn kêu gọi phòng thủ chung. Chia sẻ tin về mối đe dọa. Một hãng đơn độc là chưa đủ.\nGiờ tới phần của bạn. Bạn mê tính năng mới. Còn ai đang giữ chìa khóa?\nMình tin một nguyên tắc. Quyền truy cập đi trước tính năng. Làm ngược là tự mở cửa.\nĐang làm sản phẩm AI? Mở danh sách tài khoản và API key. API key là chìa khóa cho phần mềm.\nCái nào bỏ không, thu hồi. Cái nào quyền quá rộng, cắt. Tài khoản quan trọng, bật xác thực nhiều lớp.\nĐừng coi bản thử là đồ nháp. Trong đó có thể là code thật. Khóa nó như bản thật.\nCòn bạn chỉ dùng công cụ AI? Google chưa thấy dữ liệu người dùng bị đụng. Nhưng mật khẩu của bạn, hãy giữ kỹ.\nGiờ là chi tiết mình hứa. Nó nằm ở cái tên Carbon. Một trong hai mô hình bị nhắm.\nCuối tuần, Google nói sẽ siết Carbon. Cả mô hình Neon nữa. Để chặn việc phá mã hóa phổ biến.\nMã hóa là ổ khóa cho dữ liệu. Đến thứ Ba, Google công bố: Carbon nằm trong vụ lấy code.\nHai việc có liên quan không? Bài gốc không khẳng định. Nhưng trùng hợp này đáng để ý.\nHai mô hình. Một dịp Giáng sinh. Cửa vào dính tới một đăng nhập. Bạn chọn tiện lợi hay khóa chặt?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Giáng sinh.",
+                "Hacker lấy code của Google.",
+                "Từ hai mô hình Gemini 4."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Engadget Google hacker stole code Gemini AI models"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cửa vào?",
+                "Một thông tin đăng nhập nhân viên.",
+                "Nghe quen không?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chi tiết đáng gờm nhất",
+                "liên quan một trong hai mô hình.",
+                "Mình để nó ở cuối."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Số mô hình bị lấy code:",
+                "2",
+                "Tên: Hydrogen và Carbon."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": 2,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cả hai thuộc dòng Gemini 4.",
+                "Dòng Gemini mới nhất của Google."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Gemini 4 Hydrogen"
+                  },
+                  {
+                    "label": "Gemini 4 Carbon"
+                  }
+                ],
+                "unit": "",
+                "title": "Mô hình bị lấy một phần code"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một ông lớn về bảo mật.",
+                "Vẫn mất code.",
+                "Vậy còn dự án của bạn?"
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chuyện bắt đầu thế này.",
+                "Code nằm trong môi trường thử nghiệm.",
+                "Trên cloud."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Môi trường thử nghiệm là gì?",
+                "Là nơi để chạy thử.",
+                "Trước khi đưa ra dùng thật."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kẻ tấn công khai thác lỗ hổng.",
+                "Lỗ hổng dính tới đăng nhập nhân viên.",
+                "Rồi vào trong."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Đăng nhập nhân viên"
+                  },
+                  {
+                    "label": "Cloud thử nghiệm"
+                  },
+                  {
+                    "label": "Code Gemini 4"
+                  }
+                ],
+                "unit": "",
+                "title": "Đường đi của vụ tấn công"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn tưởng hacker phải phá tường lửa?",
+                "Đôi khi chỉ cần chìa khóa.",
+                "Chìa của chính người trong nhà."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng nhớ cho rõ.",
+                "Google nói không có người nội bộ",
+                "tiếp tay cho vụ này."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google đã chặn quyền truy cập.",
+                "Nhưng chặn sau.",
+                "Một phần code đã đi rồi."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Lấy chính xác cái gì?",
+                "Chưa ai bên ngoài biết.",
+                "Google không nói rõ."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Kiến trúc mô hình có bị lấy?",
+                "Tức bản thiết kế bên trong nó.",
+                "Google cũng chưa trả lời."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bài blog của Google rất ngắn.",
+                "Ít chi tiết.",
+                "Nhưng nhiều câu trấn an."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Google blog security incident Gemini 4 testing environment"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Theo Google:",
+                "Không có dấu hiệu mô hình bị sửa.",
+                "Không có người nội bộ tiếp tay."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Dữ liệu khách hàng và người dùng?",
+                "Chưa thấy dấu hiệu bị truy cập.",
+                "Dữ liệu huấn luyện cũng vậy."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Dữ liệu khách hàng"
+                  },
+                  {
+                    "label": "Dữ liệu người dùng"
+                  },
+                  {
+                    "label": "Dữ liệu huấn luyện"
+                  }
+                ],
+                "unit": "",
+                "title": "Google nói chưa thấy bị truy cập"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Các mô hình khác, kể cả chưa ra mắt?",
+                "Google nói chưa thấy dấu hiệu",
+                "bị kẻ này đụng tới."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Để ý chữ \"chưa thấy dấu hiệu\".",
+                "Nó khác với \"chắc chắn không\".",
+                "Đọc kỹ từng chữ."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và đây không phải chuyện lẻ loi.",
+                "Google thấy nhiều nỗ lực gần đây",
+                "nhắm vào code AI."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhắm vào Google.",
+                "Và cả các phòng lab AI khác.",
+                "Cuộc săn đang diễn ra."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ muốn gì?",
+                "Truy cập. Chưng cất. Tuồn ra ngoài.",
+                "Ba kiểu, một mục tiêu."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Truy cập trái phép"
+                  },
+                  {
+                    "label": "Chưng cất"
+                  },
+                  {
+                    "label": "Tuồn code ra ngoài"
+                  }
+                ],
+                "unit": "",
+                "title": "Kiểu tấn công Google nhắc tới"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chưng cất nghĩa là gì?",
+                "Hỏi mô hình thật nhiều.",
+                "Lấy câu trả lời dạy mô hình khác."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google đang phối hợp cơ quan thực thi pháp luật.",
+                "Để điều tra.",
+                "Và tìm ra kẻ đó."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Google còn kêu gọi phòng thủ chung.",
+                "Chia sẻ tin về mối đe dọa.",
+                "Một hãng đơn độc là chưa đủ."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ tới phần của bạn.",
+                "Bạn mê tính năng mới.",
+                "Còn ai đang giữ chìa khóa?"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình tin một nguyên tắc.",
+                "Quyền truy cập đi trước tính năng.",
+                "Làm ngược là tự mở cửa."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đang làm sản phẩm AI?",
+                "Mở danh sách tài khoản và API key.",
+                "API key là chìa khóa cho phần mềm."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cái nào bỏ không, thu hồi.",
+                "Cái nào quyền quá rộng, cắt.",
+                "Tài khoản quan trọng, bật xác thực nhiều lớp."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Thu hồi key thừa"
+                  },
+                  {
+                    "label": "Cắt quyền rộng"
+                  },
+                  {
+                    "label": "Xác thực nhiều lớp"
+                  }
+                ],
+                "unit": "",
+                "title": "Ba việc nên làm ngay"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đừng coi bản thử là đồ nháp.",
+                "Trong đó có thể là code thật.",
+                "Khóa nó như bản thật."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn bạn chỉ dùng công cụ AI?",
+                "Google chưa thấy dữ liệu người dùng bị đụng.",
+                "Nhưng mật khẩu của bạn, hãy giữ kỹ."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ là chi tiết mình hứa.",
+                "Nó nằm ở cái tên Carbon.",
+                "Một trong hai mô hình bị nhắm."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cuối tuần, Google nói sẽ siết Carbon.",
+                "Cả mô hình Neon nữa.",
+                "Để chặn việc phá mã hóa phổ biến."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Gemini 4 Carbon"
+                  },
+                  {
+                    "label": "Gemini 4 Neon"
+                  }
+                ],
+                "unit": "",
+                "title": "Mô hình được thông báo siết rào chắn"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mã hóa là ổ khóa cho dữ liệu.",
+                "Đến thứ Ba, Google công bố:",
+                "Carbon nằm trong vụ lấy code."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hai việc có liên quan không?",
+                "Bài gốc không khẳng định.",
+                "Nhưng trùng hợp này đáng để ý."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Google Gemini 4 Carbon Neon cryptography guardrails"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hai mô hình. Một dịp Giáng sinh.",
+                "Cửa vào dính tới một đăng nhập.",
+                "Bạn chọn tiện lợi hay khóa chặt?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú đánh Giáng sinh",
+              "card_start": 0
+            },
+            {
+              "label": "Cửa vào",
+              "card_start": 6
+            },
+            {
+              "label": "Google nói gì",
+              "card_start": 12
+            },
+            {
+              "label": "Kẻ săn code",
+              "card_start": 19
+            },
+            {
+              "label": "Bài học của bạn",
+              "card_start": 25
+            },
+            {
+              "label": "Chi tiết cuối",
+              "card_start": 31
+            }
+          ]
+        },
+        "script_path": "output/2026-12-30/2026-12-30-morning-google-says-a-hacker-stole-code-from-two/video/script.json",
+        "script_msg_id": null,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
