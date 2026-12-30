@@ -2,7 +2,7 @@
   "date": "2026-12-30",
   "posts": {
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "Google says a hacker stole code from two of its Gemini AI models",
       "style": "navy-bar",
