@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-31",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Khi ai cũng có cùng công cụ AI, thứ gì trở nên đắt giá?",
+      "style": "mono-bar",
+      "topic_key": "khi-ai-cung-co-cung-cong-cu-ai-thu-gi-tro-nen-at-g",
+      "text_fb": "Sang 2027, đối thủ của bạn mở đúng cái công cụ AI mà bạn đang mở. Cùng nút bấm. Cùng câu lệnh mẫu. Vậy khách chọn bạn vì cái gì?\n\nThử hình dung hai người cùng nhận viết nội dung cho một tiệm bánh nhỏ. Người thứ nhất gõ một câu lệnh, nhận mười bài, gửi cả mười. Nhanh, sạch, và nhạt. Người thứ hai ra tiệm ngồi một buổi. Nghe khách hỏi bánh có ngọt quá không, mẹ bầu ăn được không, để qua đêm có sao không. Rồi dùng AI viết, bỏ chín bài, giữ một. Bài đó trúng vì nó trả lời đúng nỗi lo của người mua.\n\nCùng công cụ. Khác hẳn giá trị.\n\nMình tin thế này: AI làm cho việc tạo ra rẻ đi, nên việc chọn lọc đắt lên. Gu của bạn nằm ở những thứ bạn dám bỏ. Hiểu khách nằm ở những câu bạn đã nghe tận tai. Uy tín nằm ở những lần bạn hứa và làm đúng, kể cả lúc chẳng ai nhắc.\n\nBa thứ đó không nằm trong kho câu lệnh nào.\n\nNếu bạn đang kiếm tiền online mà tuần nào cũng săn công cụ mới, mình nói thẳng: bạn đang mài dao và quên mất mình nấu cho ai ăn. Công cụ vẫn phải học. Nhưng học xong, bạn mới chỉ đứng ở vạch xuất phát cùng tất cả những người khác.\n\nTuần này thử đổi một việc. Bớt một buổi xem mẹo prompt. Nhắn cho ba khách cũ, hỏi vì sao họ mua và điều gì suýt làm họ không mua. Chép lại đúng từng chữ. Đó là dữ liệu đối thủ không có.\n\nCông cụ thì ai cũng thuê được. Niềm tin thì phải tự xây.\n\nTheo bạn, khi AI ngày càng giỏi, gu, hiểu khách hay uy tín sẽ đáng tiền nhất?",
+      "text_ig": "Sang 2027, đối thủ dùng đúng công cụ AI như bạn. Thứ họ khó chép: gu chọn lọc, hiểu khách và chữ tín. Công cụ thì thuê được. Niềm tin phải tự xây. Bạn đang đầu tư vào đâu?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#AI",
+        "#TriTueNhanTao",
+        "#KiemTienOnline",
+        "#ThuongHieuCaNhan",
+        "#UyTin",
+        "#HieuKhachHang",
+        "#SangTaoNoiDung",
+        "#Marketing",
+        "#XuHuong2027",
+        "#Freelancer"
+      ],
+      "images": [
+        "assets/posts/2026-12-31/morning/01.jpg",
+        "assets/posts/2026-12-31/morning/02.jpg",
+        "assets/posts/2026-12-31/morning/03.jpg",
+        "assets/posts/2026-12-31/morning/04.jpg",
+        "assets/posts/2026-12-31/morning/05.jpg",
+        "assets/posts/2026-12-31/morning/06.jpg",
+        "assets/posts/2026-12-31/morning/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-31/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-31/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-31/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-31/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-31/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-31/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2026-12-31/morning/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [],
+      "angle": "xu-huong"
+    }
+  }
+}
