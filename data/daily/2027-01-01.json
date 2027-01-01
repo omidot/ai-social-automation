@@ -2,7 +2,7 @@
   "date": "2027-01-01",
   "posts": {
     "morning": {
-      "status": "draft",
+      "status": "expired",
       "format": "share",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "style": "navy-split",
