@@ -1,0 +1,1003 @@
+{
+  "date": "2027-01-01",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "style": "navy-split",
+      "topic_key": "river-1-base-2-66t-parameter-open-weight-model",
+      "text_fb": "4 người. Khoảng 60 ngày. Một model mở 2,66 nghìn tỷ tham số tên River-1-Base.\n\nBạn dễ bị con số 2,66 nghìn tỷ hút mắt. Mình thì nhìn con số khác: mỗi token chỉ kích hoạt 52,8 tỷ. Tức là chừng 2% bộ não làm việc, phần còn lại đứng chờ đúng lượt.\n\nĐội River công bố đã huấn luyện nó trên 15,42 nghìn tỷ token, chưa tới một nửa mức 33 nghìn tỷ của DeepSeek-V4-Pro-Base. Chi phí lượt chạy chính khoảng 7,5 triệu đô, tính theo giá thuê GPU ví dụ 5,45 đô mỗi giờ.\n\nRẻ với túi tiền của bạn? Không. Nhưng nó đập thẳng vào niềm tin rằng cuộc chơi model lớn chỉ dành cho đội quân hàng trăm người.\n\nThứ quyết định là hiệu suất. Học được bao nhiêu trên mỗi token. Vắt được bao nhiêu từ mỗi con GPU. Hai số đó nhân với nhau.\n\nMình tin điều này đúng cả với bạn. Nếu bạn đang làm sản phẩm AI và cứ nhét thêm dữ liệu, thêm công cụ, thêm model đắt hơn, hãy dừng lại. Hỏi xem trong đống đó, cái gì thực sự chạy cho từng yêu cầu.\n\nNhưng đừng vội tung hô. Các so sánh chất lượng là do River tự đo, trên những model họ chọn thử. Đây cũng là bản Base, chưa phải trợ lý để bạn mở ra chat. Và bộ trọng số gần 5 TiB không dành cho laptop.\n\nTrọng số mở cho bạn quyền sở hữu. Nó không tặng bạn hạ tầng.\n\nTheo bạn, đội nhỏ tối ưu giỏi có đấu lại được đội lớn nhiều tiền không?\n\nNguồn: hn",
+      "text_ig": "4 người, 60 ngày, model 2,66 nghìn tỷ tham số. Mỗi token chỉ dùng 52,8 tỷ. Bài học: to chưa đủ, dùng đúng phần mới đáng tiền. Bạn đang phí tài nguyên ở đâu?",
+      "hashtags": [
+        "#AI",
+        "#TriTueNhanTao",
+        "#River1Base",
+        "#OpenWeight",
+        "#MoE",
+        "#LLM",
+        "#HuanLuyenAI",
+        "#MaNguonMo",
+        "#GPU",
+        "#CongNgheAI",
+        "#AHitOfficial"
+      ],
+      "images": [
+        "assets/posts/2027-01-01/morning/01.jpg",
+        "assets/posts/2027-01-01/morning/02.jpg",
+        "assets/posts/2027-01-01/morning/03.jpg",
+        "assets/posts/2027-01-01/morning/04.jpg",
+        "assets/posts/2027-01-01/morning/05.jpg",
+        "assets/posts/2027-01-01/morning/06.jpg",
+        "assets/posts/2027-01-01/morning/07.jpg",
+        "assets/posts/2027-01-01/morning/08.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-01/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-01/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-01/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-01/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-01/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-01/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-01/morning/07.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-01/morning/08.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://river.ai/river-1-base"
+        },
+        {
+          "name": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbmY4TG1sVEhNSTVsbFlsc0toOUVCMF9FbHA1Z1pITUtsMzNYYTlwZ2VIUzRCaFQwVW9pWE9QT0xzclJPUjhUZk40OE5UQUktamNzLWltcURQMk1vTVdreWJJakhMb0M5bjdGZjFMbldFRWdTMTNRZHpBeHljaXZRUFUyUWsyYnFZYmdCbnNaWQ?oc=5"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3ZLdHBISzRBNlBfcHlPZVREdmZkTnFwSW9rVEI0NzFWdS16UkY3Si1yNHpNSVZWeWlZVlhZaGQxWGJVTFU0MU1oclBkOV9QZ0x2RUp3VDY4b3ZwSWdYTDVsR1E0bnhiMlRCOEZhczVCTXVUQUlnbTdtN2RIVWpxYkp0akJ4VEJPMXdjajFTMDZQWVRFb2xKcXNVSFM5WUtXbXVXUWFzNVl2UTA?oc=5"
+        },
+        {
+          "name": "CASRAI",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYlRiaWxTR3daMmd3M0JSdENNVDNTZkNnNHRXQzlQdkQ3OFJNZ1RsTHo3S3htdkVndENqd2RUQlE1Z01tWlc1NGpmcFExbno3V1BuLVJkcU03eUd2OUFoTS05aW9WZUJ6WjN3cXZNOUFuMDgtaktsTERqSnpEVTdIMEhYbzE?oc=5"
+        }
+      ],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": "https://river.ai/river-1-base",
+        "extra_sources": [
+          {
+            "name": "shattered.io",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbmY4TG1sVEhNSTVsbFlsc0toOUVCMF9FbHA1Z1pITUtsMzNYYTlwZ2VIUzRCaFQwVW9pWE9QT0xzclJPUjhUZk40OE5UQUktamNzLWltcURQMk1vTVdreWJJakhMb0M5bjdGZjFMbldFRWdTMTNRZHpBeHljaXZRUFUyUWsyYnFZYmdCbnNaWQ?oc=5"
+          },
+          {
+            "name": "SiliconANGLE",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3ZLdHBISzRBNlBfcHlPZVREdmZkTnFwSW9rVEI0NzFWdS16UkY3Si1yNHpNSVZWeWlZVlhZaGQxWGJVTFU0MU1oclBkOV9QZ0x2RUp3VDY4b3ZwSWdYTDVsR1E0bnhiMlRCOEZhczVCTXVUQUlnbTdtN2RIVWpxYkp0akJ4VEJPMXdjajFTMDZQWVRFb2xKcXNVSFM5WUtXbXVXUWFzNVl2UTA?oc=5"
+          },
+          {
+            "name": "CASRAI",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYlRiaWxTR3daMmd3M0JSdENNVDNTZkNnNHRXQzlQdkQ3OFJNZ1RsTHo3S3htdkVndENqd2RUQlE1Z01tWlc1NGpmcFExbno3V1BuLVJkcU03eUd2OUFoTS05aW9WZUJ6WjN3cXZNOUFuMDgtaktsTERqSnpEVTdIMEhYbzE?oc=5"
+          }
+        ],
+        "meta": {
+          "title": "4 người, 60 ngày, model 2,66 nghìn tỷ tham số",
+          "description": "River AI công bố River-1-Base, model mở trọng số 2,66 nghìn tỷ tham số nhưng chỉ kích hoạt 52,8 tỷ cho mỗi token. Đội 4 người cho biết lượt huấn luyện tốn khoảng 7,5 triệu đô theo giá thuê GPU ví dụ. Các số đo do chính River công bố, bạn nên chờ kiểm chứng độc lập. Theo dõi A Hít Official để xem AI từ góc nhìn có chính kiến.",
+          "hashtags": [
+            "#AI",
+            "#TríTuệNhânTạo",
+            "#River1Base",
+            "#RiverAI",
+            "#OpenWeight",
+            "#DeepSeek",
+            "#NVIDIA",
+            "#MôHìnhAI",
+            "#CôngNghệ",
+            "#AHítOfficial"
+          ],
+          "keywords": [
+            "River-1-Base",
+            "River AI",
+            "model mở trọng số",
+            "2,66 nghìn tỷ tham số",
+            "MoE thưa",
+            "huấn luyện AI",
+            "NVIDIA GB300",
+            "DeepSeek V4"
+          ],
+          "tiktok_caption": "4 người, 60 ngày, model 2,66 nghìn tỷ tham số. Bạn chọn đội đông tiền hay đội tối ưu? #AI #River1Base #CongNghe"
+        },
+        "spoken_text": "4 người. Khoảng 60 ngày. Một model 2,66 nghìn tỷ.\nTên nó là River-1-Base. Đội River AI vừa mở trọng số. Bạn tải được bộ não của nó.\nGiấy phép chỉ đòi một điều. Điều đó hơi lạ. Mình để nó ở cuối.\nBạn nghĩ cuộc chơi này cần hàng trăm kỹ sư? River đưa ra 4.\nHọ tự viết bộ máy huấn luyện. Viết từ con số không. Bằng Rust và CUDA.\nThử hàng chục kiến trúc. Chọn giáo trình dữ liệu. Rồi chạy thật.\nĐội nhỏ không thắng nhờ đông. Họ thắng nhờ chọn đúng thứ cần tối ưu.\n2,66 nghìn tỷ tham số. Tham số giống các nút vặn trong bộ não model.\nNhưng mỗi token, tức mẩu chữ, chỉ dùng 52,8 tỷ. Chừng 2% bộ não.\nHãy nghĩ tới một bệnh viện. 1.536 chuyên gia ngồi chờ. Mỗi ca chỉ gọi 16.\nDân kỹ thuật gọi là độ thưa. Càng thưa, càng nhiều phần được nghỉ mỗi lượt.\nRiver đạt 50,4 lần. Theo bảng họ công bố, DeepSeek V4 Pro là 32,7.\nThêm một thứ nữa: Engram. Một kho trí nhớ để tra. 235 tỷ tham số.\nNiềm tin của mình rất rõ. Biết nhiều chưa đủ. Phải biết gọi đúng phần.\nNghe ngon quá? Vậy sao ít ai đẩy thưa tới mức này?\nVì GPU sẽ bận chuyển dữ liệu. Bận chạy qua chạy lại. Quên mất việc tính toán.\nThước đo tên là MFU. Hiểu đơn giản: phần trăm sức GPU thật sự làm việc có ích.\nRiver nói độ thưa cao thường kéo MFU xuống đáy: chỉ còn 20 đến 35%.\nCòn River? 57% MFU. Giữ được ở độ thưa 50 lần.\nMarin Mochi, một model mở khác, công bố 21 đến 24%. Chip khác đời, nhớ nhé.\nGoodput trong 24 giờ: 97,7%. Tức là gần như cả ngày, máy làm ra việc hữu ích.\nChạy trên 2.304 GPU NVIDIA GB300. Một con đứng chơi là tiền đang cháy.\nGiờ tới con số đắt nhất. River học trên 15,42 nghìn tỷ token. DeepSeek-V4-Pro-Base: 33 nghìn tỷ.\nSo với Kimi K3.1 Pro, River ước tính dùng ít hơn từ 7 đến 13 lần.\nÍt dữ liệu hơn thì dốt hơn? River nói ngược lại. Bộ não to học nhanh hơn.\nHọ đo bằng loss. Nghĩa là mức đoán sai trên bài chưa từng học.\nVề code và khoa học, River báo loss thấp nhất trong các model mở họ thử.\nCả lượt chạy tốn khoảng 1,38 triệu giờ GPU. Quy ra tiền thì sao?\nKhoảng 7,5 triệu đô. Chạy ổn định: chừng 6 triệu. Giá ví dụ 5,45 đô mỗi giờ.\nSố đông nhìn 2,66 nghìn tỷ. Mình nhìn hai phép hiệu suất: học mỗi token, vắt mỗi GPU.\nKhoan. Đừng vội tung hô. Ai đo những con số này?\nChính River tự đo. Trên những model họ chọn thử. Hãy chờ người ngoài kiểm lại.\nĐây cũng là bản Base. Tức là model nền thô, chưa phải trợ lý để chat.\nBộ trọng số nặng 4,96 TiB. Gần 5 nghìn gigabyte. Laptop của bạn chịu thua.\nVà 7,5 triệu đô chỉ là một lượt ước tính. Đừng tưởng đó là toàn bộ vốn.\nTrọng số mở trao quyền sở hữu. Nó không tặng bạn hạ tầng. Hai chuyện khác nhau.\nNếu bạn làm sản phẩm AI, đây là cơ hội chỉnh model bằng dữ liệu của chính bạn.\nRiver cũng mời hợp tác qua River API. Họ nói thẳng: muốn có lãi.\nCòn nếu bạn chỉ dùng AI? Model rẻ hơn để làm ra có thể mở thêm lựa chọn.\nBài học cho bạn: đừng nhồi thêm mọi thứ. Gọi đúng thứ, đúng lúc.\nCòn điều kiện mình hứa? Model bạn tạo từ nó phải giữ chữ River trong tên.\n4 người, khoảng 60 ngày. Bạn chọn phe nào: đội đông tiền, hay đội tối ưu?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "4 người.",
+                "Khoảng 60 ngày.",
+                "Một model 2,66 nghìn tỷ."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": 4,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Tên nó là River-1-Base.",
+                "Đội River AI vừa mở trọng số.",
+                "Bạn tải được bộ não của nó."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "River-1-Base river.ai open-weight model"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giấy phép chỉ đòi một điều.",
+                "Điều đó hơi lạ.",
+                "Mình để nó ở cuối."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn nghĩ cuộc chơi này",
+                "cần hàng trăm kỹ sư?",
+                "River đưa ra 4."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": 4,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ tự viết bộ máy huấn luyện.",
+                "Viết từ con số không.",
+                "Bằng Rust và CUDA."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Rust"
+                  },
+                  {
+                    "label": "CUDA"
+                  },
+                  {
+                    "label": "Thư viện truyền dữ liệu"
+                  }
+                ],
+                "unit": "",
+                "title": "Công cụ River tự xây"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thử hàng chục kiến trúc.",
+                "Chọn giáo trình dữ liệu.",
+                "Rồi chạy thật."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đội nhỏ không thắng nhờ đông.",
+                "Họ thắng nhờ chọn đúng",
+                "thứ cần tối ưu."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "2,66 nghìn tỷ tham số.",
+                "Tham số giống các nút vặn",
+                "trong bộ não model."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": 2.66,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng mỗi token, tức mẩu chữ,",
+                "chỉ dùng 52,8 tỷ.",
+                "Chừng 2% bộ não."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Tổng",
+                    "value": 2660
+                  },
+                  {
+                    "label": "Dùng",
+                    "value": 52.8
+                  }
+                ],
+                "unit": "tỷ",
+                "title": "Tham số: tổng và dùng mỗi token"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Hãy nghĩ tới một bệnh viện.",
+                "1.536 chuyên gia ngồi chờ.",
+                "Mỗi ca chỉ gọi 16."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "stat",
+                "items": [
+                  {
+                    "label": "Có sẵn",
+                    "value": 1536
+                  },
+                  {
+                    "label": "Được gọi",
+                    "value": 16
+                  }
+                ],
+                "unit": "",
+                "title": "Chuyên gia ở mỗi lớp"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Dân kỹ thuật gọi là độ thưa.",
+                "Càng thưa, càng nhiều phần",
+                "được nghỉ mỗi lượt."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "River đạt 50,4 lần.",
+                "Theo bảng họ công bố,",
+                "DeepSeek V4 Pro là 32,7."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "hbar",
+                "items": [
+                  {
+                    "label": "River-1-Base",
+                    "value": 50.4
+                  },
+                  {
+                    "label": "DeepSeek-V4 Pro",
+                    "value": 32.7
+                  },
+                  {
+                    "label": "Kimi K3.1 Pro",
+                    "value": 26.9
+                  },
+                  {
+                    "label": "DeepSeek-V3",
+                    "value": 18.1
+                  }
+                ],
+                "unit": "×",
+                "title": "Độ thưa: tổng trên phần dùng"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thêm một thứ nữa: Engram.",
+                "Một kho trí nhớ để tra.",
+                "235 tỷ tham số."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": 235,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Niềm tin của mình rất rõ.",
+                "Biết nhiều chưa đủ.",
+                "Phải biết gọi đúng phần."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghe ngon quá?",
+                "Vậy sao ít ai",
+                "đẩy thưa tới mức này?"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vì GPU sẽ bận chuyển dữ liệu.",
+                "Bận chạy qua chạy lại.",
+                "Quên mất việc tính toán."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thước đo tên là MFU.",
+                "Hiểu đơn giản: phần trăm sức GPU",
+                "thật sự làm việc có ích."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "MFU: sức tính"
+                  },
+                  {
+                    "label": "Goodput: giờ hữu ích"
+                  }
+                ],
+                "unit": "",
+                "title": "Hai thước đo hiệu suất"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "River nói độ thưa cao",
+                "thường kéo MFU xuống đáy:",
+                "chỉ còn 20 đến 35%."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Mức thấp",
+                    "value": 20
+                  },
+                  {
+                    "label": "Mức cao",
+                    "value": 35
+                  }
+                ],
+                "unit": "%",
+                "title": "MFU thường gặp khi độ thưa cao"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn River?",
+                "57% MFU.",
+                "Giữ được ở độ thưa 50 lần."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": 57,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Marin Mochi, một model mở khác,",
+                "công bố 21 đến 24%.",
+                "Chip khác đời, nhớ nhé."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "hbar",
+                "items": [
+                  {
+                    "label": "River (GB300)",
+                    "value": 57.3
+                  },
+                  {
+                    "label": "V3 ước tính (H800)",
+                    "value": 35
+                  },
+                  {
+                    "label": "Mochi đỉnh (GB200)",
+                    "value": 24
+                  }
+                ],
+                "unit": "%",
+                "title": "MFU được công bố hoặc ước tính"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Goodput trong 24 giờ: 97,7%.",
+                "Tức là gần như cả ngày,",
+                "máy làm ra việc hữu ích."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "shrink",
+              "num": 97.7,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chạy trên 2.304 GPU NVIDIA GB300.",
+                "Một con đứng chơi",
+                "là tiền đang cháy."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "NVIDIA GB300 NVL72"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ tới con số đắt nhất.",
+                "River học trên 15,42 nghìn tỷ token.",
+                "DeepSeek-V4-Pro-Base: 33 nghìn tỷ."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "River",
+                    "value": 15.42
+                  },
+                  {
+                    "label": "DeepSeek",
+                    "value": 33
+                  }
+                ],
+                "unit": "nghìn tỷ",
+                "title": "Lượng token huấn luyện"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "So với Kimi K3.1 Pro,",
+                "River ước tính dùng ít hơn",
+                "từ 7 đến 13 lần."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": 31,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ít dữ liệu hơn thì dốt hơn?",
+                "River nói ngược lại.",
+                "Bộ não to học nhanh hơn."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Họ đo bằng loss.",
+                "Nghĩa là mức đoán sai",
+                "trên bài chưa từng học."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Về code và khoa học,",
+                "River báo loss thấp nhất",
+                "trong các model mở họ thử."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Code"
+                  },
+                  {
+                    "label": "Khoa học"
+                  }
+                ],
+                "unit": "",
+                "title": "Mảng River báo dẫn đầu"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cả lượt chạy tốn khoảng",
+                "1,38 triệu giờ GPU.",
+                "Quy ra tiền thì sao?"
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": 1.38,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khoảng 7,5 triệu đô.",
+                "Chạy ổn định: chừng 6 triệu.",
+                "Giá ví dụ 5,45 đô mỗi giờ."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Cả lượt",
+                    "value": 7.5
+                  },
+                  {
+                    "label": "Ổn định",
+                    "value": 6
+                  }
+                ],
+                "unit": "triệu đô",
+                "title": "Chi phí ước tính lượt huấn luyện"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Số đông nhìn 2,66 nghìn tỷ.",
+                "Mình nhìn hai phép hiệu suất:",
+                "học mỗi token, vắt mỗi GPU."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": 266,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Khoan.",
+                "Đừng vội tung hô.",
+                "Ai đo những con số này?"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chính River tự đo.",
+                "Trên những model họ chọn thử.",
+                "Hãy chờ người ngoài kiểm lại."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đây cũng là bản Base.",
+                "Tức là model nền thô,",
+                "chưa phải trợ lý để chat."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bộ trọng số nặng 4,96 TiB.",
+                "Gần 5 nghìn gigabyte.",
+                "Laptop của bạn chịu thua."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": 4.96,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và 7,5 triệu đô",
+                "chỉ là một lượt ước tính.",
+                "Đừng tưởng đó là toàn bộ vốn."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": 75,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trọng số mở trao quyền sở hữu.",
+                "Nó không tặng bạn hạ tầng.",
+                "Hai chuyện khác nhau."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu bạn làm sản phẩm AI,",
+                "đây là cơ hội chỉnh model",
+                "bằng dữ liệu của chính bạn."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Dữ liệu riêng"
+                  },
+                  {
+                    "label": "Công cụ riêng"
+                  },
+                  {
+                    "label": "Tiêu chí chấm riêng"
+                  }
+                ],
+                "unit": "",
+                "title": "Thứ bạn có thể đưa vào"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "River cũng mời hợp tác",
+                "qua River API.",
+                "Họ nói thẳng: muốn có lãi."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "River AI River API post-training"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn nếu bạn chỉ dùng AI?",
+                "Model rẻ hơn để làm ra",
+                "có thể mở thêm lựa chọn."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bài học cho bạn:",
+                "đừng nhồi thêm mọi thứ.",
+                "Gọi đúng thứ, đúng lúc."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Còn điều kiện mình hứa?",
+                "Model bạn tạo từ nó",
+                "phải giữ chữ River trong tên."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": {
+                "query": "Hugging Face River-1-Base license"
+              },
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "4 người, khoảng 60 ngày.",
+                "Bạn chọn phe nào:",
+                "đội đông tiền, hay đội tối ưu?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": 4,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "Cú sốc",
+              "card_start": 0
+            },
+            {
+              "label": "Bộ não thưa",
+              "card_start": 7
+            },
+            {
+              "label": "Nút thắt GPU",
+              "card_start": 14
+            },
+            {
+              "label": "Bài toán tiền",
+              "card_start": 22
+            },
+            {
+              "label": "Đừng vội tin",
+              "card_start": 30
+            },
+            {
+              "label": "Phần của bạn",
+              "card_start": 36
+            }
+          ]
+        },
+        "script_path": "output/2027-01-01/2027-01-01-morning-river-1-base-2-66t-parameter-open-weight/video/script.json",
+        "script_msg_id": 2095,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
