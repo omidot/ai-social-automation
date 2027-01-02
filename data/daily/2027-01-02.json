@@ -1,0 +1,1008 @@
+{
+  "date": "2027-01-02",
+  "posts": {
+    "morning": {
+      "status": "draft",
+      "format": "share",
+      "title": "Tự động hoá sai việc còn tệ hơn làm tay",
+      "style": "mono-split",
+      "topic_key": "tu-ong-hoa-sai-viec-con-te-hon-lam-tay",
+      "text_fb": "Sau một đêm, bạn có thể có 100 bài rác mang tên mình.\n\nHình dung thế này. Bạn muốn kiếm thêm từ nội dung online. Bạn nối công cụ viết với công cụ đăng, bấm chạy, rồi đi ngủ. Cảm giác rất đã. Máy làm, mình nghỉ.\n\nSáng ra, bài lên đều. Nhưng câu nào cũng nhạt. Có chỗ sai. Người từng theo dõi bạn lướt qua, vài người bỏ đi. Bạn mở công cụ ra sửa câu lệnh, thêm một bước, thêm một lịch đăng. Bạn đang tối ưu một thứ chưa ai cần.\n\nMình tin một điều: tự động hoá không sửa được việc sai. Nó chỉ phóng to. Làm tay mà dở, bạn hỏng một bài và còn kịp nhận ra. Giao cho máy, cái dở được nhân lên trước khi bạn kịp nhìn.\n\nNhiều lời khuyên bảo bạn tự động hoá càng sớm càng tốt. Mình nghĩ ngược lại. Làm tay trước. Chậm, mỏi, hơi chán. Nhưng chính lúc đó bạn biết người ta dừng ở câu nào, hỏi lại điều gì, bỏ qua thứ gì. Đó là dữ liệu không công cụ nào đoán hộ bạn.\n\nTrước khi nối bất cứ thứ gì, hãy tự hỏi ba câu. Việc này làm tay đã ra kết quả chưa? Bạn có tả được thế nào là một bản đạt không? Nếu máy làm sai, ai phát hiện và dừng nó?\n\nChỉ cần một câu trả lời là \"chưa\", đừng bấm chạy.\n\nNgười làm tốt tự động hoá một việc đã chứng minh được giá trị. Người vội thì tự động hoá một hy vọng.\n\nMáy cho bạn tốc độ. Hướng đi vẫn là việc của bạn.\n\nViệc nào bạn từng tự động hoá quá sớm, hay bạn cho rằng cứ chạy trước rồi sửa sau mới đúng?",
+      "text_ig": "Sau một đêm, bạn có thể có 100 bài rác mang tên mình. Tự động hoá không sửa việc dở. Nó phóng to. Làm tay cho ra kết quả trước, rồi hãy giao máy. Bạn đồng ý, hay cứ chạy trước sửa sau?",
+      "hashtags": [
+        "#AHitOfficial",
+        "#AI",
+        "#TuDongHoa",
+        "#Automation",
+        "#KiemTienOnline",
+        "#NoiDungSo",
+        "#SangTaoNoiDung",
+        "#LamViecThongMinh",
+        "#TuDuy",
+        "#NangSuat",
+        "#CongCuAI",
+        "#KinhDoanhOnline"
+      ],
+      "images": [
+        "assets/posts/2027-01-02/morning/01.jpg",
+        "assets/posts/2027-01-02/morning/02.jpg",
+        "assets/posts/2027-01-02/morning/03.jpg",
+        "assets/posts/2027-01-02/morning/04.jpg",
+        "assets/posts/2027-01-02/morning/05.jpg",
+        "assets/posts/2027-01-02/morning/06.jpg",
+        "assets/posts/2027-01-02/morning/07.jpg"
+      ],
+      "image_urls": [
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-02/morning/01.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-02/morning/02.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-02/morning/03.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-02/morning/04.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-02/morning/05.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-02/morning/06.jpg",
+        "https://raw.githubusercontent.com/omidot/ai-social-automation/master/assets/posts/2027-01-02/morning/07.jpg"
+      ],
+      "risk": false,
+      "slot_ict": "11:30",
+      "sources": [],
+      "angle": "quan-diem",
+      "video": {
+        "status": "awaiting_audio",
+        "source_url": null,
+        "extra_sources": null,
+        "meta": {
+          "title": "Ngủ một đêm, thức dậy với 100 bài rác mang tên bạn",
+          "description": "Tự động hoá không sửa được việc sai, nó chỉ phóng to. Trước khi nối công cụ viết với công cụ đăng, hãy trả lời ba câu hỏi, nhất là câu thứ ba. Theo dõi A Hít Official để dùng AI tỉnh táo hơn.",
+          "hashtags": [
+            "#AHitOfficial",
+            "#AI",
+            "#TuDongHoa",
+            "#SangTaoNoiDung",
+            "#ContentAI",
+            "#CongCuAI",
+            "#KiemTienOnline",
+            "#TuDuy",
+            "#NangSuat"
+          ],
+          "keywords": [
+            "tự động hoá",
+            "AI viết nội dung",
+            "tự động đăng bài",
+            "làm nội dung online",
+            "công cụ AI",
+            "quy trình nội dung",
+            "kiểm duyệt nội dung AI"
+          ],
+          "tiktok_caption": "100 bài rác sau một đêm? Hỏi 3 câu trước khi bấm chạy. Bạn chọn phe nào? #AI #TuDongHoa #ContentAI #AHitOfficial"
+        },
+        "spoken_text": "Sau một đêm, 100 bài rác có thể mang tên bạn.\nKhông ai hack bạn. Chính bạn bấm nút chạy.\nMình có ba câu hỏi để chặn chuyện đó. Câu thứ ba đau nhất.\nGiữ nó trong đầu. Cuối video mình mở ra.\nGiờ hình dung thế này. Bạn muốn kiếm thêm từ nội dung online.\nBạn nối công cụ viết với công cụ đăng. Xong. Một dây chuyền.\nBấm chạy. Rồi đi ngủ.\nCảm giác rất đã. Máy làm, mình nghỉ. Như vừa thuê được người.\nNhưng người đó không biết xấu hổ. Dở vẫn đăng đều.\nSáng ra, bài lên đều. Đúng lịch. Đúng như bạn muốn.\nRồi bạn đọc thử. Câu nào cũng nhạt. Có chỗ còn sai.\nNgười từng theo dõi bạn lướt qua. Vài người bỏ đi.\nThứ bạn mất không phải một buổi tối. Là niềm tin của họ.\nVậy bạn làm gì? Sửa câu lệnh. Thêm bước. Thêm lịch đăng.\nNghe rất chăm chỉ. Thật ra bạn đang tối ưu thứ chưa ai cần.\nMình tin một điều. Tự động hoá không sửa được việc sai.\nNó chỉ phóng to. Việc tốt, to lên. Việc dở, cũng to lên.\nLàm tay mà dở, bạn hỏng 1 bài. Vẫn còn kịp nhận ra.\nGiao cho máy, cái dở nhân lên trước khi bạn kịp nhìn.\nCùng một lỗi. Hai cái giá khác hẳn nhau.\nMột bài dở, bạn xoá và sửa. Một trăm bài dở?\nNgười đọc không nói: “Chắc máy viết đấy.” Họ thấy tên bạn.\nMáy đăng. Bạn chịu tiếng.\nNhiều lời khuyên bảo bạn: tự động hoá càng sớm càng tốt.\nMình nghĩ ngược lại. Làm tay trước. Rồi mới giao máy.\nĐúng, nó chậm. Mỏi. Hơi chán nữa.\nNhưng đoạn chán đó là nơi bạn học nghề. Bỏ qua là mù.\nBạn biết người ta dừng ở câu nào. Hỏi lại điều gì.\nVà quan trọng hơn: họ bỏ qua thứ gì. Im lặng cũng là câu trả lời.\nKhông công cụ nào đoán hộ bạn mấy điều đó.\nBạn bỏ bước làm tay? Vậy máy học gu của ai?\nTrước khi nối bất cứ gì, dừng lại. Trả lời 3 câu.\nCâu một: việc này làm tay đã ra kết quả chưa?\nVí dụ, bài viết tay chưa ai đọc hết. Đăng dày hơn cứu gì?\nCâu hai: bạn tả được không, thế nào là một bản đạt?\n“Hay” thì chưa đủ. Đúng thông tin. Có ý riêng. Không nhạt.\nBạn còn không tả được, thì máy nhắm vào đâu?\nGiờ tới câu thứ ba. Câu mình hẹn từ đầu video.\nNếu máy làm sai, ai phát hiện và dừng nó?\nNếu đáp án là “chắc mình sẽ xem sau”, thì chưa có ai cả.\nChỉ một câu trả lời là “chưa”: đừng bấm chạy.\nBạn đang làm nội dung? Tuần này, viết tay. Tự đọc phản hồi.\nBạn đang nối máy rồi? Chỉ định người duyệt. Biết rõ nút dừng ở đâu.\nNgười làm tốt tự động hoá giá trị đã chứng minh.\nNgười vội tự động hoá một hy vọng.\nMáy cho bạn tốc độ. Hướng đi vẫn là việc của bạn.\n100 bài sau một đêm. Bạn chọn phe nào: làm tay trước, hay chạy trước?",
+        "script": {
+          "cards": [
+            {
+              "lines": [
+                "Sau một đêm,",
+                "100 bài rác",
+                "có thể mang tên bạn."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "up",
+              "num": 100,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không ai hack bạn.",
+                "Chính bạn bấm nút chạy."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình có ba câu hỏi",
+                "để chặn chuyện đó.",
+                "Câu thứ ba đau nhất."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giữ nó trong đầu.",
+                "Cuối video mình mở ra."
+              ],
+              "variant": "right",
+              "anchor": "low",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ hình dung thế này.",
+                "Bạn muốn kiếm thêm",
+                "từ nội dung online."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn nối công cụ viết",
+                "với công cụ đăng.",
+                "Xong. Một dây chuyền."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Công cụ viết"
+                  },
+                  {
+                    "label": "Công cụ đăng"
+                  },
+                  {
+                    "label": "Nút chạy"
+                  }
+                ],
+                "unit": "",
+                "title": "Dây chuyền bạn vừa nối"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bấm chạy.",
+                "Rồi đi ngủ."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cảm giác rất đã.",
+                "Máy làm, mình nghỉ.",
+                "Như vừa thuê được người."
+              ],
+              "variant": "stack",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng người đó",
+                "không biết xấu hổ.",
+                "Dở vẫn đăng đều."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Sáng ra, bài lên đều.",
+                "Đúng lịch.",
+                "Đúng như bạn muốn."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Rồi bạn đọc thử.",
+                "Câu nào cũng nhạt.",
+                "Có chỗ còn sai."
+              ],
+              "variant": "mark",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Lên đều"
+                  },
+                  {
+                    "label": "Nhạt"
+                  },
+                  {
+                    "label": "Có chỗ sai"
+                  }
+                ],
+                "unit": "",
+                "title": "Thứ bạn thấy lúc sáng ra"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người từng theo dõi bạn",
+                "lướt qua.",
+                "Vài người bỏ đi."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Thứ bạn mất",
+                "không phải một buổi tối.",
+                "Là niềm tin của họ."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Vậy bạn làm gì?",
+                "Sửa câu lệnh.",
+                "Thêm bước. Thêm lịch đăng."
+              ],
+              "variant": "stair",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Sửa câu lệnh"
+                  },
+                  {
+                    "label": "Thêm bước"
+                  },
+                  {
+                    "label": "Thêm lịch"
+                  }
+                ],
+                "unit": "",
+                "title": "Ba kiểu vá thường gặp"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nghe rất chăm chỉ.",
+                "Thật ra bạn đang tối ưu",
+                "thứ chưa ai cần."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình tin một điều.",
+                "Tự động hoá",
+                "không sửa được việc sai."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nó chỉ phóng to.",
+                "Việc tốt, to lên.",
+                "Việc dở, cũng to lên."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Làm tay mà dở,",
+                "bạn hỏng 1 bài.",
+                "Vẫn còn kịp nhận ra."
+              ],
+              "variant": "numeral",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": 1,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giao cho máy,",
+                "cái dở nhân lên",
+                "trước khi bạn kịp nhìn."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "bar",
+                "items": [
+                  {
+                    "label": "Làm tay",
+                    "value": 1
+                  },
+                  {
+                    "label": "Giao máy",
+                    "value": 100
+                  }
+                ],
+                "unit": "bài",
+                "title": "Số bài hỏng trước khi bạn nhìn lại"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Cùng một lỗi.",
+                "Hai cái giá",
+                "khác hẳn nhau."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "wipe",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Một bài dở,",
+                "bạn xoá và sửa.",
+                "Một trăm bài dở?"
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người đọc không nói:",
+                "“Chắc máy viết đấy.”",
+                "Họ thấy tên bạn."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Máy đăng.",
+                "Bạn chịu tiếng."
+              ],
+              "variant": "hero",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhiều lời khuyên bảo bạn:",
+                "tự động hoá",
+                "càng sớm càng tốt."
+              ],
+              "variant": "strike",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Mình nghĩ ngược lại.",
+                "Làm tay trước.",
+                "Rồi mới giao máy."
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Làm tay"
+                  },
+                  {
+                    "label": "Có kết quả"
+                  },
+                  {
+                    "label": "Giao máy"
+                  }
+                ],
+                "unit": "",
+                "title": "Thứ tự mình đứng về phía"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Đúng, nó chậm.",
+                "Mỏi.",
+                "Hơi chán nữa."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nhưng đoạn chán đó",
+                "là nơi bạn học nghề.",
+                "Bỏ qua là mù."
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn biết người ta",
+                "dừng ở câu nào.",
+                "Hỏi lại điều gì."
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Và quan trọng hơn:",
+                "họ bỏ qua thứ gì.",
+                "Im lặng cũng là câu trả lời."
+              ],
+              "variant": "stack",
+              "anchor": "low",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Dừng ở đâu"
+                  },
+                  {
+                    "label": "Hỏi lại gì"
+                  },
+                  {
+                    "label": "Bỏ qua gì"
+                  }
+                ],
+                "unit": "",
+                "title": "Dữ liệu chỉ làm tay mới thấm"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Không công cụ nào",
+                "đoán hộ bạn",
+                "mấy điều đó."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn bỏ bước làm tay?",
+                "Vậy máy học",
+                "gu của ai?"
+              ],
+              "variant": "invert",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Trước khi nối bất cứ gì,",
+                "dừng lại.",
+                "Trả lời 3 câu."
+              ],
+              "variant": "numeral",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "up",
+              "num": 3,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Câu một:",
+                "việc này làm tay",
+                "đã ra kết quả chưa?"
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "fall",
+              "motion_out": "down",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Ví dụ, bài viết tay",
+                "chưa ai đọc hết.",
+                "Đăng dày hơn cứu gì?"
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Câu hai:",
+                "bạn tả được không,",
+                "thế nào là một bản đạt?"
+              ],
+              "variant": "mark",
+              "anchor": "top",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "“Hay” thì chưa đủ.",
+                "Đúng thông tin.",
+                "Có ý riêng. Không nhạt."
+              ],
+              "variant": "stair",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Đúng"
+                  },
+                  {
+                    "label": "Có ý riêng"
+                  },
+                  {
+                    "label": "Không nhạt"
+                  }
+                ],
+                "unit": "",
+                "title": "Ví dụ thước đo một bản đạt"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn còn không tả được,",
+                "thì máy",
+                "nhắm vào đâu?"
+              ],
+              "variant": "right",
+              "anchor": "mid",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Giờ tới câu thứ ba.",
+                "Câu mình hẹn",
+                "từ đầu video."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slam",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu máy làm sai,",
+                "ai phát hiện",
+                "và dừng nó?"
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "slideL",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Nếu đáp án là",
+                "“chắc mình sẽ xem sau”,",
+                "thì chưa có ai cả."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "fall",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Chỉ một câu",
+                "trả lời là “chưa”:",
+                "đừng bấm chạy."
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "rise",
+              "motion_out": "down",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Có kết quả?"
+                  },
+                  {
+                    "label": "Tả được đạt?"
+                  },
+                  {
+                    "label": "Ai dừng máy?"
+                  }
+                ],
+                "unit": "",
+                "title": "Ba cửa phải qua"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đang làm nội dung?",
+                "Tuần này, viết tay.",
+                "Tự đọc phản hồi."
+              ],
+              "variant": "stack",
+              "anchor": "mid",
+              "motion_in": "slideR",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Bạn đang nối máy rồi?",
+                "Chỉ định người duyệt.",
+                "Biết rõ nút dừng ở đâu."
+              ],
+              "variant": "mark",
+              "anchor": "mid",
+              "motion_in": "wipe",
+              "motion_out": "up",
+              "num": null,
+              "chart": {
+                "kind": "chips",
+                "items": [
+                  {
+                    "label": "Người duyệt"
+                  },
+                  {
+                    "label": "Chuẩn đạt"
+                  },
+                  {
+                    "label": "Nút dừng"
+                  }
+                ],
+                "unit": "",
+                "title": "Đã chạy máy thì cần"
+              },
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người làm tốt",
+                "tự động hoá",
+                "giá trị đã chứng minh."
+              ],
+              "variant": "right",
+              "anchor": "top",
+              "motion_in": "pop",
+              "motion_out": "wipeOut",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Người vội",
+                "tự động hoá",
+                "một hy vọng."
+              ],
+              "variant": "strike",
+              "anchor": "mid",
+              "motion_in": "slam",
+              "motion_out": "shrink",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "Máy cho bạn tốc độ.",
+                "Hướng đi",
+                "vẫn là việc của bạn."
+              ],
+              "variant": "hero",
+              "anchor": "mid",
+              "motion_in": "rise",
+              "motion_out": "dissolve",
+              "num": null,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            },
+            {
+              "lines": [
+                "100 bài sau một đêm.",
+                "Bạn chọn phe nào:",
+                "làm tay trước, hay chạy trước?"
+              ],
+              "variant": "invert",
+              "anchor": "top",
+              "motion_in": "slideL",
+              "motion_out": "wipeOut",
+              "num": 100,
+              "chart": null,
+              "screenshot": null,
+              "screenshot_file": null,
+              "screenshot_url": null
+            }
+          ],
+          "sections": [
+            {
+              "label": "100 bài rác",
+              "card_start": 0
+            },
+            {
+              "label": "Cái bẫy",
+              "card_start": 7
+            },
+            {
+              "label": "Máy phóng to",
+              "card_start": 15
+            },
+            {
+              "label": "Làm tay trước",
+              "card_start": 23
+            },
+            {
+              "label": "Ba câu hỏi",
+              "card_start": 31
+            },
+            {
+              "label": "Phần của bạn",
+              "card_start": 41
+            }
+          ]
+        },
+        "script_path": "output/2027-01-02/2027-01-02-morning-tu-ong-hoa-sai-viec-con-te-hon-lam-tay/video/script.json",
+        "script_msg_id": null,
+        "audio_file_id": null,
+        "audio_msg_id": null,
+        "mp4_path": null,
+        "seconds": null,
+        "render_err": null,
+        "started_at": null,
+        "publish_due": null,
+        "result": {
+          "yt": null,
+          "fb": null,
+          "ig": null,
+          "tiktok": null
+        }
+      }
+    }
+  }
+}
